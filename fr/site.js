@@ -552,7 +552,7 @@ const MORE_GRAMMAR = [
 [["To say nobody or nothing, start with i no gat.","I no gat man i kam.","Nobody came."],["Add a, or o nogat, to turn a statement into a question.","Yu laikim kopi, a?","You want coffee, don't you?"],["To ask for something politely, start with Inap yu, can you. Plis is understood too, but it is closer to English.","Inap yu givim mi wara?","Can you give me some water?"],["Before a noun, words that take -pela keep it. After i, it depends on the word: some always keep it, some can drop it, and some never have it.","Haus i bikpela. Wara i kol. Klos i doti.","The house is big. The water is cold. The clothes are dirty."]],
 [["Use tupela for two people already mentioned. Ol is also heard.","Papamama i lapun. Tupela i stap long ples.","My parents are old. The two of them live in the village."],["Bilong can also say where something belongs or comes from.","Em i pik bilong ples.","It is a village pig."],["After long and bilong, em often changes to en. Keep em when you stress it, and before tasol and yet.","Haus bilong en i nupela. Dispela haus i bilong em.","His house is new. This house is his."]],
 [["Nau after a verb can show that something has just begun.","Ren i pundaun nau.","It has started to rain."],["Bai at the start of a clause can mean \"and then\", for the next event.","Kaikai pastaim, bai yumi go.","Eat first, then we'll go."],["Some verbs act on someone or something. These are called transitive verbs, and in Tok Pisin they usually end in -im: lukim, givim, baim, hatim. With nothing acted on, the -im usually goes.","Mi hatim wara. Wara i hat.","I'm heating the water. The water is hot."]],
-[["Repeat i stap to show that something went on for a long time.","Ol i toktok i stap i stap.","They kept on talking for a long time."],["After laik, mas and ken, many speakers put i before go, kam and stap. Others leave it out.","Em i mas i go nau.","He must go now."],["Stap can sometimes mean to be, for a state that is true for now. For what someone or something simply is, use no verb.","Mi stap gut. Em i tisa.","I am well. She is a teacher."]],
+[["Repeat i stap to show that something went on for a long time.","Ol i toktok i stap i stap.","They kept on talking for a long time."],["After laik, mas and ken, many speakers put i before go, kam and stap. Others leave it out.","Em i mas i go nau.","He must go now."],["Stap can sometimes mean to be, for a state that is true for now. For what someone or something simply is, use no verb.","Mi stap gut. Em i tisa.","I am well. She is a teacher."],["To compare, put moa after the describing word, and long before the thing you compare it with. Winim olgeta means the most of all.","Dispela banana i bikpela moa long narapela.","This banana is bigger than the other one."]],
 [["Traim before a verb means try to.","Traim opim dua.","Try to open the door."],["Gen after the verb shows that an action is repeated.","Ol i go gen long Lae.","They went to Lae again."]],
 [["No ken is not the only way to say don't. Nogut yu warns someone: you had better not. Maski long means don't bother.","Nogut yu dring dispela wara. Maski long wari.","You had better not drink this water. Don't worry about it."],["Ken is mostly about permission, inap about being able.","Yu ken go, tasol yu inap wokabaut?","You may go, but are you able to walk?"]],
 [["Kirap na before a verb shows that someone began to do something.","Em i kirap na toktok.","He began to speak."],["Once a story's time is set, later verbs often need no tense word.","Asde mipela i go long bus. Mipela i painim pik.","Yesterday we went to the bush. We looked for pigs."]],
@@ -626,7 +626,8 @@ const EARLY = {
    "At work": "wok mani|paid work|work money;opis|office|office;miting|meeting|meeting;kompyuta|computer|computer;fon|phone|phone;mesin|machine|machine;bosim|to manage, to be in charge of|boss him;bisi|busy|busy;wanwok|workmate|one work",
    "Music and celebrations": "singsing|song, dance festival, to sing|sing sing;danis|dance, to dance|dance;musik|music|music;gita|guitar|guitar;kundu|hand drum|;garamut|slit drum|;paitim|to hit, to beat|fight him;redio|radio|radio;piksa|picture, film|picture",
    "Sport and play": "futbal|football|football;ragbi|rugby|rugby;basketbal|basketball|basketball;bal|ball|ball;resis|race, to race|race;kas|playing cards|cards;swim|to swim, to bathe|swim;ran|to run|run;kalap|to jump, to climb aboard|",
-   "At church": "beten|to pray, prayer|;Baibel|Bible|Bible;pater|Catholic priest|;autim tok|to preach, to give a message|out him + talk;singsing bilong lotu|hymn|;Papa God|God the Father|Papa God;heven|heaven|heaven;gutnius|the gospel, good news|good news;Jisas|Jesus|Jesus;marimari|mercy, to have mercy|;blesim|to bless|bless him;ensel|angel|angel;diwai kros|cross, crucifix|;misin|mission|mission;Amen|Amen|Amen"
+   "At church": "beten|to pray, prayer|;Baibel|Bible|Bible;pater|Catholic priest|;autim tok|to preach, to give a message|out him + talk;singsing bilong lotu|hymn|;Papa God|God the Father|Papa God;heven|heaven|heaven;gutnius|the gospel, good news|good news;Jisas|Jesus|Jesus;marimari|mercy, to have mercy|;blesim|to bless|bless him;ensel|angel|angel;diwai kros|cross, crucifix|;misin|mission|mission;Amen|Amen|Amen",
+   "Comparing things": "moa long|more than|more along;liklik moa|smaller, a little more|;gutpela moa|better|good fellow, more;nogut moa|worse|no good, more;winim|to beat, to be more than|win him;winim olgeta|the most, more than all the others|win him, altogether;moa yet|even more|more yet;olsem|as, like|all same;gutpela tru|very good, the best|;nogut tru|very bad, the worst|;namba tu|second|number two;las|last|last;hevi|heavy|heavy;yangpela|young|young fellow"
   },
   {
    "Vehicles": "kar|car|car;trak|truck|truck;bas|bus|bus;basikel|bicycle|bicycle;motobaik|motorbike|motorbike;balus|plane, pigeon|;sip|ship|ship;bot|boat|boat;dingi|dinghy|dinghy;kanu|canoe|canoe;ensin|engine|engine;taia|tyre|tyre;wil|wheel|wheel;petrol|petrol|petrol",
@@ -690,7 +691,8 @@ const EARLY = {
    "At work": "Em i painim wok mani.|He is looking for paid work.\nBos i gat miting long opis.|The boss has a meeting at the office.\nKompyuta na fon i stap long tebol.|The computer and phone are on the table.\nDispela mesin i nupela.|This machine is new.\nHusat i bosim dispela wok?|Who is in charge of this job?\nMi bisi, askim wanwok bilong mi.|I'm busy, ask my workmate.",
    "Music and celebrations": "Ol i paitim kundu na garamut long singsing.|They beat the hand drums and slit drums at the festival.\nEm i pilai gita.|She plays the guitar.\nMi laikim musik na danis.|I like music and dancing.\nHarim redio.|Listen to the radio.\nMipela i lukim piksa.|We watched a film.",
    "Sport and play": "Long skul ol i pilai futbal, ragbi na basketbal.|At school they play football, rugby and basketball.\nGivim mi bal!|Give me the ball!\nEm i namba wan long resis.|She came first in the race.\nOl i pilai kas long nait.|They play cards at night.\nOl pikinini i swim long wara.|The children swim in the river.\nEm i ran na kalap long wara.|He ran and jumped into the water.",
-   "At church": "Long Sande mipela i go long lotu na beten.|On Sunday we go to church and pray.\nMama i ritim Baibel long ol pikinini.|Mother reads the Bible to the children.\nPater i autim tok long haus lotu.|The priest is preaching in the church.\nMi laikim dispela singsing bilong lotu.|I like this hymn.\nPapa God i stap long heven.|God the Father is in heaven.\nGutnius em i stori bilong Jisas.|The gospel is the story of Jesus.\nGod i marimari long yumi.|God has mercy on us.\nPasto i blesim kaikai.|The pastor blesses the food.\nEnsel i kamap na toktok long ol.|An angel appeared and spoke to them.\nI gat diwai kros antap long haus lotu.|There is a cross on top of the church.\nMisin i gat skul na haus sik.|The mission has a school and a hospital.\nOlgeta manmeri i tok Amen.|Everyone said Amen."
+   "At church": "Long Sande mipela i go long lotu na beten.|On Sunday we go to church and pray.\nMama i ritim Baibel long ol pikinini.|Mother reads the Bible to the children.\nPater i autim tok long haus lotu.|The priest is preaching in the church.\nMi laikim dispela singsing bilong lotu.|I like this hymn.\nPapa God i stap long heven.|God the Father is in heaven.\nGutnius em i stori bilong Jisas.|The gospel is the story of Jesus.\nGod i marimari long yumi.|God has mercy on us.\nPasto i blesim kaikai.|The pastor blesses the food.\nEnsel i kamap na toktok long ol.|An angel appeared and spoke to them.\nI gat diwai kros antap long haus lotu.|There is a cross on top of the church.\nMisin i gat skul na haus sik.|The mission has a school and a hospital.\nOlgeta manmeri i tok Amen.|Everyone said Amen.",
+   "Comparing things": "Dispela banana i bikpela moa long narapela.|This banana is bigger than the other one.\nDispela pik i liklik moa.|This pig is smaller.\nDispela buk i gutpela moa.|This book is better.\nRot i nogut moa nau.|The road is worse now.\nKaikai bilong mama i winim kaikai bilong stua.|Mum's food beats food from the store.\nKumul em i naispela pisin winim olgeta.|The bird of paradise is the most beautiful bird of all.\nTude i hatpela moa yet.|Today is even hotter.\nBrata bilong mi i longpela olsem papa.|My brother is as tall as Dad.\nKaikai bilong yu i gutpela tru!|Your food is really good!\nDispela ren i nogut tru.|This rain is terrible.\nLae em i namba tu bikpela siti.|Lae is the second-biggest city.\nEm i las pikinini bilong ol.|He is their last child.\nDispela bilum i hevi tumas.|This string bag is very heavy.\nSusa bilong mi i yangpela moa long mi.|My sister is younger than me."
   },
   {
    "Vehicles": "Kar i no gat petrol.|The car has no petrol.\nTrak i karim ol wokman.|The truck carries the workers.\nBas i pulap.|The bus is full.\nMi gat basikel, na brata bilong mi i gat motobaik.|I have a bicycle, and my brother has a motorbike.\nBalus i stap antap long skai.|The plane is up in the sky.\nSip i bikpela moa long bot.|A ship is bigger than a boat.\nDingi i gat ensin, tasol kanu i no gat.|The dinghy has an engine, but the canoe doesn't.\nTaia i bagarap, na wil i no tanim.|The tyre is ruined, and the wheel doesn't turn.",
@@ -1575,6 +1577,7 @@ Ol i toktok [i stap].|They are talking.;Pikinini i slip [i stap].|The child is s
 Ol i toktok i stap [i stap].|They kept on talking for a long time.;Ren i pundaun i stap [i stap].|It kept on raining for a long time.;Mi wet i stap [i stap].|I waited and waited.
 Em i mas [i] go nau.|He must go now. (with the extra little word);Yu ken [i] kam insait.|You may come in. (with the extra little word);Ol i laik [i] stap.|They want to stay. (with the extra little word)
 Mi [stap] gut.|I am well.;Klos bilong mi i [stap] klin.|My clothes are clean. (for now);Meri bilong mi i [stap] bos.|My wife is in charge at the moment.
+Dispela pik i bikpela [moa] long narapela.|This pig is bigger than the other one.;Haus bilong yu i bikpela moa [long] haus bilong mi.|Your house is bigger than my house.;Kumul em i naispela winim [olgeta].|The bird of paradise is the most beautiful of all.
 #
 Mi [brukim] glas.|I broke the glass.;Em i [opim] dua.|She opened the door.;Mekanik i [stretim/fiksim] kar.|The mechanic fixed the car.
 Glas i [bruk].|The glass broke.;Dua i [op].|The door is open.;Sia i [bruk].|The chair broke.
@@ -1652,7 +1655,7 @@ DRILLS.forEach((d,i)=>{if(d.length!==UNITS[i].g.length)throw Error(`Sub-course $
    The others introduce theirs in Lesson 1, and each later lesson goes back to one or two. */
 const INTRO = {1:[0,1,9],2:[2],3:[3,4],4:[5],5:[6],6:[7],8:[8]};
 // Points that sub-courses after the first save for a later lesson: index of the sub-course -> lesson -> points.
-const LATE = {1:{3:[6],5:[7]},2:{4:[6]},4:{3:[6]}};
+const LATE = {1:{3:[6],5:[7]},2:{4:[6]},4:{3:[6],6:[7]}}; /* 4:{6:[7]} comparisons come in with the last lesson of Chapter Five */
 const introAt = (i,n) => i?LATE[i]?.[n]:n>1?INTRO[n]:undefined;
 // Points that Kapul already explains in the same lesson, so the plain version is left out there. They are still drilled. {sub-course from 0: [points]}
 const SAID = {0:[0,1,2,3,4,5,7],1:[7],2:[0],4:[0,6],5:[0],8:[1],10:[2],11:[0]};
@@ -1681,6 +1684,7 @@ const NOTES = {
 "1|How you feel, and describing things":["love","How to say \"I love you\"",["Laikim covers both like and love. Add tru to make it stronger. Lewa is the liver, and it works like \"heart\" in English: yu lewa bilong mi means you are my darling.","Listen out for the phrase yu lewa bilong mi in Anita, a song by the Papua New Guinean singer John Wong."],"Anita, yu lewa bilong mi.","Anita, you are my darling.",["Listen to Anita on YouTube","https://www.youtube.com/watch?v=4IigrXnCzIo"]],
 "2|Numbers":["sit","Two sets of numbers",["Use the -pela numbers to count things: tupela haus. For money, the clock and dates, use the short ones: wan, tu, tri, foa, faiv, sikis, seven, et, nain, ten. So five kina is faiv kina."],"Tupela popo i faiv kina.","Two papayas are five kina."],
 "2|Numbers#2":["wave","How many is yumi?",["Yumi can be two people or a whole crowd, as long as it includes the person you are talking to.","To be exact, add a number or olgeta. Yumi tupela is the two of us, yumi tripela is the three of us, and yumi olgeta is all of us.","Mipela works the same way, but leaves the listener out: mipela tupela is the two of us, but not you."],"Kaikai bilong yumi olgeta.","Food for all of us."],
+"5|Comparing things":["lookup","Bigger, better, best",["To say bigger, put moa after the describing word: bikpela moa. Add long for than: bikpela moa long narapela, bigger than the other one.","For the biggest or the best, say winim olgeta, more than all the others. In everyday speech you will also hear tru: gutpela tru, very good or the best.","Olsem says two things are alike: longpela olsem papa, as tall as Dad."],"Mosbi em i bikpela siti winim olgeta.","Port Moresby is the biggest city of all."],
 "2|Eating together":["sniff","Food worth talking about",["Mumu is often called the national dish: meat, sweet potato and greens cooked slowly over hot stones in the ground, and shared. On the coast you may also meet kokoda, raw fish in lime juice and coconut milk, a dish well known in Fiji too.","Buai, betel nut, is chewed with daka and kambang, often while people sit and talk. It is a big part of social life and of market trade."],"Dispela mumu i swit moa!","This mumu is delicious!"],
 "2|Eating together#2":["leaf","Two ways to be full",["Pulap means full: a bag, a bus or a house can be pulap. When you have eaten enough, it is your belly that is full: bel bilong mi i pulap."],"Bilum i pulap. Bel bilong mi i pulap.","The string bag is full. I'm full."],
 "3|core":["head","Two family words to learn well",["Kandre is a general word. It covers relatives on your mother's side, such as an uncle, an aunt, a nephew or a niece, so ask if you need to know which.","Tambu means both \"forbidden\" and \"in-law\". It comes from the same Pacific root as English taboo. In many Papua New Guinean communities, people show respect to their in-laws by keeping certain rules, such as not saying their names. That is the likely link between the two meanings."],"Em i tambu bilong mi.","He is my in-law."],
@@ -3526,7 +3530,18 @@ const FR_DATA={
 "counselling": "accompagnement psychologique",
 "helpline": "ligne d’écoute",
 "to keep a name private": "garder un nom confidentiel",
-"to be safe": "être en sécurité"
+"to be safe": "être en sécurité",
+"more than": "plus que",
+"smaller, a little more": "plus petit, un peu plus",
+"to beat, to be more than": "battre, dépasser",
+"the most, more than all the others": "le plus, plus que tous les autres",
+"as, like": "aussi… que, comme",
+"very good, the best": "très bon, le meilleur",
+"very bad, the worst": "très mauvais, le pire",
+"second": "deuxième",
+"last": "dernier",
+"heavy": "lourd",
+"young": "jeune"
 },
 "t": {
 "Hello! Are you all right?": "Bonjour ! Ça va ?",
@@ -5853,7 +5868,30 @@ const FR_DATA={
 "I have money, but I didn't go to the store.": "J’ai de l’argent, mais je ne suis pas allé au magasin.",
 "I'm heating the water. The water is hot.": "Je fais chauffer l’eau. L’eau est chaude.",
 "Some verbs act on someone or something. These are called transitive verbs, and in Tok Pisin they usually end in -im: lukim, givim, baim, hatim. With nothing acted on, the -im usually goes.": "Certains verbes agissent sur quelqu’un ou quelque chose. On les appelle verbes transitifs et, en tok pisin, ils se terminent en général par -im : lukim, givim, baim, hatim. Sans complément, le -im disparaît souvent.",
-"I want to go to the market.": "Je veux aller au marché."
+"I want to go to the market.": "Je veux aller au marché.",
+"Comparing things": "Comparer",
+"This banana is bigger than the other one.": "Cette banane est plus grosse que l’autre.",
+"This pig is smaller.": "Ce cochon est plus petit.",
+"This book is better.": "Ce livre est meilleur.",
+"The road is worse now.": "La route est pire maintenant.",
+"Mum's food beats food from the store.": "La cuisine de maman vaut mieux que la nourriture du magasin.",
+"The bird of paradise is the most beautiful bird of all.": "L’oiseau de paradis est le plus bel oiseau de tous.",
+"Today is even hotter.": "Aujourd’hui, il fait encore plus chaud.",
+"My brother is as tall as Dad.": "Mon frère est aussi grand que papa.",
+"Your food is really good!": "Ta cuisine est vraiment bonne !",
+"This rain is terrible.": "Cette pluie est terrible.",
+"Lae is the second-biggest city.": "Lae est la deuxième plus grande ville.",
+"He is their last child.": "C’est leur dernier enfant.",
+"This string bag is very heavy.": "Ce bilum est très lourd.",
+"My sister is younger than me.": "Ma sœur est plus jeune que moi.",
+"To compare, put moa after the describing word, and long before the thing you compare it with. Winim olgeta means the most of all.": "Pour comparer, placez moa après l’adjectif, et long devant ce à quoi vous comparez. Winim olgeta veut dire le plus de tous.",
+"This pig is bigger than the other one.": "Ce cochon est plus gros que l’autre.",
+"The bird of paradise is the most beautiful of all.": "L’oiseau de paradis est le plus beau de tous.",
+"Bigger, better, best": "Plus grand, meilleur, le meilleur",
+"To say bigger, put moa after the describing word: bikpela moa. Add long for than: bikpela moa long narapela, bigger than the other one.": "Pour dire plus grand, placez moa après l’adjectif : bikpela moa. Ajoutez long pour « que » : bikpela moa long narapela, plus grand que l’autre.",
+"For the biggest or the best, say winim olgeta, more than all the others. In everyday speech you will also hear tru: gutpela tru, very good or the best.": "Pour le plus grand ou le meilleur, dites winim olgeta, plus que tous les autres. Dans la langue de tous les jours, on entend aussi tru : gutpela tru, très bon ou le meilleur.",
+"Olsem says two things are alike: longpela olsem papa, as tall as Dad.": "Olsem dit que deux choses se ressemblent : longpela olsem papa, aussi grand que papa.",
+"Port Moresby is the biggest city of all.": "Port Moresby est la plus grande ville de toutes."
 },
 "ui": {
 "Free Courses": "Cours gratuits",
