@@ -220,3 +220,5 @@ const SCENES = [
   [3,"Negotiating an agreement","a business partner in Kokopo discussing how to share the costs and profits of a cocoa business with the learner"],
   [3,"Discussing the news","a friend who likes to discuss the news: roads, schools, prices or the environment; ask for reasons and politely offer another view; do not state recent events as fact"]
 ];
+/* The AI Tutor shows five scenes per level. These are kept (a saved chat finds its scene by position) but not offered: 6 Seeing a patient, 7 Meeting a client, 8 Explaining exploration drilling, 9 Running a community workshop, 16 Phoning to change a meeting, 18 Witness at the village court. */
+const SCENE_OFF = new Set([6, 7, 8, 9, 16, 18]);
