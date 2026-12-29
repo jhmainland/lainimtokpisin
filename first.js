@@ -15,7 +15,7 @@ Lukim yu, Mike!|See you, Mike!`],
 Em i salim popo long maket.|She sells papayas at the market.
 Mi baim wanpela hip kaukau.|I bought one heap of sweet potato.`],
 ["Close family",`Brata bilong mi i stap long Lae.|My brother lives in Lae.
-Susa bilong mi i tisa.|My sister is a teacher.
+Susa bilong mi em i tisa.|My sister is a teacher.
 Tumbuna bilong mi i lapun.|My grandparent is old.
 Mama i stap long gaden.|Mother is in the garden.
 Papa i stap insait long haus.|Father is inside the house.

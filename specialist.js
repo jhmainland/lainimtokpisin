@@ -245,7 +245,7 @@ Wanpela saveman i mas sekim akaun.|An expert must audit the accounts.
 Klen i kisim mani bilong yusim graun.|The clan received payment for land use.
 Prais bilong gol i go daun.|The gold price is falling.
 Eksploresen laisens bilong ol i pinis.|Their exploration licence has expired.
-Wok kontrak bilong mi i tupela yia.|My work contract is for two years.`,
+Wok kontrak bilong mi em i tupela yia.|My work contract is for two years.`,
 "Community relations":`Opisa bilong komuniti i kam long Mande.|The community liaison officer comes on Monday.
 Sapos yu gat komplen, raitim long hia.|If you have a complaint, write it here.
 Kampani i mas harim krai bilong ol.|The company must hear their grievances.

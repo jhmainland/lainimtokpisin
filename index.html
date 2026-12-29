@@ -393,7 +393,9 @@ let pick=null,held=0,nextT;
 const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
 const jum=k=>(S.jum??={})[k]??={},core=k=>{const {u,l}=lessonAt(k);return u.v.slice(l.from,l.to)},
   lineKey=(k,l,j)=>`${k}-${l.lines[j][2]||`s${l.n}-${j}`}`;
-const sentWords=t=>t.replace(/[.?!,]/g,"").split(" ").map((w,i)=>i?w:w.toLowerCase());
+/* Sentence tiles: the first word loses its capital, unless it is a name (Niu Ailan, Lae, Mosbi...). */
+const PROPER=new Set(UNITS.flatMap(u=>u.v.map(v=>v[0])).filter(w=>/^[A-Z]/.test(w)).flatMap(w=>w.split(" ")));
+const sentWords=t=>t.replace(/[.?!,]/g,"").split(" ").map((w,i)=>i||PROPER.has(w)?w:w.toLowerCase());
 const tile=(id,w,extra="")=>`<button class="tile" id="t-${id.replace(":","-")}" data-a="tap" data-t="${id}" ${extra}>${esc(w)}</button>`;
 /* The five sentences come round in order. j.tp notices when a saved sentence is no longer in the list. */
 function nextSentence(k){const j=jum(k),L=jumbleList(k),at=L.findIndex(x=>x[0]===j.tp);delete j.queue;

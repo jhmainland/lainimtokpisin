@@ -53,7 +53,7 @@ Dokta i sekim blut.|The doctor checked the blood.
 Em i bin kisim operesen.|She had an operation.
 Dispela marasin i oraitim mi.|This medicine cured me.
 Mi orait gen.|I'm well again.
-Helt bilong pikinini i bikpela samting.|A child's health is an important matter.
+Helt bilong pikinini em i bikpela samting.|A child's health is an important matter.
 Dispela wara i sef long dring.|This water is safe to drink.
 Wasman i was long haus sik.|The guard keeps watch at the hospital.`,
 "Birth and death":`Meri i gat bel.|The woman is pregnant.
@@ -149,7 +149,7 @@ Tupela pikinini i wanmak.|The two children are the same size.
 Mi laik save moa yet.|I want to know even more.
 Dispela wok i hat.|This job is hard.
 Skul i impoten tru.|School is very important.
-Graun i bikpela samting long mipela.|Land is an important matter to us.
+Graun em i bikpela samting long mipela.|Land is an important matter to us.
 Wanpela samting i rong.|Something is wrong.
 Em i kros long samting nating.|He is angry about something unimportant.
 Yu laikim wanem kain musik?|What kind of music do you like?
@@ -348,7 +348,7 @@ Em i tok osem.|He said it like that.`,
 "Everyday expressions":`Em tasol, tenkyu.|That's all, thank you.
 Olaman, pis i bikpela!|Wow, the fish is big!
 Yu bilong Lae, laka?|You're from Lae, right?
-Dispela man ya i tisa.|This man here is a teacher.
+Dispela man ya em i tisa.|This man here is a teacher.
 No wari, mi ken wet.|No worries, I can wait.
 Sori tru, mi let.|Very sorry, I'm late.
 Larim i stap, bai mi stretim.|Leave it alone, I'll fix it.

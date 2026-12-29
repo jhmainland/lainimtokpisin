@@ -137,7 +137,7 @@ const UNITS = [
 
 { lv: 3, tp: "Tingting bilong mi", en: "Giving a view",
   g: [
-    ["Ting olsem introduces an opinion.", "Mi ting olsem skul i bikpela samting.", "I think that school is important."],
+    ["Ting olsem introduces an opinion.", "Mi ting olsem skul em i bikpela samting.", "I think that school is important."],
     ["Long wanem gives a reason, in the middle of a sentence.", "Mi no wanbel, long wanem dispela i no stret.", "I don't agree, because this is not right."],
     ["Compare with moa long.", "Rot i bagarap moa long bipo.", "The road is worse than before."],
     ["Maski concedes a point.", "Maski em i hatwok, yumi mas traim.", "Even though it is hard work, we must try."]
