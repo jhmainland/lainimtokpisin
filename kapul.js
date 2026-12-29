@@ -199,6 +199,12 @@ const KAPUL_PIC={
   374,
   "Kapul the tree kangaroo resting on a rock"
  ],
+ "flaengfoks": [
+  "guide/flaengfoks.webp",
+  559,
+  532,
+  "A flying fox holding the flag of Vanuatu"
+ ],
  "face": [
   "guide/face.webp",
   200,
