@@ -1,31 +1,32 @@
 # Lainim Tok Pisin
 
-Prototype online Tok Pisin course: 16 sub-courses of short lessons (four are specialist: health, law, mining and NGO work), over 1,300 words, an AI conversation tutor and three exams aimed at CEFR A2, B1 and B2.
+Free online Tok Pisin course, in English and French: 16 chapters of short lessons in four volumes (Volume IV is specialist Tok Pisin for health, law, mining and NGO work), over 1,300 words, an AI conversation tutor and three exams aimed at CEFR A1, A2 and B1.
 
-**Status:** the Tok Pisin was drafted with AI and has not been checked by fluent speakers. The exam levels are targets, not validated or accredited.
+**Status:** the Tok Pisin was drafted with AI and is awaiting review by a Papua New Guinean speaker. The exam levels are targets, not validated or accredited.
 
 ## Files
 
 - `content.js`: the core lessons and role-play scenes. Add new items at the end of a list, because saved progress depends on position.
-- `early.js`: word lists and sentences for sub-courses 1 to 6, ordered so that sentences use words already taught.
+- `early.js`: word lists and sentences for chapters 1 to 6, ordered so that sentences use words already taught.
 - `drills.js`: three drill sentences for every grammar point, and Kapul's notes on single lessons.
 - `languages.js`: the language page that opens first, its flags, and which language pairs are ready.
 - `pages.js`: the text of About Tok Pisin, Sounds and alphabet, and Contact, and the donation link (`DONATE_URL`, empty for now).
 - `vocab.js`: the extended word lists, grouped by theme, with English sources. Add new words at the end of a unit's last group.
-- `specialist.js`: the four Level 3 specialist sub-courses.
+- `specialist.js`: the four specialist chapters (Volume IV, Level 3).
 - `grammar.js`: extra grammar points based on the Handbook of Tok Pisin.
 - `sentences.js`: example sentences for every themed lesson. Practice questions are built from them, and the page stops with an error if any word is unused.
-- `first.js`: the title and extra sentences for Lesson 1 of each sub-course.
+- `first.js`: the title and extra sentences for Lesson 1 of each chapter.
 - `exams.js`: the three papers, one per level, and the function that picks their 20 vocabulary questions from the lessons.
 - `guide/`: pictures of Kapul, the tree kangaroo guide.
-- `covers/`: pictures and cloth texture for the three volume covers, and the paddles (pul) that mark the "Before you begin" list.
+- `covers/`: pictures and cloth texture and open books for the four volume covers, and the paddles (pul) that mark the "Before you begin" list.
 - `art/`: canoes, paddles and scenes cut from old-style drawings. Plain paddle = not finished, painted paddle = finished; one canoe for each level and volume. The drawings come from old lithographs: do not add to them or redraw them.
-- `kapul.js`: which picture goes where, with one grammar tip and one broad cultural fact per sub-course.
+- `kapul.js`: which picture goes where, with one grammar tip and one broad cultural fact per chapter.
 - `hirimotu.js`: ten first phrases in Hiri Motu, an extra at the end of Level 3.
 - `listen.js`: two questions after each "Listen and read" dialogue.
 - `quiz.js`: the eight questions in the "Find my level" pop-up. It marks itself, without the AI.
 - `jumble.js`: word jumble and sentence building for every lesson, made from its own sentences unless a list is written by hand.
 - `index.html`: styles, page and app code. There is no build step.
+- `fr/`: the French site. `fr/site.js` is a complete French copy built from the English files, with its own copies of the pictures. Edit the English files, then rebuild the French copy; do not edit `fr/site.js` by hand.
 
 ## Run it
 
@@ -63,3 +64,8 @@ German word origins also draw on Engelberg and Stolberg (2017), https://ids-pub.
 - The French site is `fr/site.js` plus the pictures in `fr/`. It is built from the English files, the French texts (`FR_DATA`, English to French) and the code that puts them in place (`LANG`). Do not edit it by hand: change the English, translate the changed texts, then rebuild. Each part of `fr/site.js` starts with a `/* ==== name ==== */` line.
 - Some pages are written separately for French speakers: About Tok Pisin (French creoles), Sounds, and Contact and Donate.
 - The two sites meet only in `LTP` in `index.html`, which swaps one for the other. Progress is saved separately for each language.
+
+
+## Illustrations
+
+The illustrations of Papua New Guinean life and seafaring are adapted from nineteenth-century lithographs and engravings, principally drawn from Jules Dumont d'Urville's *Atlas historique* (1833) and Otto Finsch's *Samoafahrten* (1888). Only the paper around them has been removed: do not add to them or redraw them.
