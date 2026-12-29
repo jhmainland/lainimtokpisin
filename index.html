@@ -422,7 +422,9 @@ function buildBlock(k){const L=jumbleList(k),j=jum(k);if(!L.length)return"";
 const plain=t=>String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/\u0153/g,"oe").replace(/\([^)]*\)/g,"").replace(/['\u2019]/g,LANG.fr?" ":"").replace(/[^a-z\s]/g," ").replace(/\s+/g," ").trim(),bare=t=>plain(t).replace(LANG.fr?/^((le|la|les|l|un|une|des|du|de|d|se|s|etre|avoir|a) )+(?=.)/:/^(to|a|an|the) (?=.)/,"");
 const ALLV=UNITS.flatMap(u=>u.v),meanings=v=>[v[1],...v[1].replace(/\([^)]*\)/g,"").split(/[,;:?]/)].map(bare).filter(Boolean);
 /* Any meaning on the card counts, and so does another course word with exactly the same meaning. One slip in a longer English word is let through; Tok Pisin spelling is checked. */
-const quizOk=(v,to,t)=>{if(to==="tp")return ALLV.some(x=>(x===v||x[1]===v[1])&&spell(x[0])===spell(t));
+/* A spelling given in the meaning, such as "(also manki)", counts too. */
+const alsoSpelt=v=>(String(v[1]).match(/\((?:also|aussi) ([^)]*)\)/)?.[1]||"").split(/,| or | ou /).map(x=>x.trim()).filter(Boolean);
+const quizOk=(v,to,t)=>{if(to==="tp")return ALLV.some(x=>(x===v||x[1]===v[1])&&[x[0],...alsoSpelt(x)].some(w=>spell(w)===spell(t)));
   const want=ALLV.filter(x=>x[0]===v[0]).flatMap(meanings),said=[t,...t.split(/[,;\/]| or | ou /)].map(bare).filter(Boolean);return said.some(a=>want.some(w=>a===w||w.length>4&&near(a,w)))};
 const deal=(k,flip)=>{const n=core(k).length,q=(S.wq??={})[k],old=q?.dir,half=mix([...Array(n).keys()].map(i=>i<n/2?"en":"tp")),dir=flip&&old?old.map(d=>d==="en"?"tp":"en"):half;S.wq[k]={dir,deck:mix([...Array(n).keys()]).map(i=>[i,dir[i]]),miss:[]}};
 function quizBlock(k){fitList(k);const q=S.wq?.[k],W=core(k),name=v=>esc(asWord(v));
