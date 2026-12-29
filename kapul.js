@@ -4,7 +4,7 @@ const KAPUL = [
 {g:["English speakers often look for a word for \"is\". You don't need one. Say who, then say what.","Mi Kapul.","I am Kapul."],
  c:["Papua New Guinea has more than 800 languages. Tok Pisin helps people from different places talk to each other.","Yu save long wanem tok ples?","Which local languages do you know?"]},
 {g:["Don't add -s for a plural. A number, or ol, does that job.","Tupela buk, ol buk.","Two books, the books."],
- c:["Markets have a big role in daily life. They are places to buy, sell and meet people.","Maket i op long wanem taim?","What time does the market open?"]},
+ c:["Markets have a big role in daily life. They are places to buy, sell and meet people.","Mi laik go long maket.","I want to go to the market."]},
 {g:["Read bilong as \"of\" and the word order makes sense.","Haus bilong papa bilong mi.","The house of my father."],
  c:["Family reaches far beyond parents and children. Your wantoks, people who share your language or home area, are part of it too. Wantoks help each other with food, a place to stay, school fees or finding work, and they can count on the same help in return.","Wantok i save helpim wantok.","Wantoks help each other."]},
 {g:["You don't have to mark tense in every sentence. If the time is clear, a plain verb is fine.","Asde mi go long maket.","Yesterday I went to the market."],
