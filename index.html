@@ -217,7 +217,7 @@ const HELLO=["Gude! Mi Kapul. Mi stap hia bilong helpim yu long lainim Tok Pisin
 const kh=(pose,h)=>`<div class="kh">${kapulPic(pose)}<div>${h}</div></div>`,wk=(pose,h)=>`<div class="wk">${kapulPic(pose)}<div>${h}</div></div>`;
 $("nav-k").innerHTML=kapulPic("face");
 $("nav-l").innerHTML=FLAGS[SIDE]+FLAGS.tpi;
-const pickCard=(name,set,k,on)=>`<label class="lang"><input type="radio" name="${name}" value="${k}" ${on?"checked":""}><span class="fl">${FLAGS[k]}</span><b lang="${k}">${esc(set[k][0])}</b></label>`;
+const pickCard=(name,set,k,on,fr)=>`<label class="lang"><input type="radio" name="${name}" value="${k}" ${on?"checked":""}><span class="fl">${FLAGS[k]}</span><b lang="${k}">${esc(fr&&set[k][2]||set[k][0])}</b></label>`;
 /* The lessons show exactly what is in the content files. Nobody can change the Tok Pisin from the page. */
 const tx=(id,t)=>t;
 /* A phrase that is a question is shown with its question mark: yu orait? The data leaves it off, so the phrase can be found inside sentences. */
@@ -304,7 +304,7 @@ const V={
 languages(){const [a,b]=(S.pick||S.pair||"en-tpi").split("-"),k=a+"-"+b,ok=READY.includes(k),fr=a==="fr";
   return `<section class="band front"><div class="in"><div class="fronthead">${kapulPic("wave")}<h1>Welkam!</h1></div>
   <div class="pair"><fieldset><legend>${fr?"Je parle":"I speak"}</legend><div class="langs">${Object.keys(SPEAK).map(x=>pickCard("speak",SPEAK,x,x===a)).join("")}</div></fieldset>
-  <fieldset><legend>${fr?"J\u2019apprends":"I am learning"}</legend><div class="langs">${Object.keys(LEARN).map(x=>pickCard("learn",LEARN,x,x===b)).join("")}</div></fieldset></div>
+  <fieldset><legend>${fr?"J\u2019apprends":"I am learning"}</legend><div class="langs">${Object.keys(LEARN).map(x=>pickCard("learn",LEARN,x,x===b,fr)).join("")}</div></fieldset></div>
   <div class="frontgo"><p role="status">${ok?"":esc(PLANNED[k][0])}</p><button class="go" data-a="langgo">${ok?(fr?"Commencer":"Start"):esc(PLANNED[k][1])}</button></div></div></section>`},
 /* Kapul's speech bubble pops up when it scrolls into view, once per visit. */
 home(){const [href,label]=nextUp(),c=doneCount();
