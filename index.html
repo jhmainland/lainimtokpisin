@@ -193,7 +193,9 @@ const realFixes=(L,said)=>(Array.isArray(L)?L:[]).filter(x=>x?.better&&norm(x.be
 const LV={1:"A1: very common words, short main clauses, present, past and future",2:"A2: connected sentences, routines, conditions, narrative, advice",3:"B1: argument, concession, relative clauses, unreal conditions, register"};
 const ask=async(prompt,o={})=>{const s=await aiP;if(!s)throw{code:"none"};return s.json(LANG.fr?prompt+"\n\nIMPORTANT: this learner speaks French, not English. Wherever the instructions above ask for English (comments, explanations, translations, reasons, questions or options), write natural French instead and address the learner as vous. If the learner writes in French, treat it as you would English. Keep the JSON keys in English.":prompt,{cache:false,modelTier:"default",...o})};
 const why=e=>({none:"The AI is not available in this view. Open the page in Claude while signed in.",not_granted:"You have turned the AI off for this page, so this part can't run.",rate_limited:"You have reached a usage limit. Wait a little and try again.",quality:"The new items did not pass the quality check. Try again."}[e?.code]||"That didn't work. Your answers are kept, so you can try again.");
-async function run(k,f){if(B[k])return;B[k]=1;delete E[k];draw();try{await f()}catch(e){E[k]=why(e)}delete B[k];keep();draw()}
+/* Where the AI is not there at all (the site outside Claude), Kapul says so in his pop-up instead of an error line. */
+const NO_AI="Sorry, the AI features are not available yet. Watch this space!";
+async function run(k,f){if(B[k])return;B[k]=1;delete E[k];draw();let none=0;try{await f()}catch(e){if(e?.code==="none")none=1;else E[k]=why(e)}delete B[k];keep();draw();if(none)kapulSays(null,NO_AI)}
 const errs=k=>E[k]?`<p class="err" role="alert">${esc(E[k])}</p>`:"";
 const opts=q=>{let h=7;for(const c of q[0]+q[1])h=(h*31+c.charCodeAt(0))>>>0;const a=[1,2,3];for(let i=2;i>0;i--){h=(h*1103515245+12345)>>>0;const j=(h>>>8)%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
 
@@ -224,7 +226,7 @@ const kapul=(id,t,label,pose="sit")=>`<div class="kapul ${pose}">${kapulPic(pose
 /* Feedback is spoken by Kapul, who leans in from the left edge of the screen. He stays until he is closed or another page opens;
    the button under the text brings him back. */
 const feedback=k=>S.fb[k]?`<p style="margin:14px 0 0"><button data-a="fbshow" data-k="${k}">Read Kapul's feedback again</button></p>`:"";
-function kapulSays(k){const f=S.fb[k];document.querySelector(".peek")?.remove();if(!f)return;const back=document.activeElement?.id,d=document.createElement("div");d.className="peek";d.setAttribute("role","dialog");d.setAttribute("aria-label","Kapul's feedback");
+function kapulSays(k,msg){const f=msg?{verdict:msg,fixes:[]}:S.fb[k];document.querySelector(".peek")?.remove();if(!f)return;const back=document.activeElement?.id,d=document.createElement("div");d.className="peek";d.setAttribute("role","dialog");d.setAttribute("aria-label",msg?"Kapul":"Kapul's feedback");
   d.innerHTML=`${kapulPic("point")}<div class="peek-say"><button class="peek-x" aria-label="Close">\u00d7</button><p class="peek-1">${esc(f.verdict)}</p>${realFixes(f.fixes).map(x=>`<p><s>${esc(x.you)}</s><br><span class="tp" lang="tpi">${esc(x.better)}</span><br><span class="note">${esc(x.why)}</span></p>`).join("")}${f.next&&!/-l\d+$/.test(k)?`<p>${esc(f.next)}</p>`:""}</div>`;
   document.body.append(d);const x=d.querySelector(".peek-x"),shut=()=>{removeEventListener("keydown",esc1);removeEventListener("hashchange",gone);d.classList.add("out");setTimeout(()=>d.remove(),300);if(d.contains(document.activeElement))$(back)?.focus({preventScroll:true})},gone=()=>{removeEventListener("keydown",esc1);removeEventListener("hashchange",gone);d.remove()},esc1=e=>e.key==="Escape"&&shut();
   x.addEventListener("click",shut);addEventListener("keydown",esc1);addEventListener("hashchange",gone);x.focus({preventScroll:true})}
