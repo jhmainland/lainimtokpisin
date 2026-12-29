@@ -116,6 +116,8 @@ Papa i kros long mi.|Father is angry with me.
 Mi pilim sori long em.|I feel sorry for her.
 Tarangu, em i no gat famili.|Poor thing, he has no family.`,
 "Linking a story":`Bihain long kaikai mipela i slip.|After the meal we slept.
+Mi no kam long wanem mi sik.|I didn't come because I was sick.
+Mipela i stap long haus bikos ren i pundaun.|We stayed at home because it was raining.
 Wasim han paslain long kaikai.|Wash your hands before the meal.
 Ren i kam, olsem na mipela i stap long haus.|It rained, so we stayed at home.
 Mipela i wokabaut inap long tudak.|We walked until dark.
