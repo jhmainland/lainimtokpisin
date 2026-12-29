@@ -209,8 +209,8 @@ const SCENES = [
   [3,"Running a community workshop","a woman at a village workshop on water, answering an NGO facilitator played by the learner; at first she doubts that NGOs come back"],
   // Added later. Keep new scenes at the end: a saved chat remembers its scene by position.
   [1,"Asking the way","a helpful person at a bus stop in Port Moresby; the learner is looking for the hospital, the bank or a shop"],
-  [1,"Checking in at a guest house","the person at the desk of a small guest house in Goroka, welcoming a new guest, the learner"],
-  [1,"Talking about family and work","a friendly passenger sitting next to the learner on a flight to Mount Hagen"],
+  [1,"Checking in at a hotel","the person at the front desk of a small hotel in Goroka, welcoming a new guest, the learner"],
+  [1,"Talking about family","a friendly passenger sitting next to the learner on a flight to Mount Hagen, chatting about family"],
   [2,"Going to the rugby league","a keen rugby league fan making plans to watch a match with the learner; do not state real results"],
   [2,"Planning a boat trip","a boat operator in Alotau talking through times, weather, price and what to bring"],
   [2,"Cooking a mumu","an aunt preparing a mumu, an earth oven meal, who explains the steps and gives the learner jobs"],

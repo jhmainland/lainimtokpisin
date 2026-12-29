@@ -219,8 +219,8 @@ const SCENES = [
   [3,"Running a community workshop","a woman at a village workshop on water, answering an NGO facilitator played by the learner; at first she doubts that NGOs come back"],
   // Added later. Keep new scenes at the end: a saved chat remembers its scene by position.
   [1,"Asking the way","a helpful person at a bus stop in Port Moresby; the learner is looking for the hospital, the bank or a shop"],
-  [1,"Checking in at a guest house","the person at the desk of a small guest house in Goroka, welcoming a new guest, the learner"],
-  [1,"Talking about family and work","a friendly passenger sitting next to the learner on a flight to Mount Hagen"],
+  [1,"Checking in at a hotel","the person at the front desk of a small hotel in Goroka, welcoming a new guest, the learner"],
+  [1,"Talking about family","a friendly passenger sitting next to the learner on a flight to Mount Hagen, chatting about family"],
   [2,"Going to the rugby league","a keen rugby league fan making plans to watch a match with the learner; do not state real results"],
   [2,"Planning a boat trip","a boat operator in Alotau talking through times, weather, price and what to bring"],
   [2,"Cooking a mumu","an aunt preparing a mumu, an earth oven meal, who explains the steps and gives the learner jobs"],
@@ -5830,7 +5830,9 @@ const FR_DATA={
 "Listen out for the phrase yu lewa bilong mi in Anita, a song by the Papua New Guinean singer John Wong.": "Tendez l’oreille : on entend yu lewa bilong mi dans Anita, une chanson du chanteur papou-néo-guinéen John Wong.",
 "Anita, you are my darling.": "Anita, tu es mon amour.",
 "to say, speech, language": "dire, parole, langue",
-"to talk, to chat, conversation": "parler, bavarder, conversation"
+"to talk, to chat, conversation": "parler, bavarder, conversation",
+"Checking in at a hotel": "Arriver à l’hôtel",
+"Talking about family": "Parler de la famille"
 },
 "ui": {
 "Free Courses": "Cours gratuits",
@@ -6785,7 +6787,7 @@ lesson(i,n){const u=UNITS[i],l=les(i,n),k="u"+(i+1),id=`${k}-l${n}`,jk=lessonKey
     jumps=`<div class="jumps-bar"><div class="jumps" role="navigation" aria-label="Parts of this lesson">${live.map(j=>`<button data-a="jump" data-to="part-${j}">${names[j]}</button>`).join("")}</div></div>`;
   return `<section class="band sun"><div class="in">${topline([`unit-${i+1}`,chapter(i)],...around)}</div><div class="in side"><div><h1 style="margin-top:8px">${esc(l.title)}</h1><p>Lesson ${n+1} of ${1+u.lessons.length}. ${l.to-l.from} words, all used below.</p></div><div class="sea">${fleet(i,"boat")}</div></div></section>`+jumps+live.map((j,c)=>parts[j].replace(/class="band(?: soft)?"/,`id="part-${j}" class="band part${c%2?" soft":""}"`)).join("")},
 talk(){const c=S.chat;
-  if(!c)return `<section class="band sun"><div class="in">${wk("laptop",`<h1>Talk with the AI tutor</h1><p>Pick a scenario and chat to AI in Tok Pisin. It will keep to your level and gently correct you if you make an error.</p>`)}</div></section><section class="band"><div class="in">${LEVELS.map(l=>`<div class="lv"><div><h2>${l.name}</h2><p class="note">${l.cefr}</p>${boat(l.n)}</div><div class="units">${SCENES.map((s,i)=>s[0]===l.n&&!SCENE_OFF.has(i)?`<p class="row" style="justify-content:space-between;max-width:none;border-bottom:1px solid var(--line);padding-bottom:12px"><b>${esc(s[1])}</b><button data-a="scene" data-i="${i}">Start</button></p>`:"").join("")}</div></div>`).join("")}</div></section><div class="scene ples">${art("haus-bikpela")}</div>`;
+  if(!c)return `<section class="band sun"><div class="in">${wk("laptop",`<h1>Talk with the AI tutor</h1><p>Pick a scenario and chat to AI in Tok Pisin. It will keep to your level and gently correct you if you make an error.</p>`)}</div></section><section class="band"><div class="in">${LEVELS.map(l=>`<div class="lv"><div><h2>${l.name}</h2><p class="note">${l.cefr}</p>${boat(l.n)}</div><div class="units">${SCENES.map((s,i)=>s[0]===l.n&&!SCENE_OFF.has(i)?`<p class="row" style="justify-content:space-between;align-items:center;flex-wrap:nowrap;gap:16px;max-width:none;border-bottom:1px solid var(--line);padding-bottom:12px"><b>${esc(s[1])}</b><button data-a="scene" data-i="${i}" style="flex:none">Start</button></p>`:"").join("")}</div></div>`).join("")}</div></section><div class="scene ples">${art("haus-bikpela")}</div>`;
   return `<section class="band sun"><div class="in">${wk("laptop",`<h1>${esc(SCENES[c.i][1])}</h1><button data-a="endchat">Choose another scene</button>`)}</div></section><section class="band soft"><div class="in"><div class="talk" aria-live="polite">${c.m.map((m,j)=>m.me?`<div class="me">${esc(m.t)}</div>`:`<div class="kf">${kapulPic("face")}<span class="tp">${esc(m.t)}</span>${S.show["c"+j]?`<br><span class="note">${esc(m.en)}</span>`:""}${m.fix?.better?`<div class="fix">Better: <span class="tp">${esc(m.fix.better)}</span><br><span class="note">${esc(m.fix.why)}</span></div>`:""}<div class="row" style="margin-top:10px"><button data-a="show" data-k="c${j}">${S.show["c"+j]?"Hide":"Show"} English</button>${say(m.t)}</div></div>`).join("")}${B.chat?`<div class="note">Writing…</div>`:""}</div>${errs("chat")}
   <form data-f="chat">${area("chat-in","Write in Tok Pisin. English is fine if you are stuck")}<div class="row" style="margin-top:10px"><button class="go" ${B.chat?"disabled":""}>Send</button>${micB("chat-in")}</div></form>${mic?`<p class="note" style="margin-top:12px">Speech recognition is not trained on Tok Pisin. Check the text before you send it.</p>`:""}</div></section>`},
 exams(){return `<section class="band sun"><div class="in">${wk("read",`<h1>Towards Tok Pisin Accreditation</h1><p>These exams are designed to provide you with an AI-assessed goal for your Tok Pisin language progress. In time, we want to work with partners to have tests taken under exam conditions and marked in Papua New Guinea, providing a form of formal accreditation of Tok Pisin as exists for languages such as English (TOEFL), French (DALF/DELF) and Chinese (HSK). This would also create income for Papua New Guineans.</p>`)}</div></section>
