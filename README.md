@@ -9,6 +9,8 @@ Free online Tok Pisin course, in English and French: 16 chapters of short lesson
 - `content.js`: the core lessons and role-play scenes. Add new items at the end of a list, because saved progress depends on position.
 - `early.js`: word lists and sentences for chapters 1 to 6, ordered so that sentences use words already taught.
 - `drills.js`: three drill sentences for every grammar point, and Kapul's notes on single lessons.
+- The Word Drill (`#words` in `index.html`) uses the words being reviewed: those of finished lessons, plus or minus any switched on or off in the Dictionary (`S.rw`). Rounds have up to 20 words. A right answer brings a word back after 1, 3, 7, 14 and then 30 days (`SR_DAYS`), a miss starts it again (`S.sr`), and when nothing is due the round is random. It is the same drill as in the French course. `tools/checks/words.py` tests it on both sides.
+- On 30 December 2026 the drill was added to `fr/site.js` directly, with its French texts, because `freeze.py` is not in this repository. Before rebuilding the French copy, carry over those texts (the entries from "Drill your words" on, and the patterns marked "Word Drill") or they will be lost.
 - `pacific/`: the front page shared with the French course (https://github.com/jhmainland/frenchforjesse): choose a course, and sign in with a username that works in both. On the public site, the flags in either course open it.
 - `names.js`: usernames, shared with the French course. The same file is in both repositories, so change both together. It holds the two Firebase values, which are public by design; if they are emptied, usernames are hidden.
 - `languages.js`: the language page that opens first, its flags, and which language pairs are ready.
