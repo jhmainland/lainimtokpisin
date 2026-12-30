@@ -6233,6 +6233,7 @@ const FR_DATA={
 "Nothing found": "Aucun résultat",
 "A tall thatched house on posts over the water, with people on the walkway and a canoe": "Une haute maison au toit de chaume sur pilotis au-dessus de l’eau, avec des gens sur la passerelle et une pirogue",
 "The outrigger frame of a canoe, resting on the water": "Le balancier d’une pirogue, posé sur l’eau",
+"Houses on posts over the water, with a long canoe of paddlers and a sailing canoe": "Des maisons sur pilotis au-dessus de l’eau, avec une longue pirogue de pagayeurs et une pirogue à voile",
 "Your results": "Vos résultats",
 "Read both texts and answer.": "Lisez les deux textes et répondez.",
 "Write in Tok Pisin. English is fine if you are stuck": "Écrivez en tok pisin. Le français est accepté si vous êtes bloqué",
@@ -6836,7 +6837,7 @@ const oneSentence=(i,n)=>{const id=`u${i+1}-l${n}`;return `${kh("quill",`<h2>One
 const nextUp=()=>{for(let i=0;i<UNITS.length;i++){if(!S.done[i])return[`unit-${i+1}-0`,UNITS[i].first.title];const l=UNITS[i].lessons.find(l=>!S.les[`${i+1}-${l.n}`]);if(l)return[`unit-${i+1}-${l.n}`,l.title]}return["exams","the exams"]};
 /* Pictures from old drawings of canoes and houses (art/). Decorative ones have an empty description. */
 /* Real sizes of the pictures, so the page keeps their space while they load and never jumps. */
-const ART={"haus-antap":[860,774],"kanu-ama":[653,165],"haus-bikpela":[680,447],"haus-win":[640,482],"kanu-antap":[640,292],"kanu-braun":[900,154],"kanu-braun-hul":[857,114],"kanu-hap":[1066,287],"kanu-haus":[760,199],"kanu-insait":[640,345],"kanu-sel":[720,462],"paris":[1300,498],"pul":[315,53],"solwara":[1300,430],"wara":[900,39]};
+const ART={"haus-antap":[860,774],"kanu-ama":[653,165],"ples-wara":[1300,931],"haus-bikpela":[680,447],"haus-win":[640,482],"kanu-antap":[640,292],"kanu-braun":[900,154],"kanu-braun-hul":[857,114],"kanu-hap":[1066,287],"kanu-haus":[760,199],"kanu-insait":[640,345],"kanu-sel":[720,462],"paris":[1300,498],"pul":[315,53],"solwara":[1300,430],"wara":[900,39]};
 const art=(f,cls="",alt="")=>`<img class="art ${cls}" src="fr/art/${f}.webp" width="${ART[f]?.[0]}" height="${ART[f]?.[1]}" alt="${alt}">`;
 /* Each level has its own canoe: 1 seen from above, 2 with a roof, 3 under sail. */
 const BOAT={1:"kanu-antap",2:"kanu-haus",3:"kanu-sel"},boat=(n,cls="")=>art(BOAT[n],"boat "+cls);
@@ -6933,7 +6934,7 @@ lesson(i,n){const u=UNITS[i],l=les(i,n),k="u"+(i+1),id=`${k}-l${n}`,jk=lessonKey
 grammar(){const L=(i,n)=>[UNITS[i].first,...UNITS[i].lessons][n],out=UNITS.map((u,i)=>{const items=[UNITS[i].first,...UNITS[i].lessons].map((_,n)=>{const P=n?introAt(i,n+1):pointsFor(i,1),G=P?[...(n===0?[KAPUL[i].g]:[]),...P.filter(j=>!SAID[i]?.includes(j)).map(j=>UNITS[i].g[j])]:[],at=`<a class="note" href="#unit-${i+1}-${n}"><span>Lesson ${n+1}</span> · <span>${esc(L(i,n).title)}</span></a>`;
     return [...G.map(g=>`<div class="libi"><p>${esc(g[0])}</p><p class="tp">${esc(g[1])}</p><p class="note">${esc(g[2])}</p>${at}</div>`),...NOTE_AT.filter(x=>x.i===i&&x.n===n+1&&(NOTES[x.key][6]!=="fr"||LANG.fr)).map(({key,id})=>{const [,t,ps,tp,en]=NOTES[key];return `<div class="libi"><h3>${esc(t)}</h3>${ps.map(x=>`<p>${esc(x)}</p>`).join("")}<p class="tp">${esc(tx(`u${i+1}-n${id}`,tp))}</p><p class="note">${esc(en)}</p>${at}</div>`})].join("")}).join("");
     return `<div class="libg"><h2><a href="#unit-${i+1}">${esc(chapter(i))}</a></h2>${items}</div>`}).join("");
-  return `<section class="band sun"><div class="in">${wk("read",`<h1>Grammar tips</h1><p>Every grammar tip and note from Kapul, in the order the course teaches them.</p>`)}${libSearch("Search the grammar tips")}</div></section><section class="band"><div class="in lib">${out}</div></section>`},
+  return `<section class="band sun"><div class="in">${wk("read",`<h1>Grammar tips</h1><p>Every grammar tip and note from Kapul, in the order the course teaches them.</p>`)}${libSearch("Search the grammar tips")}</div></section><section class="band"><div class="in lib">${out}</div></section><div class="scene ples end">${art("ples-wara","","Houses on posts over the water, with a long canoe of paddlers and a sailing canoe")}</div>`},
 dictionary(){const seen=new Set(),W=[];UNITS.forEach((u,i)=>[u.first,...u.lessons].forEach((l,n)=>u.v.slice(l.from,l.to).forEach((v,j)=>{const k=v[0].toLowerCase()+"|"+v[1];if(seen.has(k))return;seen.add(k);W.push({v,key:`u${i+1}-v${l.from+j}`,i,n,t:l.title})})));
   W.sort((a,b)=>a.v[0].toLowerCase().replace(/[^a-z]/g,"").localeCompare(b.v[0].toLowerCase().replace(/[^a-z]/g,""))||a.v[0].localeCompare(b.v[0]));
   const by={};W.forEach(w=>(by[w.v[0].replace(/[^A-Za-z]/,"").charAt(0).toUpperCase()||"#"]??=[]).push(w));
