@@ -13,14 +13,13 @@ var NAMES = (() => {
   const url = n => `https://firestore.googleapis.com/v1/projects/${CLOUD.project}/databases/(default)/documents/learners/${id(n)}?key=${CLOUD.key}`;
   const on = !!(CLOUD.project && CLOUD.key) && !window.claude?.use && (location.protocol !== "file:" || !!CLOUD.test);
   // Only finished work travels: half-typed answers stay on the device.
-  const part = s => s && { ...(s.v ? { v: s.v } : {}), ...(s.ord ? { ord: s.ord } : {}), done: s.done || {}, les: s.les || {}, results: (s.results || []).slice(0, 30), ...(s.rw ? { rw: s.rw } : {}) };
-  const some = p => p && (Object.keys(p.done).length || Object.keys(p.les).length || p.results.length || Object.keys(p.rw || {}).length);
+  const part = s => s && { ...(s.v ? { v: s.v } : {}), ...(s.ord ? { ord: s.ord } : {}), done: s.done || {}, les: s.les || {}, results: (s.results || []).slice(0, 30), ...(s.rw ? { rw: s.rw } : {}), ...(s.sr ? { sr: s.sr } : {}) };
+  const some = p => p && (Object.keys(p.done).length || Object.keys(p.les).length || p.results.length || Object.keys(p.rw || {}).length || Object.keys(p.sr || {}).length);
   const same = (a, b) => { const f = x => x && typeof x === "object" ? Array.isArray(x) ? x.map(f) : Object.keys(x).sort().map(k => [k, f(x[k])]) : x; return JSON.stringify(f(a)) === JSON.stringify(f(b)) };
-  // Adds two sets of progress together. Nothing finished is ever lost, and for each review switch the newest choice wins.
+  // Adds two sets of progress together. Nothing finished is ever lost, and for each review switch (rw) and each word's place in the spaced review (sr), the newest wins.
   // If the lessons have been reordered since one of them was saved (v or ord), only its exam results still count.
-  const join2 = (a, b) => { if (!a || !b) return a || b; const ok = a.v === b.v && a.ord === b.ord, ids = new Set(a.results.map(r => r.id)), rw = { ...a.rw };
-    if (ok) Object.entries(b.rw || {}).forEach(([k, x]) => { if (!(rw[k]?.[0] >= x[0])) rw[k] = x });
-    return { ...a, done: { ...(ok && b.done), ...a.done }, les: { ...(ok && b.les), ...a.les }, results: [...a.results, ...b.results.filter(r => !ids.has(r.id))].sort((x, y) => y.ts - x.ts).slice(0, 30), ...(a.rw || b.rw ? { rw } : {}) } };
+  const join2 = (a, b) => { if (!a || !b) return a || b; const ok = a.v === b.v && a.ord === b.ord, ids = new Set(a.results.map(r => r.id)), newest = k => { const o = { ...a[k] }; if (ok) Object.entries(b[k] || {}).forEach(([w, x]) => { if (!(o[w]?.[0] >= x[0])) o[w] = x }); return a[k] || b[k] ? { [k]: o } : {} };
+    return { ...a, done: { ...(ok && b.done), ...a.done }, les: { ...(ok && b.les), ...a.les }, results: [...a.results, ...b.results.filter(r => !ids.has(r.id))].sort((x, y) => y.ts - x.ts).slice(0, 30), ...newest("rw"), ...newest("sr") } };
   // The whole record of a username, or null when there is none.
   const read = async n => { const r = await fetch(url(n), { cache: "no-store" }); if (r.status === 404) return null; if (!r.ok) throw r.status; const f = (await r.json()).fields || {}, o = {}; Object.keys(KEYS).forEach(k => { if (f[k]) o[k] = part(JSON.parse(f[k].stringValue)) }); if (f.name) o.name = tidy(f.name.stringValue); return o };
   // Writes only the courses given and leaves the others as they are.
