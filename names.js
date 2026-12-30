@@ -1,8 +1,8 @@
 // Usernames, shared by every course: one username, with each course's progress kept apart under it, so that it follows a learner from phone to laptop.
 // The same file is in the lainimtokpisin and frenchforjesse repositories. Change both together.
 // Progress is kept in a free Firebase project (Cloud Firestore). Both values below are public by design; the database's own rules (tools/firestore.rules
-// in frenchforjesse) decide what they allow. Never put a private or service-account key here. While they are empty, usernames are hidden and progress stays on the device.
-var CLOUD = window.CLOUD || { project: "", key: "" };
+// in frenchforjesse) decide what they allow. Never put a private or service-account key here. If they are emptied, usernames are hidden and progress stays on the device.
+var CLOUD = window.CLOUD || { project: "pacific-languages", key: "AIzaSyDUrxBeAdPPkqpacSmAZUD138XQbNRXhB8" };
 var NAMES = (() => {
   // Each course: its field in the database, and where it saves on the device. The courses share one web address, so they can see each other's.
   const KEYS = { fr: "fr-jesse-1", tpi: "bilum-tp-1", tpi_fr: "lainim-fr-1" }, WHO = "pacific-name";
