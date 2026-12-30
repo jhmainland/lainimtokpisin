@@ -1888,164 +1888,164 @@ const KAPUL = [
 const KAPUL_PIC={
  "leaf": [
   "fr/guide/leaf.webp",
-  196,
-  197,
+  488,
+  492,
   "Kapul the tree kangaroo nibbling a leaf"
  ],
  "peek": [
   "fr/guide/peek.webp",
-  149,
-  196,
+  388,
+  520,
   "Kapul the tree kangaroo peeking out from behind a tree"
  ],
  "drink": [
   "fr/guide/drink.webp",
-  198,
-  124,
+  614,
+  371,
   "Kapul the tree kangaroo drinking from a stream"
  ],
  "sniff": [
   "fr/guide/sniff.webp",
-  201,
-  101,
+  620,
+  304,
   "Kapul the tree kangaroo sniffing a red hibiscus"
  ],
  "lie": [
   "fr/guide/lie.webp",
-  199,
-  150,
+  564,
+  416,
   "Kapul the tree kangaroo lying along a mossy branch"
  ],
  "climb": [
   "fr/guide/climb.webp",
-  119,
-  196,
+  306,
+  520,
   "Kapul the tree kangaroo climbing a tree trunk"
  ],
  "love": [
   "fr/guide/love.webp",
-  147,
-  196,
+  348,
+  500,
   "Kapul the tree kangaroo holding a red hibiscus, with little hearts"
  ],
  "quill": [
   "fr/guide/quill.webp",
-  197,
-  179,
+  560,
+  494,
   "Kapul the tree kangaroo writing on a long scroll with a quill"
  ],
  "gym": [
   "fr/guide/gym.webp",
-  168,
-  196,
+  419,
+  500,
   "Kapul the tree kangaroo lifting weights in a green headband"
  ],
  "walk": [
   "fr/guide/walk.webp",
-  200,
-  171,
+  500,
+  421,
   "Kapul the tree kangaroo walking along a branch"
  ],
  "lookup": [
   "fr/guide/lookup.webp",
-  165,
-  197,
+  360,
+  469,
   "Kapul the tree kangaroo sitting on a rock and looking up"
  ],
  "reach": [
   "fr/guide/reach.webp",
-  201,
-  183,
+  502,
+  447,
   "Kapul the tree kangaroo reaching for fruit"
  ],
  "think": [
   "fr/guide/think.webp",
-  167,
-  195,
+  314,
+  393,
   "Kapul the tree kangaroo with a paw to its mouth, thinking"
  ],
  "leap": [
   "fr/guide/leap.webp",
-  199,
-  115,
+  640,
+  354,
   "Kapul the tree kangaroo leaping from branch to branch"
  ],
  "back": [
   "fr/guide/back.webp",
-  165,
-  195,
+  391,
+  474,
   "Kapul the tree kangaroo looking back over its shoulder"
  ],
  "laptop": [
   "fr/guide/laptop.webp",
-  194,
-  196,
+  493,
+  504,
   "Kapul the tree kangaroo wearing a headset and using a laptop"
  ],
  "tick": [
   "fr/guide/tick.webp",
-  191,
-  196,
+  476,
+  504,
   "Kapul the tree kangaroo holding up a green tick"
  ],
  "listen": [
   "fr/guide/listen.webp",
-  198,
-  196,
+  479,
+  487,
   "Kapul the tree kangaroo listening with headphones"
  ],
  "write": [
   "fr/guide/write.webp",
-  189,
-  195,
+  456,
+  483,
   "Kapul the tree kangaroo writing in a book"
  ],
  "point": [
   "fr/guide/point.webp",
-  186,
-  196,
+  467,
+  502,
   "Kapul the tree kangaroo pointing"
  ],
  "cheer": [
   "fr/guide/cheer.webp",
-  197,
-  187,
+  527,
+  484,
   "Kapul the tree kangaroo celebrating with both arms up"
  ],
  "sit": [
   "fr/guide/sit.webp",
-  164,
-  194,
+  429,
+  520,
   "Kapul the tree kangaroo sitting on a branch"
  ],
  "flag": [
   "fr/guide/flag.webp",
-  199,
-  187,
+  559,
+  520,
   "Kapul the tree kangaroo holding the flag of Papua New Guinea"
  ],
  "wave": [
   "fr/guide/wave.webp",
-  196,
-  192,
+  525,
+  505,
   "Kapul the tree kangaroo waving"
  ],
  "read": [
   "fr/guide/read.webp",
-  194,
-  177,
+  523,
+  448,
   "Kapul the tree kangaroo reading a book"
  ],
  "head": [
   "fr/guide/head.webp",
-  161,
-  196,
+  373,
+  458,
   "Kapul the tree kangaroo in close-up"
  ],
  "rest": [
   "fr/guide/rest.webp",
-  199,
-  139,
+  550,
+  374,
   "Kapul the tree kangaroo resting on a rock"
  ],
  "flaengfoks": [
@@ -2056,8 +2056,8 @@ const KAPUL_PIC={
  ],
  "face": [
   "fr/guide/face.webp",
-  168,
-  162,
+  200,
+  192,
   ""
  ]
 };
