@@ -9,6 +9,8 @@ Free online Tok Pisin course, in English and French: 16 chapters of short lesson
 - `content.js`: the core lessons and role-play scenes. Add new items at the end of a list, because saved progress depends on position.
 - `early.js`: word lists and sentences for chapters 1 to 6, ordered so that sentences use words already taught.
 - `drills.js`: three drill sentences for every grammar point, and Kapul's notes on single lessons.
+- `pacific/`: the front page shared with the French course (https://github.com/jhmainland/frenchforjesse): choose a course, and sign in with a username that works in both. On the public site, the flags in either course open it.
+- `names.js`: usernames, shared with the French course. The same file is in both repositories, so change both together. Usernames stay hidden until its two Firebase values are filled in.
 - `languages.js`: the language page that opens first, its flags, and which language pairs are ready.
 - `pages.js`: the text of About Tok Pisin, Sounds and alphabet, and Contact, and the donation link (`DONATE_URL`, empty for now).
 - `vocab.js`: the extended word lists, grouped by theme, with English sources. Add new words at the end of a unit's last group.

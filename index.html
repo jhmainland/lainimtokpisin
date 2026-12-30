@@ -138,6 +138,7 @@ footer .credit{font-size:13px;line-height:1.45;color:var(--dim);margin:0}footer 
 <script src="jumble.js"></script>
 <script src="pages.js"></script>
 <script src="languages.js"></script>
+<script src="names.js"></script>
 <script>
 /* Two separate sites share this page. The English one is every file outside fr/. The French one is fr/site.js and the
    pictures in fr/: a complete copy built from the English files by freeze.py, so rebuild it after every English change.
@@ -179,7 +180,9 @@ Promise.all([use("db"),use("user")]).then(async([d,u])=>{db=d;if(!d)return;
   try{uid=await u?.id()}catch(e){}
   if(uid)try{const p=await d.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).get();if(p.exists){const v=p.data();if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les}}const ids=new Set(S.results.map(r=>r.id));S.results=[...S.results,...(v.results||[]).filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);keep();draw()}}catch(e){}
 });
-const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30)}).catch(()=>{})};
+const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30)}).catch(()=>{});window.NAMES?.soon()};
+/* On the public site, progress is also kept under the learner's username, if they made one on the front page (names.js). */
+window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les}}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
 
 /* ---------- AI ---------- */
 const STYLE=()=>`You are an expert in Tok Pisin as spoken in Papua New Guinea. Write standard Tok Pisin in the common written spelling (bilong, long, save, dispela, mipela, wantaim).
