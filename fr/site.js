@@ -6212,7 +6212,7 @@ const FR_DATA={
 "Sentence": "Phrase",
 "Quiz": "Quiz",
 "Parts of this lesson": "Les parties de cette leçon",
-"Tok Pisin for work": "Le tok pisin au travail",
+"Tok Pisin for work": "Au travail",
 "Specialist": "Spécialisé",
 "Thatched houses on the shore and a roofed canoe on the water": "Des maisons au toit de chaume sur le rivage et une pirogue couverte sur l’eau",
 "Tok Pisin for health work, the law, mining projects and community work.": "Le tok pisin pour la santé, le droit, les projets miniers et le travail associatif.",
