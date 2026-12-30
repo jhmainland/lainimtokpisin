@@ -4158,7 +4158,7 @@ const FR_DATA={
 "My grandparent is dead.": "Mon grand-parent est mort.",
 "They buried him in the cemetery.": "Ils l’ont enterré au cimetière.",
 "You must rest.": "Tu dois te reposer.",
-"You can go home now.": "Tu peux rentrer chez toi maintenant.",
+"You can go home now.": "Vous pouvez rentrer chez vous maintenant.",
 "You must not work today.": "Tu ne dois pas travailler aujourd’hui.",
 "You must not drink beer.": "Tu ne dois pas boire de bière.",
 "I can't walk.": "Je ne peux pas marcher.",
@@ -4625,7 +4625,7 @@ const FR_DATA={
 "The prosecutor called the witness.": "Le procureur a appelé le témoin.",
 "The public solicitor helps people who have no money.": "L’avocat commis d’office aide les personnes qui n’ont pas d’argent.",
 "The court clerk looks after the documents.": "Le greffier s’occupe des documents.",
-"You can ask for an interpreter.": "Tu peux demander un interprète.",
+"You can ask for an interpreter.": "Vous pouvez demander un interprète.",
 "The accused appeared in court today.": "L’accusé a comparu au tribunal aujourd’hui.",
 "The person bringing the case speaks first.": "Le demandeur parle en premier.",
 "The village court officials know custom well.": "Les responsables du tribunal de village connaissent bien la coutume.",
@@ -4667,7 +4667,7 @@ const FR_DATA={
 "The law forbids a person to harm another.": "La loi interdit de faire du mal à quelqu’un.",
 "The court gave her a protection order.": "Le tribunal lui a accordé une ordonnance de protection.",
 "She and the children are at a safe house.": "Elle et les enfants sont dans une maison refuge.",
-"You can report it to the police today.": "Tu peux porter plainte à la police aujourd’hui.",
+"You can report it to the police today.": "Vous pouvez porter plainte à la police aujourd’hui.",
 "Discrimination at work is not right.": "La discrimination au travail n’est pas acceptable.",
 "School is a child's right.": "L’école est un droit de l’enfant.",
 "He threatened me on the phone.": "Il m’a menacé au téléphone.",
@@ -4801,7 +4801,7 @@ const FR_DATA={
 "They chose her as a woman leader.": "Ils l’ont choisie comme femme dirigeante.",
 "People with disabilities must be on the committee.": "Les personnes en situation de handicap doivent être au comité.",
 "Every worker must know about child protection.": "Chaque employé doit connaître la protection de l’enfance.",
-"You can get counselling here.": "Tu peux recevoir un accompagnement psychologique ici.",
+"You can get counselling here.": "Vous pouvez recevoir un accompagnement psychologique ici.",
 "Call the helpline if you are afraid.": "Appelle la ligne d’écoute si tu as peur.",
 "We will keep your name private.": "Nous garderons ton nom confidentiel.",
 "The important thing is that you are safe.": "L’important, c’est que tu sois en sécurité.",
@@ -4895,7 +4895,7 @@ const FR_DATA={
 "It kept on raining for a long time.": "Il a plu pendant très longtemps.",
 "I waited and waited.": "J’ai attendu, attendu.",
 "He must go now. (with the extra little word)": "Il doit partir maintenant. (avec le petit mot en plus)",
-"You may come in. (with the extra little word)": "Tu peux entrer. (avec le petit mot en plus)",
+"You may come in. (with the extra little word)": "Vous pouvez entrer. (avec le petit mot en plus)",
 "They want to stay. (with the extra little word)": "Ils veulent rester. (avec le petit mot en plus)",
 "I am well.": "Je vais bien.",
 "My clothes are clean. (for now)": "Mes vêtements sont propres. (pour l’instant)",
@@ -4920,7 +4920,7 @@ const FR_DATA={
 "You had better not drink this water.": "Tu ferais mieux de ne pas boire cette eau.",
 "Don't bother worrying.": "Ce n’est pas la peine de t’inquiéter.",
 "You had better not work today.": "Tu ferais mieux de ne pas travailler aujourd’hui.",
-"You may sit here.": "Tu peux t’asseoir ici.",
+"You may sit here.": "Vous pouvez vous asseoir ici.",
 "Are you able to carry this?": "Es-tu capable de porter ça ?",
 "When he came, I was asleep.": "Quand il est venu, je dormais.",
 "When it rained, we stayed inside.": "Quand il a plu, nous sommes restés à l’intérieur.",
@@ -6774,7 +6774,7 @@ Never correct, mark down or mention punctuation or capital letters in a learner'
 /* Drops any correction that only changes punctuation or capitals, in case the AI makes one anyway. */
 const realFixes=(L,said)=>(Array.isArray(L)?L:[]).filter(x=>x?.better&&norm(x.better)!==norm(x.you??said??""));
 const LV={1:"A1: very common words, short main clauses, present, past and future",2:"A2: connected sentences, routines, conditions, narrative, advice",3:"B1: argument, concession, relative clauses, unreal conditions, register"};
-const ask=async(prompt,o={})=>{const s=await aiP;if(!s)throw{code:"none"};return s.json(LANG.fr?prompt+"\n\nIMPORTANT: this learner speaks French, not English. Wherever the instructions above ask for English (comments, explanations, translations, reasons, questions or options), write natural French instead and address the learner as vous. If the learner writes in French, treat it as you would English. Keep the JSON keys in English.":prompt,{cache:false,modelTier:"default",...o})};
+const ask=async(prompt,o={})=>{const s=await aiP;if(!s)throw{code:"none"};return s.json(LANG.fr?prompt+"\n\nIMPORTANT: this learner speaks French, not English. Wherever the instructions above ask for English (comments, explanations, translations, reasons, questions or options), write natural French instead and address the learner as vous. If the learner writes in French, treat it as you would English, and accept tu and vous forms as equally correct: never mark down the choice between them. Keep the JSON keys in English.":prompt,{cache:false,modelTier:"default",...o})};
 const why=e=>({none:"The AI is not available in this view. Open the page in Claude while signed in.",not_granted:"You have turned the AI off for this page, so this part can't run.",rate_limited:"You have reached a usage limit. Wait a little and try again.",quality:"The new items did not pass the quality check. Try again."}[e?.code]||"That didn't work. Your answers are kept, so you can try again.");
 /* Where the AI is not there at all (the site outside Claude), Kapul says so in his pop-up instead of an error line. */
 const NO_AI="Sorry, the AI features are not available yet. Watch this space!";
@@ -7204,7 +7204,7 @@ showsent:e=>{const j=jum(e.k);j.shown=true;j.m2="Read it aloud, then try the nex
 scopy:async e=>{const i=+e.i,n=+e.n,u=UNITS[i],id=`u${i+1}-l${n}`,t=(S.d[id+"-w"]||"").trim(),box=$(id+"-cp"),ui=LANG.ui||(x=>x);
   if(!t){box.textContent=ui("Write something first.");return}(S.sent??={})[id]=1;keep();
   const c={task:"tpi.sentence_review",version:"1.2",level:["A1","A2","B1"][Math.min(u.lv,3)-1],lesson_words:oneWords(i,n),learner_sentence:t,
-    expect:{length:"short",words_used_min:1},ignore:["punctuation","capitals","word_choice_outside_lesson"],
+    expect:{length:"short",words_used_min:1},ignore:["punctuation","capitals","word_choice_outside_lesson",...(LANG.fr?["tu_vs_vous"]:[])],
     reply:{lang:LANG.fr?"fr":"en",open:"specific_praise",fixes_max:1,fix_style:"suggest",show_model:"if_fix",sentences_max:3,tone:"warm"}};
   const txt="```json\n"+JSON.stringify(c,null,2)+"\n```\nRun this config on learner_sentence and reply per the reply block.";
   try{await navigator.clipboard.writeText(txt);box.textContent=ui("Copied. Paste it into your AI chat.");kapulSays(null,"Copied! Paste this into your AI chat for feedback.")}

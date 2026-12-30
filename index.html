@@ -191,7 +191,7 @@ Never correct, mark down or mention punctuation or capital letters in a learner'
 /* Drops any correction that only changes punctuation or capitals, in case the AI makes one anyway. */
 const realFixes=(L,said)=>(Array.isArray(L)?L:[]).filter(x=>x?.better&&norm(x.better)!==norm(x.you??said??""));
 const LV={1:"A1: very common words, short main clauses, present, past and future",2:"A2: connected sentences, routines, conditions, narrative, advice",3:"B1: argument, concession, relative clauses, unreal conditions, register"};
-const ask=async(prompt,o={})=>{const s=await aiP;if(!s)throw{code:"none"};return s.json(LANG.fr?prompt+"\n\nIMPORTANT: this learner speaks French, not English. Wherever the instructions above ask for English (comments, explanations, translations, reasons, questions or options), write natural French instead and address the learner as vous. If the learner writes in French, treat it as you would English. Keep the JSON keys in English.":prompt,{cache:false,modelTier:"default",...o})};
+const ask=async(prompt,o={})=>{const s=await aiP;if(!s)throw{code:"none"};return s.json(LANG.fr?prompt+"\n\nIMPORTANT: this learner speaks French, not English. Wherever the instructions above ask for English (comments, explanations, translations, reasons, questions or options), write natural French instead and address the learner as vous. If the learner writes in French, treat it as you would English, and accept tu and vous forms as equally correct: never mark down the choice between them. Keep the JSON keys in English.":prompt,{cache:false,modelTier:"default",...o})};
 const why=e=>({none:"The AI is not available in this view. Open the page in Claude while signed in.",not_granted:"You have turned the AI off for this page, so this part can't run.",rate_limited:"You have reached a usage limit. Wait a little and try again.",quality:"The new items did not pass the quality check. Try again."}[e?.code]||"That didn't work. Your answers are kept, so you can try again.");
 /* Where the AI is not there at all (the site outside Claude), Kapul says so in his pop-up instead of an error line. */
 const NO_AI="Sorry, the AI features are not available yet. Watch this space!";
@@ -621,7 +621,7 @@ showsent:e=>{const j=jum(e.k);j.shown=true;j.m2="Read it aloud, then try the nex
 scopy:async e=>{const i=+e.i,n=+e.n,u=UNITS[i],id=`u${i+1}-l${n}`,t=(S.d[id+"-w"]||"").trim(),box=$(id+"-cp"),ui=LANG.ui||(x=>x);
   if(!t){box.textContent=ui("Write something first.");return}(S.sent??={})[id]=1;keep();
   const c={task:"tpi.sentence_review",version:"1.2",level:["A1","A2","B1"][Math.min(u.lv,3)-1],lesson_words:oneWords(i,n),learner_sentence:t,
-    expect:{length:"short",words_used_min:1},ignore:["punctuation","capitals","word_choice_outside_lesson"],
+    expect:{length:"short",words_used_min:1},ignore:["punctuation","capitals","word_choice_outside_lesson",...(LANG.fr?["tu_vs_vous"]:[])],
     reply:{lang:LANG.fr?"fr":"en",open:"specific_praise",fixes_max:1,fix_style:"suggest",show_model:"if_fix",sentences_max:3,tone:"warm"}};
   const txt="```json\n"+JSON.stringify(c,null,2)+"\n```\nRun this config on learner_sentence and reply per the reply block.";
   try{await navigator.clipboard.writeText(txt);box.textContent=ui("Copied. Paste it into your AI chat.");kapulSays(null,"Copied! Paste this into your AI chat for feedback.")}
