@@ -449,7 +449,7 @@ function wordsBlock(k){fitList(k);const j=jum(k),{u,l,i:U}=lessonAt(k),tw=i=>tx(
 function buildBlock(k){const L=jumbleList(k),j=jum(k);if(!L.length)return"";
   if(!j.done)return `<section class="band soft"><div class="in">${kh("lie",`<h2>Build the sentence</h2><p>Jumble the word list above and put it back together to open this, or skip ahead.</p>`)}<button data-a="skipjumble" data-k="${k}">Skip the jumble</button></div></section>`;
   /* After the last sentence the section says it is complete and offers a second round. */
-  if(j.fin)return `<section class="band soft"><div class="in" id="build">${kh("cheer",`<h2>Build the sentence</h2><p><b>Complete!</b> You have built all the sentences.</p>`)}<div class="row"><button class="go" data-a="buildagain" data-k="${k}">Go again</button></div></div></section>`;
+  if(j.fin){const last=L[j.s]||L[L.length-1];return `<section class="band soft"><div class="in" id="build">${kh("cheer",`<h2>Build the sentence</h2><p><b>Complete!</b> You have built all the sentences.</p>`)}<p class="say">${esc(last[1])}</p><div class="build ok"><span class="say" style="margin:0" lang="tpi">${esc(j.ok&&j.said||last[0])}</span></div><div class="row" style="margin-top:14px"><button class="go" data-a="buildagain" data-k="${k}">Go again</button><span class="note">Sentence ${L.length} of ${L.length}</span></div></div></section>`}
   if(!L[j.s]||L[j.s][0]!==j.tp)nextSentence(k);const [tp,en]=L[j.s],w=sentWords(tp),end=tp.slice(-1);
   return `<section class="band soft"><div class="in" id="build">${kh(j.ok?"tick":"think",`<h2>Build the sentence</h2><p>Drag the words into order, or tap them one by one. Tap a word again to take it back.</p>`)}
   <p class="say">${esc(en)}</p><div class="build ${j.ok?"ok":""}" data-drop="line" aria-label="Your sentence">${j.ok||j.shown?`<span class="say" style="margin:0" lang="tpi">${esc(j.ok&&j.said||tp)}</span>`:j.line.map(i=>tile("s:"+i,w[i])).join("")+`<b>${esc(end)}</b>`}</div>
@@ -517,7 +517,10 @@ function place(id,drop,at){const v=view(),k=viewKey(),j=S.jum?.[k];if(!j||!drop)
     if(drop==="line")j.line.splice(at??j.line.length,0,i);j.m2="";
     const S0=jumbleList(k)[j.s],w=sentWords(S0[0]);
     if(j.line.length===w.length){const said=norm(j.line.map(x=>w[x]).join(" ")),hit=[S0[0],...S0.slice(2)].find(x=>norm(x)===said);
-      if(hit){j.ok=true;j.said=hit;j.n=(j.n||0)+1;j.m2="Correct. A new sentence is coming.";clearTimeout(nextT);nextT=setTimeout(()=>{if(j.ok&&view()===v){nextSentence(k);keep();drawBuild(k)}},2600)}
+      if(hit){j.ok=true;j.said=hit;j.n=(j.n||0)+1;clearTimeout(nextT);
+        /* The last sentence: Kapul cheers and the green sentence stays put until "Go again". */
+        if(j.s>=jumbleList(k).length-1){j.fin=j.ever=true;j.m2="";keep();return draw()}
+        j.m2="Correct. A new sentence is coming.";nextT=setTimeout(()=>{if(j.ok&&view()===v){nextSentence(k);keep();drawBuild(k)}},2600)}
       else j.m2="That isn\u2019t the order we have. Move the words and try again."}}
   keep();t==="s"?drawBuild(k):draw()}
 /* Export a word list to drill in any AI. id: "u3" (core words), "u3-l2" (a lesson) or "hm" (Hiri Motu). */
