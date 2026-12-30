@@ -2164,11 +2164,13 @@ credit:"The alphabet's example words come from the 2024 Papua New Guinea languag
 // The language page, the front door of the site. ready:true pairs open the course; the others are planned.
 // To open a new pair, add it to READY and translate its texts in a file like fr.js.
 const SPEAK = {en:["English","Australia"],fr:["Fran\u00e7ais","France"]};
-const LEARN = {tpi:["Tok Pisin","Papua New Guinea"],bi:["Bislama","Vanuatu","Bichelamar"]}; // a third name is the one shown to French speakers
+const LEARN = {tpi:["Tok Pisin","Papua New Guinea"],bi:["Bislama","Vanuatu","Bichelamar"],fr:["French","the Pacific"]}; // French is offered to English speakers only // a third name is the one shown to French speakers
 const READY = ["en-tpi","fr-tpi"];
 // Shown for a pair that is not ready yet: [message, button]
 const PLANNED = {
 "en-bi":["Bislama is planned but not ready yet. Its close cousin, Tok Pisin, is open now.","Start with Tok Pisin"],
+// A third item adds a link: [link text, address, text after the link]
+"en-fr":["A French course for the Pacific (New Caledonia, Vanuatu and French Polynesia) is planned but not ready yet. In the meantime, try","Start with Tok Pisin",["French for Jesse","https://jhmainland.github.io/frenchforjesse/",", a French course built on the same engine."]],
 "fr-bi":["Le cours de bichelamar est pr\u00e9vu, mais il n\u2019est pas encore pr\u00eat. Son proche cousin, le tok pisin, est d\u00e9j\u00e0 ouvert.","Commencer par le tok pisin"]};
 const FLAGS = {
 en:'<svg viewBox="0 0 10080 5040" aria-hidden="true"><path fill="#012169" d="M0 0h10080v5040H0z"/><clipPath id="uj"><path d="M0 0h5040v2520H0z"/></clipPath><clipPath id="ujd"><path d="M2520 1260H5040V2520zM2520 1260V2520H0zM2520 1260H0V0zM2520 1260V0H5040z"/></clipPath><g clip-path="url(#uj)"><path d="M0 0l5040 2520M5040 0L0 2520" stroke="#fff" stroke-width="504"/><path d="M0 0l5040 2520M5040 0L0 2520" stroke="#e4002b" stroke-width="336" clip-path="url(#ujd)"/><path d="M2520 0v2520M0 1260h5040" stroke="#fff" stroke-width="840"/><path d="M2520 0v2520M0 1260h5040" stroke="#e4002b" stroke-width="504"/></g><g fill="#fff"><polygon points="2520,3024 2666,3477 3111,3309 2848,3705 3257,3948 2783,3989 2848,4461 2520,4116 2192,4461 2257,3989 1783,3948 2192,3705 1929,3309 2374,3477"/><polygon points="7560,3840 7629,4056 7841,3976 7716,4164 7911,4280 7685,4300 7716,4524 7560,4360 7404,4524 7435,4300 7209,4280 7404,4164 7279,3976 7491,4056"/><polygon points="6300,1845 6369,2061 6581,1981 6456,2169 6651,2285 6425,2305 6456,2529 6300,2365 6144,2529 6175,2305 5949,2285 6144,2169 6019,1981 6231,2061"/><polygon points="7560,480 7629,696 7841,616 7716,804 7911,920 7685,940 7716,1164 7560,1000 7404,1164 7435,940 7209,920 7404,804 7279,616 7491,696"/><polygon points="8680,1509 8749,1725 8961,1645 8836,1833 9031,1949 8805,1969 8836,2193 8680,2029 8524,2193 8555,1969 8329,1949 8524,1833 8399,1645 8611,1725"/><polygon points="8064,2520 8119,2654 8264,2665 8153,2759 8187,2900 8064,2823 7941,2900 7975,2759 7864,2665 8009,2654"/></g></svg>',
@@ -6847,11 +6849,11 @@ const lessonList=i=>`<ol class="lessons">${[UNITS[i].first,...UNITS[i].lessons].
 /* #creator: the Contact and Donate page, opened at About the Creator. */
 const view=()=>(location.hash.slice(1).replace(/^creator$/,"about-me")||(S.pair?"home":"languages"));
 const V={
-languages(){const [a,b]=(S.pick||S.pair||"en-tpi").split("-"),k=a+"-"+b,ok=READY.includes(k),fr=a==="fr";
+languages(){let [a,b]=(S.pick||S.pair||"en-tpi").split("-");if(a==="fr"&&b==="fr")b="tpi";const k=a+"-"+b,ok=READY.includes(k),fr=a==="fr";
   return `<section class="band front"><div class="in"><div class="fronthead">${kapulPic("wave")}<h1>Welkam!</h1></div>
   <div class="pair"><fieldset><legend>${fr?"Je parle":"I speak"}</legend><div class="langs">${Object.keys(SPEAK).map(x=>pickCard("speak",SPEAK,x,x===a)).join("")}</div></fieldset>
-  <fieldset><legend>${fr?"J\u2019apprends":"I am learning"}</legend><div class="langs">${Object.keys(LEARN).map(x=>pickCard("learn",LEARN,x,x===b,fr)).join("")}</div></fieldset></div>
-  <div class="frontgo"><p role="status">${ok?"":esc(PLANNED[k][0])}</p><button class="go" data-a="langgo">${ok?(fr?"Commencer":"Start"):esc(PLANNED[k][1])}</button></div></div></section>`},
+  <fieldset><legend>${fr?"J\u2019apprends":"I am learning"}</legend><div class="langs">${Object.keys(LEARN).filter(x=>!(fr&&x==="fr")).map(x=>pickCard("learn",LEARN,x,x===b,fr)).join("")}</div></fieldset></div>
+  <div class="frontgo"><p role="status">${ok?"":esc(PLANNED[k][0])+(PLANNED[k][2]?` <a href="${PLANNED[k][2][1]}" target="_blank" rel="noopener">${esc(PLANNED[k][2][0])}</a>${esc(PLANNED[k][2][2])}`:"")}</p><button class="go" data-a="langgo">${ok?(fr?"Commencer":"Start"):esc(PLANNED[k][1])}</button></div></div></section>`},
 /* Kapul's speech bubble pops up when it scrolls into view, once per visit. */
 home(){const [href,label]=nextUp(),c=doneCount();
   return `<section class="band sun" style="padding-top:20px"><div class="in hero"><div><h1>Lainim Tok Pisin (Learn Tok Pisin)</h1>
