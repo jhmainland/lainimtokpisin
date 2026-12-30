@@ -6257,6 +6257,9 @@ const FR_DATA={
 "This opens when you finish the part above. You can also unlock it now.": "Cette partie s’ouvre quand vous avez terminé celle du dessus. Vous pouvez aussi la déverrouiller tout de suite.",
 "Unlock": "Déverrouiller",
 "Copied. Paste it into your AI chat.": "Copié. Collez-le dans votre conversation avec l’IA.",
+"Copy this to your AI for feedback.": "Copiez ceci dans votre IA pour avoir un retour.",
+"Copied! Paste this into your AI chat for feedback.": "Copié ! Collez-le dans votre conversation avec l’IA pour avoir un retour.",
+"Unlock now": "Déverrouiller maintenant",
 "Your results": "Vos résultats",
 "Read both texts and answer.": "Lisez les deux textes et répondez.",
 "Write in Tok Pisin. English is fine if you are stuck": "Écrivez en tok pisin. Le français est accepté si vous êtes bloqué",
@@ -6672,7 +6675,7 @@ const build=()=>{slots=[];const seen=new Map(),put=(o,k,fr)=>{let s=seen.get(o);
 /* Texts with numbers or names in them. */
 const n1=(n,a,b)=>+n>1?b:a,RE=[
 [/^(\d+) of (\d+) lessons finished$/,(m,a,b)=>`${a} le\u00e7on${n1(a,"","s")} termin\u00e9e${n1(a,"","s")} sur ${b}`],[/^All (\d+) lessons finished$/,(m,a)=>`Les ${a} le\u00e7ons sont termin\u00e9es`],
-[/^Lesson (\d+)$/,"Le\u00e7on $1"],[/^Updated (.*)\.$/,"Mis \u00e0 jour le $1."],[/^(.*) \u00b7 (\d+) min$/,"$1 \u00b7 $2\u00a0min"],[/^(\d+) found$/,m=>{const n=+m.split(" ")[0];return n+(n>1?" r\u00e9sultats":" r\u00e9sultat")}],[/^Listen: (.*)$/s,"\u00c9couter\u00a0: $1"],[/^Lesson (\d+) of (\d+)$/,"Le\u00e7on $1 sur $2"],[/^Lesson (\d+): (.*)$/,"Le\u00e7on $1\u00a0: $2"],[/^Lesson (\d+) of (\d+)\. (\d+) words, all used below\.$/,"Le\u00e7on $1 sur $2. $3 mots, tous utilis\u00e9s ci-dessous."],
+[/^Lesson (\d+)$/,"Le\u00e7on $1"],[/^Locked until you finish "(.*)" above\. You can also unlock it now and skip ahead\.$/,(m,t)=>`Verrouill\u00e9 jusqu\u2019\u00e0 ce que vous terminiez \u00ab\u00a0${({"Words":"Les mots","Build the sentence":"Construire la phrase","Listen and read":"\u00c9couter et lire","Drill time!":"\u00c0 l\u2019entra\u00eenement\u00a0!","One sentence":"Une phrase"})[t]||t}\u00a0\u00bb ci-dessus. Vous pouvez aussi d\u00e9verrouiller cette partie maintenant et passer \u00e0 la suite.`],[/^Updated (.*)\.$/,"Mis \u00e0 jour le $1."],[/^(.*) \u00b7 (\d+) min$/,"$1 \u00b7 $2\u00a0min"],[/^(\d+) found$/,m=>{const n=+m.split(" ")[0];return n+(n>1?" r\u00e9sultats":" r\u00e9sultat")}],[/^Listen: (.*)$/s,"\u00c9couter\u00a0: $1"],[/^Lesson (\d+) of (\d+)$/,"Le\u00e7on $1 sur $2"],[/^Lesson (\d+): (.*)$/,"Le\u00e7on $1\u00a0: $2"],[/^Lesson (\d+) of (\d+)\. (\d+) words, all used below\.$/,"Le\u00e7on $1 sur $2. $3 mots, tous utilis\u00e9s ci-dessous."],
 [/^Level (\d), (.*)$/,"Niveau $1, $2"],[/^Level (\d)$/,"Niveau $1"],[/^Level (\d) part-marked$/,"Niveau $1 en partie corrig\u00e9"],[/^Level (\d) passed$/,"Niveau $1 r\u00e9ussi"],[/^Level (\d) not yet passed$/,"Niveau $1 pas encore r\u00e9ussi"],[/^Level (\d) exam$/,"Examen de niveau $1"],[/^Return to your Level (\d) exam$/,"Reprendre votre examen de niveau $1"],
 [/^Back to Volume (IV|I+): (.*)$/,"Retour au volume $1\u00a0: $2"],[/^Volume (IV|I+): (.*)$/,"Volume $1\u00a0: $2"],[/^Volume (IV|I+)\. (.*) \(CEFR\)$/,"Volume $1. $2 (CECRL)"],
 [/^(.*)\. Level (\d), (\w+)\. (\d+) lessons, (\d+) words\.$/,"$1. Niveau $2, $3. $4 le\u00e7ons, $5 mots."],[/^(Specialist: )?(.*)\. (\d+) of (\d+) lessons$/,(m,s,t,a,b)=>`${s?"Sp\u00e9cialit\u00e9\u00a0: ":""}${t}. ${a} le\u00e7on${n1(a,"","s")} sur ${b}`],
@@ -6775,7 +6778,7 @@ const ask=async(prompt,o={})=>{const s=await aiP;if(!s)throw{code:"none"};return
 const why=e=>({none:"The AI is not available in this view. Open the page in Claude while signed in.",not_granted:"You have turned the AI off for this page, so this part can't run.",rate_limited:"You have reached a usage limit. Wait a little and try again.",quality:"The new items did not pass the quality check. Try again."}[e?.code]||"That didn't work. Your answers are kept, so you can try again.");
 /* Where the AI is not there at all (the site outside Claude), Kapul says so in his pop-up instead of an error line. */
 const NO_AI="Sorry, the AI features are not available yet. Watch this space!";
-async function run(k,f){if(B[k])return;B[k]=1;delete E[k];draw();let none=0;try{await f()}catch(e){if(e?.code==="none")none=1;else E[k]=why(e)}delete B[k];keep();draw();if(none)kapulSays(null,NO_AI)}
+async function run(k,f){if(B[k])return;B[k]=1;delete E[k];draw();let none=0;try{await f()}catch(e){if(e?.code==="none")none=1;else E[k]=why(e)}delete B[k];keep();draw();if(none){const m=k.match(/^u(\d+)-l(\d+)w$/);m?kapulSays(null,"Copy this to your AI for feedback.",`<p style="margin:10px 0 0"><button class="go" data-a="scopy" data-i="${m[1]-1}" data-n="${m[2]}">Copy for your AI</button></p>`):kapulSays(null,NO_AI)}}
 const errs=k=>E[k]?`<p class="err" role="alert">${esc(E[k])}</p>`:"";
 const opts=q=>{let h=7;for(const c of q[0]+q[1])h=(h*31+c.charCodeAt(0))>>>0;const a=[1,2,3];for(let i=2;i>0;i--){h=(h*1103515245+12345)>>>0;const j=(h>>>8)%(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
 
@@ -6811,10 +6814,10 @@ const kapul=(id,t,label,pose="sit")=>`<div class="kapul ${pose}">${kapulPic(pose
 /* Feedback is spoken by Kapul, who leans in from the left edge of the screen. He stays until he is closed or another page opens;
    the button under the text brings him back. */
 const feedback=k=>S.fb[k]?`<p style="margin:14px 0 0"><button data-a="fbshow" data-k="${k}">Read Kapul's feedback again</button></p>`:"";
-function kapulSays(k,msg){const f=msg?{verdict:msg,fixes:[]}:S.fb[k];document.querySelector(".peek")?.remove();if(!f)return;const back=document.activeElement?.id,d=document.createElement("div");d.className="peek";d.setAttribute("role","dialog");d.setAttribute("aria-label",msg?"Kapul":"Kapul's feedback");
-  d.innerHTML=`${kapulPic("point")}<div class="peek-say"><button class="peek-x" aria-label="Close">\u00d7</button><p class="peek-1">${esc(f.verdict)}</p>${realFixes(f.fixes).map(x=>`<p><s>${esc(x.you)}</s><br><span class="tp" lang="tpi">${esc(x.better)}</span><br><span class="note">${esc(x.why)}</span></p>`).join("")}${f.next&&!/-l\d+$/.test(k)?`<p>${esc(f.next)}</p>`:""}</div>`;
+function kapulSays(k,msg,extra=""){const f=msg?{verdict:msg,fixes:[]}:S.fb[k];document.querySelector(".peek")?.remove();if(!f)return;const back=document.activeElement?.id,d=document.createElement("div");d.className="peek";d.setAttribute("role","dialog");d.setAttribute("aria-label",msg?"Kapul":"Kapul's feedback");
+  d.innerHTML=`${kapulPic("point")}<div class="peek-say"><button class="peek-x" aria-label="Close">\u00d7</button><p class="peek-1">${esc(f.verdict)}</p>${extra}${realFixes(f.fixes).map(x=>`<p><s>${esc(x.you)}</s><br><span class="tp" lang="tpi">${esc(x.better)}</span><br><span class="note">${esc(x.why)}</span></p>`).join("")}${f.next&&!/-l\d+$/.test(k)?`<p>${esc(f.next)}</p>`:""}</div>`;
   document.body.append(d);const x=d.querySelector(".peek-x"),shut=()=>{removeEventListener("keydown",esc1);removeEventListener("hashchange",gone);d.classList.add("out");setTimeout(()=>d.remove(),300);if(d.contains(document.activeElement))$(back)?.focus({preventScroll:true})},gone=()=>{removeEventListener("keydown",esc1);removeEventListener("hashchange",gone);d.remove()},esc1=e=>e.key==="Escape"&&shut();
-  x.addEventListener("click",shut);addEventListener("keydown",esc1);addEventListener("hashchange",gone);x.focus({preventScroll:true})}
+  x.addEventListener("click",shut);d.addEventListener("click",e=>{const b=e.target.closest("button[data-a]");if(b)A[b.dataset.a]?.(b.dataset)});addEventListener("keydown",esc1);addEventListener("hashchange",gone);x.focus({preventScroll:true})}
 
 const TOTAL=UNITS.reduce((n,u)=>n+1+u.lessons.length,0),lesDone=i=>(S.done[i]?1:0)+UNITS[i].lessons.filter(l=>S.les[`${i+1}-${l.n}`]).length,frac=i=>lesDone(i)/(1+UNITS[i].lessons.length),doneCount=()=>UNITS.reduce((n,_,i)=>n+lesDone(i),0),WORDS=new Set(UNITS.flatMap(u=>u.v.map(v=>v[0].toLowerCase()+"|"+v[1]))).size;
 /* Words a learner has not met yet. GLOSS: single words with their meaning. MET: the first lesson that teaches each word, as sub-course * 100 + lesson. */
@@ -6961,7 +6964,7 @@ lesson(i,n){const u=UNITS[i],l=les(i,n),k="u"+(i+1),id=`${k}-l${n}`,jk=lessonKey
     acts=[1,3,4,5,6,7].filter(j=>parts[j]);
   /* Build keeps its own lock until the word jumble is done or skipped. */
   acts.forEach((b,c)=>{const a=acts[c-1];if(!c||(b===3&&a===1))return;const ok=fin[a];
-    if(!ok&&!S.unl?.[`${jk}-${b}`]&&!S.unl?.all)parts[b]=`<section class="band soft"><div class="in">${kh("lie",`<h2>${titles[b]}</h2><p>This opens when you finish the part above. You can also unlock it now.</p>`)}<button data-a="unlock" data-k="${jk}-${b}" data-to="part-${b}">Unlock</button></div></section>`});
+    if(!ok&&!S.unl?.[`${jk}-${b}`]&&!S.unl?.all)parts[b]=`<section class="band soft"><div class="in">${kh("lie",`<h2>${titles[b]}</h2><p>Locked until you finish "${titles[a]||"Words"}" above. You can also unlock it now and skip ahead.</p>`)}<button data-a="unlock" data-k="${jk}-${b}" data-to="part-${b}">Unlock now</button></div></section>`});
   /* A row of links to the parts of the lesson. They scroll, so the address (which picks the page) does not change. */
   const names=["Tips","Words","In use","Build","Listen","Drill","Sentence","Quiz"],live=parts.map((x,j)=>x?j:-1).filter(j=>j>=0),
     jumps=`<div class="jumps-bar"><div class="jumps" role="navigation" aria-label="Parts of this lesson">${live.map(j=>`<button data-a="jump" data-to="part-${j}">${names[j]}</button>`).join("")}</div></div>`;
@@ -7201,7 +7204,7 @@ scopy:async e=>{const i=+e.i,n=+e.n,u=UNITS[i],id=`u${i+1}-l${n}`,t=(S.d[id+"-w"
     expect:{length:"short",words_used_min:1},ignore:["punctuation","capitals","word_choice_outside_lesson"],
     reply:{lang:LANG.fr?"fr":"en",open:"specific_praise",fixes_max:1,fix_style:"suggest",show_model:"if_fix",sentences_max:3,tone:"warm"}};
   const txt="```json\n"+JSON.stringify(c,null,2)+"\n```\nRun this config on learner_sentence and reply per the reply block.";
-  try{await navigator.clipboard.writeText(txt);box.textContent=ui("Copied. Paste it into your AI chat.")}
+  try{await navigator.clipboard.writeText(txt);box.textContent=ui("Copied. Paste it into your AI chat.");kapulSays(null,"Copied! Paste this into your AI chat for feedback.")}
   catch(z){box.innerHTML=esc(ui("Copying was blocked, so select this text and copy it:"))+'<textarea readonly style="margin-top:8px"></textarea>';const a=box.querySelector("textarea");a.value=txt;a.focus();a.select()}},
 wcopy:async e=>{const n=$("x-"+e.k),t=drillText(wordSet(e.k));
   try{await navigator.clipboard.writeText(t);n.textContent="Copied. Paste it into your AI chat to start."}
