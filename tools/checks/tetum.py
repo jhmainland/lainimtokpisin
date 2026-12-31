@@ -10,7 +10,7 @@ def serve(r):
     if r.request.method=='PATCH':
         b=json.loads(r.request.post_data)['fields'];want(set(b)<={'at','name','fr','tpi','tpi_fr'},'the database rules would refuse',list(b));DB[n]={**DB.get(n,{}),**b}
     r.fulfill(status=200 if n in DB else 404,headers=H,content_type='application/json',body=json.dumps({'fields':DB.get(n)}))
-DATA='''()=>{const o=[],f=fold;WORDS.forEach(w=>{if(!w.m[0]||!w.m[1])o.push(["meaning",w.t]);if(w.t===w.id&&!w.l.lines.some(([t])=>(" "+f(t)+" ").includes(" "+f(w.t)+" ")||t.includes("-")&&f(t).includes(f(w.t))))o.push(["no sentence in its lesson",w.l.id,w.t])});
+DATA='''()=>{const o=[],f=fold;WORDS.forEach(w=>{if(!w.m[0]||!w.m[1])o.push(["meaning",w.t]);if(w.note[0]&&w.note[0]===w.note[1])o.push(["note not in Portuguese",w.t]);if(w.t===w.id&&!w.l.lines.some(([t])=>(" "+f(t)+" ").includes(" "+f(w.t)+" ")||t.includes("-")&&f(t).includes(f(w.t))))o.push(["no sentence in its lesson",w.l.id,w.t])});
 const ids=WORDS.map(w=>w.id);ids.filter((x,i)=>ids.indexOf(x)!==i).forEach(x=>o.push(["twice",x]));for(const k of[0,1]){const m=WORDS.map(w=>w.m[k]);m.filter((x,i)=>m.indexOf(x)!==i).forEach(x=>o.push(["same meaning",k,x]))}
 LES.forEach(l=>{l.lines.forEach(x=>x.length===3||o.push(["line",x]));l.gaps.length===3||o.push(["gaps",l.id]);l.gaps.forEach(g=>g.o.length===3&&new Set(g.o).size===3&&g.m[1]||o.push(["gap",l.id,g.t]));l.build.length>=4||o.push(["build",l.id,l.build.length]);l.tips.forEach(t=>t[1].length===3&&t[2].length===3||o.push(["tip",l.id]));l.talkL.forEach(x=>x.length===4||o.push(["talk",x]))});
 /* every Tetum word in a sentence should have been taught, here or earlier, or be a name */

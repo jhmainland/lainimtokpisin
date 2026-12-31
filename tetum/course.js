@@ -27,9 +27,9 @@ tips: [
 ["Botardi, señór.", ["Three greetings","Bondia is for the morning, botardi for the afternoon and bonoiti for the evening and night. All three come from Portuguese, and so do the everyday goodbyes.","Good afternoon, sir."], ["Três cumprimentos","Bondia, botardi e bonoiti vêm do português e usam-se como em português. As despedidas do dia a dia também: até logu, até amañá, adeus.","Boa tarde, senhor."]],
 ["Ha'u di'ak. Señór di'ak ka lae?", ["How are you?","Di'ak ka lae? means \"well or not?\". There is no short way to say \"and you?\", so ask the whole question back.","I'm well. How are you, sir?"], ["Como está?","Di'ak ka lae? quer dizer «bem ou não?». Não há uma forma curta de dizer «e o senhor?»: repete-se a pergunta inteira.","Estou bem. O senhor está bom?"]],
 ["Di'ak, obrigada.", ["Thank you depends on you","A man says obrigadu and a woman says obrigada, whoever they are thanking.","Well, thank you. (a woman speaking)"], ["Obrigadu ou obrigada","Como em português, o homem diz obrigadu e a mulher diz obrigada.","Bem, obrigada. (fala uma mulher)"]]],
-w: `bondia|good morning|bom dia|from Portuguese "bom dia"
-botardi|good afternoon|boa tarde|from Portuguese "boa tarde"
-bonoiti|good evening, good night|boa noite|from Portuguese "boa noite"
+w: `bondia|good morning|bom dia|from Portuguese "bom dia"|de «bom dia»
+botardi|good afternoon|boa tarde|from Portuguese "boa tarde"|de «boa tarde»
+bonoiti|good evening, good night|boa noite|from Portuguese "boa noite"|de «boa noite»
 di'ak|good, well|bom, bem
 ha'u|I, me|eu, me
 señór|sir, Mr|senhor|also written senhór|também se escreve senhór
