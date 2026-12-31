@@ -64,3 +64,8 @@ These notes are for any Claude chat that takes over the course. Talk to John in 
 - Making the site installable
 - An AI server
 - Matching his edits to the French Word file when he sends it back
+
+## Tetum site: pictures and layout (matches the French and Tok Pisin sites)
+- `tools/tetum-art.py` cuts John's five PNGs (Lafaek with the flag, lighthouse, village, storm, plate of objects) into `tetum/art`, `tetum/covers` and `guide/flag.webp`. Each is used in one place: village = Volume I cover, lighthouse = home, storm = Lessons, objects = page headers and lists, Fig. 18 (spoon) = lesson marker, Figs 5 to 8 = Chapters 1 to 4. Figs 2, 19, 20, 21 and 21a are unused.
+- The pictures' sources are not known yet, so the footer gives no credit for them. The lighthouse is signed FCOROZO; the signature stays in.
+- Pages `volume-1` (the open book) and `flashcards`; each lesson has jump buttons, Jumble, Copy for your AI and its own flashcards; `ABOUT` in app.js is the note on the country in each chapter. Word Drill is reached from Lessons and home, not the top ribbon.

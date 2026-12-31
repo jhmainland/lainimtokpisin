@@ -25,7 +25,7 @@ with P() as p:
     M=lambda g:g.inner_text('main')
     def fits(g,x):want(g.evaluate('document.documentElement.scrollWidth<=innerWidth'),'wide',x,g.viewport_size['width']);g.screenshot(path=f'/tmp/t/T-{x}-{g.viewport_size["width"]}.png',full_page=True)
     g=dev(1200);go(g,U);d=g.evaluate(DATA);print('words',d[2]);[bad.append(tuple(map(str,x))) for x in d[0]];print('not taught before use:',d[1])
-    pages=['home','lessons','c-1','c-4','l-1-1','l-2-6','l-3-3','l-4-6','sounds','grammar','dictionary','words','exam']
+    pages=['home','lessons','volume-1','flashcards','c-1','c-4','l-1-1','l-2-6','l-3-3','l-4-6','sounds','grammar','dictionary','words','exam']
     for lang in('en','pt'):
         for w in(1200,390):
             g=dev(w,0,'pt-PT' if lang=='pt' else 'en-GB');go(g,U);want(g.evaluate('S.ui')==lang,'language chosen by itself',lang)
@@ -40,7 +40,15 @@ with P() as p:
     lesson(g,'1-1',False);want(g.evaluate('!S.les["1-1"]'),'a failed quiz does not finish');g.click('[data-a=qagain]')
     for i in g.evaluate('LES.map(l=>l.id)'):
         g.evaluate('i=>{delete S.x[i]}',i);lesson(g,i)
-    g.evaluate("location.hash='home'");g.wait_for_timeout(200);want('24 of 24' in M(g),'all finished');fits(g,'done')
+    g.evaluate("location.hash='volume-1'");g.wait_for_timeout(200);want('6 of 6' in M(g),'all finished');fits(g,'done')
+    # the word list: jumbled and matched again, saved, copied; every lesson on the volume page; every picture loads
+    g.evaluate("location.hash='l-1-1'");g.wait_for_timeout(200);g.click('#jgo');fits(g,'jumble')
+    want(g.evaluate('''()=>{const l=les("1-1"),c=s=>document.querySelector(s);c('[data-a=jw][data-i="0"]').click();c('[data-a=jm][data-i="1"]').click();if(!c(".tile.no"))return"no miss";for(let i=0;i<l.words.length;i++){if(X("1-1").j.p!==i)c(`[data-a=jw][data-i="${i}"]`).click();c(`[data-a=jm][data-i="${i}"]`).click()}return M.innerText.includes("All back together")}''')==True,'jumble');g.click('[data-a=unjumble]')
+    with g.expect_download() as dl:g.click('[data-a=wsave]')
+    want(len(pathlib.Path(dl.value.path()).read_text().split('\n'))==g.evaluate("les('1-1').words.length"),'lesson cards');g.click('[data-a=wcopy]');g.wait_for_timeout(150);want('Copied' in M(g) or 'Copying is blocked' in M(g),'copy')
+    g.evaluate("location.hash='volume-1'");g.wait_for_timeout(200);g.click('#vall');want(g.locator('.everyl .lessons a').count()==24,'all lessons');fits(g,'everyl')
+    for x in pages+['c-2','c-3']:
+        g.evaluate('h=>location.hash=h',x);g.wait_for_timeout(250);g.evaluate("document.querySelectorAll('img').forEach(i=>i.loading='eager')");g.wait_for_timeout(200);want(g.evaluate("[...document.images].every(i=>i.naturalWidth&&(!i.getAttribute('width')||Math.abs(i.naturalWidth/i.naturalHeight-i.getAttribute('width')/i.getAttribute('height'))<.05))"),'picture',x)
     # the exam: all right, then all wrong
     for ok in(1,0):
         g.evaluate("location.hash='exam'");g.wait_for_timeout(200);g.click('[data-a=exgo]') if ok else (g.evaluate("location.hash='result'"),g.wait_for_timeout(200),g.click('[data-a=exgo]'));g.wait_for_timeout(200);want(g.locator('fieldset').count()==30,'thirty questions')
@@ -65,10 +73,10 @@ with P() as p:
     T=lambda:json.loads(DB['zoe-t']['tpi']['stringValue']);want(T()['tet']['les']=={'1-1':1} and T()['done']=={'0':True},'kept inside tpi',DB)
     go(a,U);a.wait_for_timeout(500);want('Zoe!' in M(a),'greeting');lesson(a,'1-2');want('Lesson finished, Zoe!' in M(a),'name at the end');a.wait_for_timeout(2300);want(set(T()['tet']['les'])=={'1-1','1-2'} and T()['done']=={'0':True},'sent, Tok Pisin untouched',T())
     go(c,F+'?l=pt');want('palavra-passe' in M(c),'Portuguese sign-in')
-    c.click('#m-in');c.fill('#n','zoe-t');c.keyboard.press('Enter');c.wait_for_timeout(700);c.click('[data-go=tet]');c.wait_for_timeout(1200);want(c.evaluate('S.ui')=='pt' and '2 de 24' in M(c) and 'Zoe!' in M(c),'arrives on the other device, in Portuguese',M(c)[:400])
+    c.click('#m-in');c.fill('#n','zoe-t');c.keyboard.press('Enter');c.wait_for_timeout(700);c.click('[data-go=tet]');c.wait_for_timeout(1200);want(c.evaluate('S.ui')=='pt' and c.evaluate('Object.keys(S.les).length')==2 and 'Zoe!' in M(c),'arrives on the other device, in Portuguese',M(c)[:400])
     # the Tok Pisin page saves without losing Tetum
     go(a,f'file://{R}/index.html#home');a.wait_for_timeout(500);a.evaluate("NAMES.now()");a.wait_for_timeout(500);want(set(T()['tet']['les'])=={'1-1','1-2'},'Tok Pisin keeps Tetum',T())
-    c.click('[data-a=out]');c.wait_for_timeout(700);want('0 de 24' in M(c),'clean after signing out')
+    c.click('[data-a=out]');c.wait_for_timeout(700);want(c.evaluate('Object.keys(S.les).length')==0,'clean after signing out')
     g=dev(390);go(g,f'file://{R}/index.html#tetum');g.wait_for_timeout(600);want('/tetum/' in g.url,'old link',g.url)
     for w in(1200,390):g=dev(w);go(g,F);want(g.locator('.course').count()==4,'four');fits(g,'front')
     g=dev(1200);go(g,F+'?l=pt');want('Que língua' in M(g) and g.locator('.course').count()==1,'Portuguese front page',M(g)[:200]);fits(g,'frontpt')
