@@ -25,7 +25,7 @@ with P() as p:
     M=lambda g:g.inner_text('main')
     def fits(g,x):want(g.evaluate('document.documentElement.scrollWidth<=innerWidth'),'wide',x,g.viewport_size['width']);g.screenshot(path=f'/tmp/t/T-{x}-{g.viewport_size["width"]}.png',full_page=True)
     g=dev(1200);go(g,U);d=g.evaluate(DATA);print('words',d[2]);[bad.append(tuple(map(str,x))) for x in d[0]];print('not taught before use:',d[1])
-    pages=['home','lessons','volume-1','flashcards','c-1','c-4','l-1-1','l-2-6','l-3-3','l-4-6','sounds','grammar','dictionary','words','exam']
+    pages=['languages','home','lessons','volume-1','flashcards','c-1','c-4','l-1-1','l-2-6','l-3-3','l-4-6','sounds','grammar','dictionary','words','exam']
     for lang in('en','pt'):
         for w in(1200,390):
             g=dev(w,0,'pt-PT' if lang=='pt' else 'en-GB');go(g,U);want(g.evaluate('S.ui')==lang,'language chosen by itself',lang)
@@ -67,6 +67,8 @@ with P() as p:
     with g.expect_download() as dl:g.click('[data-a=cards]')
     t=pathlib.Path(dl.value.path()).read_text();want(len(t.split('\n'))==d[2]-1 and all(len(x.split('\t'))==4 and all(x.split('\t')) for x in t.split('\n')),'cards',t[:200])
     g.evaluate("location.hash='sounds'");g.wait_for_timeout(200);g.evaluate("SOUNDS.where.forEach(w=>{document.querySelector(`[data-a=st][data-i='${w[1]}']`).click();document.querySelector('[data-a=stnext]').click()})");want('8 of 8' in M(g),'stress')
+    # the flags open the language page, and a flag there changes the whole site
+    f=dev(390);go(f,U);f.click('.flags');f.wait_for_timeout(200);f.click('#ui-pt');f.wait_for_timeout(100);want('Quero aprender' in M(f) and f.evaluate('S.ui')=='pt','flag to Portuguese');fits(f,'flagpt');f.click('#ui-en');f.wait_for_timeout(100);want('I want to learn' in M(f),'flag to English')
     # usernames: made on one device, found on another, Tok Pisin progress untouched, signed out clean
     a,c=dev(390,1),dev(1200,1,'pt-PT');go(a,U);want('Sign in or make a username' in M(a),'offers a username');lesson(a,'1-1')
     go(a,F);a.evaluate("localStorage.setItem('bilum-tp-1',JSON.stringify({v:3,done:{0:true},les:{},results:[]}))");go(a,F);a.click('#m-new');a.fill('#g','zoe');a.fill('#n','zoe-t');a.keyboard.press('Enter');a.wait_for_timeout(600)

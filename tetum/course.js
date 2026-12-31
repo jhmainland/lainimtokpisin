@@ -474,14 +474,14 @@ tips: [
 ["Nia mai ona.", ["Already: ona","Ona goes after the verb. Something has happened, or is under way, and it matters now. Ha'u bá ona is what you say as you leave: I'm off.","She has come. / She is on her way."], ["Já: ona","Ona vem depois do verbo. Alguma coisa já aconteceu, ou já começou, e isso conta agora. Ha'u bá ona é o que se diz ao sair: vou andando.","Ela já veio. / Ela já vem a caminho."]],
 ["Ha'u sei bá aban.", ["Will: sei","Sei goes before the verb, for something that is sure to happen. With a time word, you can often leave it out.","I will go tomorrow."], ["Futuro: sei","Sei vem antes do verbo, para algo que vai mesmo acontecer. Com uma palavra de tempo, muitas vezes nem é preciso.","Irei amanhã."]],
 ["Sira seidauk mai.", ["Not yet: seidauk","Seidauk goes straight before the verb. On its own, it is a handy answer: Seidauk! Not yet!","They haven't come yet."], ["Ainda não: seidauk","Seidauk vem mesmo antes do verbo. Sozinho, é uma resposta muito útil: Seidauk! Ainda não!","Eles ainda não vieram."]],
-["Bainhira mak ita bá? Ita mai hori-bainhira?", ["Two words for when","Bainhira asks about the future and usually opens the sentence, followed by mak. Hori-bainhira asks about the past.","When are you going? When did you come?"], ["Duas palavras para «quando»","Bainhira pergunta pelo futuro e costuma abrir a frase, seguido de mak. Hori-bainhira pergunta pelo passado.","Quando vai? Quando veio?"]]],
+["Bainhira mak ita bá? Ita mai horibainhira?", ["Two words for when","Bainhira asks about the future and usually opens the sentence, followed by mak. Horibainhira asks about the past.","When are you going? When did you come?"], ["Duas palavras para «quando»","Bainhira pergunta pelo futuro e costuma abrir a frase, seguido de mak. Horibainhira pergunta pelo passado.","Quando vai? Quando veio?"]]],
 w: `ona|already, now|já
 sei|will|vai (futuro)
 seidauk|not yet|ainda não
 hela (2)|in the middle of doing (after a verb)|estar a fazer (depois do verbo)
 tiha ona|have already done|já (ação terminada)
 bainhira|when (in the future)|quando (no futuro)
-hori-bainhira|when (in the past)|quando (no passado)
+horibainhira|when (in the past)|quando (no passado)
 orsida|later today, soon|mais logo, daqui a pouco
 to'o|arrive; until, enough|chegar; até; bastar
 fila|go back; turn|voltar; virar
@@ -492,18 +492,18 @@ Ha'u sei bá aban.|I will go tomorrow.|Irei amanhã.
 Ami serbisu hela.|We are working.|Estamos a trabalhar.
 Rosa fila tiha ona.|Rosa has already gone back.|A Rosa já voltou.
 Bainhira mak ita bá Dili?|When are you going to Dili?|Quando vai a Díli?
-Ita mai hori-bainhira?|When did you come?|Quando veio?
+Ita mai horibainhira?|When did you come?|Quando veio?
 Orsida ha'u fila.|I'm going back later today.|Volto mais logo.`,
 gap: `Sira [seidauk] mai.|They haven't come yet.|Eles ainda não vieram.|ona, sei
 Ami serbisu [hela].|We are working.|Estamos a trabalhar.|sei, mak
-Ita mai [hori-bainhira]?|When did you come?|Quando veio?|bainhira, orsida` },
+Ita mai [horibainhira]?|When did you come?|Quando veio?|bainhira, orsida` },
 
-{ bi: "Loro-loron", en: "Every day", pt: "Todos os dias", pose: "write",
+{ bi: "Loroloron", en: "Every day", pt: "Todos os dias", pose: "write",
 tips: [
-["Loro-loron, dadeer-dadeer.", ["Say it twice for \"every\"","Loron is day, and loro-loron is every day. The first half often loses its last letter. Dadeer-dadeer is every morning.","Every day, every morning."], ["Repetir é dizer «todos»","Loron é dia, e loro-loron é todos os dias. A primeira metade perde muitas vezes a última letra. Dadeer-dadeer é todas as manhãs.","Todos os dias, todas as manhãs."]],
+["Loroloron, dadeer-dadeer.", ["Say it twice for \"every\"","Loron is day, and loroloron is every day. The first half often loses its last letter. Dadeer-dadeer is every morning.","Every day, every morning."], ["Repetir é dizer «todos»","Loron é dia, e loroloron é todos os dias. A primeira metade perde muitas vezes a última letra. Dadeer-dadeer é todas as manhãs.","Todos os dias, todas as manhãs."]],
 ["Ha'u hariis, depois ha'u han.", ["And then","Depois links one step to the next. You will hear it all through any Timorese story.","I bathe, then I eat."], ["Depois","Depois liga um passo ao seguinte, tal como em português. Ouve-se a toda a hora em qualquer história timorense.","Tomo banho e depois como."]],
 ["Ha'u tenke bá deskansa.", ["Go and do","If you have to go somewhere to do it, put bá before the verb. Tenke, \"must\", comes before both.","I must go and rest."], ["Ir fazer","Se é preciso ir a algum lugar para o fazer, põe bá antes do verbo. Tenke, «ter de», vem antes dos dois.","Tenho de ir descansar."]]],
-w: `loro-loron|every day|todos os dias
+w: `loroloron|every day|todos os dias
 hadeer|wake up, get up|acordar, levantar-se
 hariis|bathe, wash yourself|tomar banho
 halo|do, make|fazer
@@ -520,13 +520,13 @@ s: `Ha'u hadeer tuku neen.|I get up at six.|Levanto-me às seis.
 Depois ha'u hariis.|Then I bathe.|Depois tomo banho.
 Ita halo saida?|What are you doing?|O que está a fazer?
 Ha'u lee livru.|I am reading a book.|Estou a ler um livro.
-Loro-loron ami aprende Tetun.|Every day we learn Tetum.|Todos os dias aprendemos tétum.
+Loroloron ami aprende Tetun.|Every day we learn Tetum.|Todos os dias aprendemos tétum.
 Nia hanorin Portugés.|She teaches Portuguese.|Ela ensina português.
 Tomás hakerek nia naran.|Tomás is writing his name.|O Tomás escreve o seu nome.
 Ita rona ka?|Can you hear?|Está a ouvir?
 Ha'u tenke deskansa.|I must rest.|Tenho de descansar.
 Labarik sira toba tuku ualu.|The children go to sleep at eight.|As crianças deitam-se às oito.`,
-gap: `[Loro-loron] ami aprende Tetun.|Every day we learn Tetum.|Todos os dias aprendemos tétum.|Horisehik, Seidauk
+gap: `[Loroloron] ami aprende Tetun.|Every day we learn Tetum.|Todos os dias aprendemos tétum.|Horisehik, Seidauk
 Ita [halo] saida?|What are you doing?|O que está a fazer?|toba, tama
 Ha'u [tenke] deskansa.|I must rest.|Tenho de descansar.|hela, ona` },
 
@@ -650,7 +650,7 @@ tan|more|mais
 barak|many, much|muito, muitos
 fó|give|dar
 matabixu|have breakfast|tomar o pequeno-almoço
-tein|cook|cozinhar
+te'in|cook|cozinhar
 manas|hot|quente
 malirin|cold|frio
 kopu|glass, cup|copo`,
@@ -663,7 +663,7 @@ Ha'u foin han.|I've just eaten.|Acabei de comer.
 Fó bee kopu ida mai ha'u.|Give me a glass of water.|Dê-me um copo de água.
 Kafé ne'e manas loos.|This coffee is very hot.|Este café está muito quente.
 Bee ne'e malirin.|This water is cold.|Esta água está fria.
-Rosa tein hela.|Rosa is cooking.|A Rosa está a cozinhar.
+Rosa te'in hela.|Rosa is cooking.|A Rosa está a cozinhar.
 Ami matabixu tuku hitu.|We have breakfast at seven.|Tomamos o pequeno-almoço às sete.
 Ema barak iha ne'e.|There are many people here.|Há muita gente aqui.`,
 gap: `Ha'u bosu [ona].|I'm full.|Já estou satisfeito.|seidauk, lai
@@ -807,12 +807,12 @@ ask: [["What does Ben buy?","O que compra o Ben?",["Mangoes","Bananas","Rice"],[
 
 /* Texts for the Volume I exam: [Tetum lines, questions as in ask]. */
 const READING = [
-["Bondia! Ha'u-nia naran Rosa. Ha'u tinan tolunulu-resin-lima. Ha'u mestra iha Baucau. Ha'u-nia kaben naran José. Nia doutór iha ospitál. Ami iha oan-feto ida ho oan-mane na'in-rua. Ami-nia uma ki'ik, maibé iha merkadu sorin. Loro-loron ha'u hadeer tuku lima ho balu.",
+["Bondia! Ha'u-nia naran Rosa. Ha'u tinan tolunulu-resin-lima. Ha'u mestra iha Baucau. Ha'u-nia kaben naran José. Nia doutór iha ospitál. Ami iha oan-feto ida ho oan-mane na'in-rua. Ami-nia uma ki'ik, maibé iha merkadu sorin. Loroloron ha'u hadeer tuku lima ho balu.",
  [["What does Rosa do?","O que faz a Rosa?",["She is a teacher","She is a doctor","She sells at the market"],["É professora","É médica","Vende no mercado"]],
   ["How many children do they have?","Quantos filhos têm?",["Three","Two","One"],["Três","Dois","Um"]],
   ["Where is their house?","Onde fica a casa deles?",["Beside the market","Beside the hospital","Behind the school"],["Ao lado do mercado","Ao lado do hospital","Atrás da escola"]],
   ["What time does Rosa get up?","A que horas se levanta a Rosa?",["Half past five","Five o'clock","Half past six"],["Às cinco e meia","Às cinco","Às seis e meia"]]]],
-["Alin, ha'u seidauk to'o uma. Ha'u iha merkadu. Ha'u sosa ona ikan ho modo, maibé ami la iha foos. Ita bele sosa foos kilu rua ka? Loja iha igreja oin loke hela. Orsida ita tein hamutuk. Mana Ana mós mai han. Até logu!",
+["Alin, ha'u seidauk to'o uma. Ha'u iha merkadu. Ha'u sosa ona ikan ho modo, maibé ami la iha foos. Ita bele sosa foos kilu rua ka? Loja iha igreja oin loke hela. Orsida ita te'in hamutuk. Mana Ana mós mai han. Até logu!",
  [["Where is the writer?","Onde está quem escreve?",["At the market","At home","At church"],["No mercado","Em casa","Na igreja"]],
   ["What do they still need?","O que falta ainda?",["Rice","Fish","Vegetables"],["Arroz","Peixe","Legumes"]],
   ["Where is the shop?","Onde fica a loja?",["In front of the church","Behind the market","Near the hospital"],["À frente da igreja","Atrás do mercado","Perto do hospital"]],
