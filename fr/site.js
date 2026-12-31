@@ -2194,6 +2194,7 @@ tet:'<svg viewBox="0 0 600 300" aria-hidden="true"><path fill="#dc241f" d="M0 0h
 // The trial chapters: one lesson engine shared by Bislama (bislama.js) and Tetum (tetum.js). Each course describes itself in an object C:
 // data (chapter and lessons), key (where it is kept in S, and the start of its lesson addresses), home (its address), p (the start of its button names),
 // lang, title, intro, credit, hello(), pic(E) (the picture beside the speech bubble), head(E, html) (a heading with its picture), say(E, text) (a listen button, or ""), french(E) (its page on the French site).
+// A lesson can open with meet: [greeting, paragraphs..., small note], where the guide introduces himself.
 // State: E.S[key] = {done:{n:1}, b:{n:{s,line,order,ok,fin,ever}}, q:{n:{i,pick,right,end}}}. Only done travels with a username (names.js).
 const TRIALS = {};
 /* The site passes in its helpers once it has made them: they live inside its own script, out of reach of this file. */
@@ -2228,6 +2229,7 @@ const V = {
     <section class="band soft"><div class="in"><h2>Lessons <span class="note" style="font-size:16px;font-weight:400">${k} of ${D.lessons.length} lessons finished</span></h2><ol class="lessons">${D.lessons.map((l, n) => `<li><a href="#${C.key}-${n}">${E.paddle(d[n])}${E.esc(l.bi)} <span class="note">${E.esc(l.en)}</span></a></li>`).join("")}</ol></div></section>` },
   lesson(n) { if (E.LANG.fr || !D.lessons[n]) return V.home(); const L = D.lessons[n], sec = x => `<section class="band"><div class="in">${x}</div></section>`, nav = (m, d) => D.lessons[m] ? `<a href="#${C.key}-${m}">${d === "p" ? `<b aria-hidden="true">\u2190</b> ${E.esc(D.lessons[m].bi)}` : `${E.esc(D.lessons[m].bi)} <b aria-hidden="true">\u2192</b>`}</a>` : "";
     return `<section class="band sun"><div class="in"><div class="topline ltop"><p class="note" style="margin:0">Lesson ${n + 1} of ${D.lessons.length}</p><div><a href="#${C.home}" class="note" style="color:inherit">Chapter One: ${E.esc(D.tp)}</a><div role="navigation" aria-label="Previous and next lesson">${nav(n - 1, "p")}${nav(n + 1, "n")}</div></div></div><h1 lang="${C.lang}">${E.esc(L.bi)}</h1><p style="margin:0">${E.esc(L.en)}</p></div></section>
+    ${L.meet ? sec(`<div class="kapul flag bi-say" id="meet">${C.pic(E)}<div><p class="tp" lang="${C.lang}" style="margin:0 0 10px">${E.esc(L.meet[0])}</p>${L.meet.slice(1, -1).map(x => `<p style="margin:0 0 10px">${E.esc(x)}</p>`).join("")}<p class="note" style="margin:0">${E.esc(L.meet.at(-1))}</p></div></div>`) : ""}
     ${sec(`<div class="kapul tips">${C.pic(E)}<div><h3>${L.tips.length > 1 ? "Grammar tips" : "Grammar tip"}</h3>${L.tips.map(t => `<div class="tip"><p><b>${E.esc(t[0])}${/[.?!]$/.test(t[0]) ? "" : "."}</b> ${E.esc(t[1])}</p><p class="tp" lang="${C.lang}">${E.esc(t[2])}</p><p class="note">${E.esc(t[3])}</p></div>`).join("")}</div></div>`)}
     ${sec(`<h2>Words</h2><ul class="words">${L.words.map(v => `<li><span class="tp" lang="${C.lang}">${E.esc(v[0])}${C.say(E, v[0].replace(/\?$/, ""))}</span><span>${E.esc(v[1])}${v[2] ? ` <span class="note">(${E.esc(v[2])})</span>` : ""}</span></li>`).join("")}</ul>`)}
     ${sec(`<h2>In use</h2><div class="two" style="gap:0 clamp(24px,5vw,64px)">${L.lines.map(s => `<div class="rule"><p class="tp" style="margin:0" lang="${C.lang}">${E.esc(s[0])}${C.say(E, s[0])}</p><p class="note" style="margin:0">${E.esc(s[1])}</p></div>`).join("")}</div>`)}
@@ -2329,13 +2331,18 @@ const TET = {
   tp: "Hasoru malu", en: "Meeting people",
   lessons: [
     { bi: "Bondia!", en: "Greetings",
+      meet: ["Bondia! Ha'u-nia naran Avó Lafaek.",
+        "Good morning! My name is Avó Lafaek, Grandfather Crocodile. In Timor, crocodiles are spoken of as grandfathers, with respect.",
+        "They tell a story here about one of us. A boy once found a young crocodile too weak to reach the sea, and carried him there. The two became friends, and for years the boy crossed the oceans on the crocodile's back. When the crocodile grew old and knew he would die, he turned himself into an island, so that the boy and his children would always have a home. That island is Timor, and its mountains are the ridges of his back.",
+        "I will be with you in every lesson.",
+        "The story is our short retelling of the Timorese legend Lafaek Di'ak, the Good Crocodile. There are many versions."],
       tips: [
         ["Three greetings", "Bondia is for the morning, botardi for the afternoon and bonoiti for the evening and night. All three come from Portuguese, and so do the everyday goodbyes.", "Botardi, señór.", "Good afternoon, sir."],
         ["How are you?", "Di'ak ka lae? means \"well or not?\". There is no short way to say \"and you?\", so ask the whole question back.", "Ha'u di'ak. Señór di'ak ka lae?", "I'm well. How are you, sir?"],
         ["Thank you depends on you", "A man says obrigadu and a woman says obrigada, whoever they are thanking.", "Di'ak, obrigada.", "Well, thank you. (a woman speaking)"],
         ["The apostrophe", "It marks a small catch in the throat, like the one in the middle of \"uh-oh\". Many people in Dili leave it out when they speak, and many leave it out in writing, so you will also see hau and diak. Most words are stressed on the second-last syllable.", "Ha'u di'ak.", "I'm well."]
       ],
-      words: [["bondia", "good morning", "from Portuguese \"bom dia\""], ["botardi", "good afternoon", "from Portuguese \"boa tarde\""], ["bonoiti", "good evening, good night", "from Portuguese \"boa noite\""], ["di'ak", "good, well"], ["ha'u", "I, me"], ["señór", "sir, Mr"], ["señora", "madam, Mrs"], ["obrigadu", "thank you (a man speaking)"], ["obrigada", "thank you (a woman speaking)"], ["até logu", "see you later today"], ["até amañá", "see you tomorrow"], ["adeus", "goodbye"]],
+      words: [["bondia", "good morning", "from Portuguese \"bom dia\""], ["botardi", "good afternoon", "from Portuguese \"boa tarde\""], ["bonoiti", "good evening, good night", "from Portuguese \"boa noite\""], ["di'ak", "good, well"], ["ha'u", "I, me"], ["señór", "sir, Mr", "also written senhór"], ["señora", "madam, Mrs", "also written senhora"], ["obrigadu", "thank you (a man speaking)"], ["obrigada", "thank you (a woman speaking)"], ["até logu", "see you later today"], ["até amañá", "see you tomorrow", "also written amanhá"], ["adeus", "goodbye"]],
       lines: [["Bondia, señora. Di'ak ka lae?", "Good morning, madam. How are you?"], ["Ha'u di'ak, obrigadu.", "I'm well, thank you. (a man speaking)"], ["Señór di'ak ka lae?", "How are you, sir?"], ["Botardi, señór.", "Good afternoon, sir."], ["Bonoiti. Até amañá!", "Good night. See you tomorrow!"], ["Adeus, señora. Até logu!", "Goodbye, madam. See you later!"]],
       build: [0, 1, 2, 4, 5] },
     { bi: "Ha'u, ita, nia", en: "I, you, he and she",
@@ -2390,7 +2397,7 @@ const TET = {
   ]
 };
 const TET_CREDIT = "The grammar notes follow Catharina Williams-van Klinken, Tetun Language Course (Peace Corps East Timor, 2015), and Williams-van Klinken, Hajek and Nordlinger, A short grammar of Tetun Dili (LINCOM Europa, 2002). The spelling is the official one of Timor-Leste. This is a trial chapter: a Timorese reviewer has not checked it yet.";
-/* There is no listen button: no voice here has learnt Tetum. The crocodile is for the legend in which Timor was once a crocodile. */
+/* There is no listen button: no voice here has learnt Tetum. The guide is called Avó Lafaek, Grandfather Crocodile: crocodiles are sacred to many Timorese, and lafaek alone can sound rude. He tells the legend about another crocodile and never claims to be the ancestor himself. */
 TRIALS.tet = E => trialCourse({ data: TET, key: "tet", home: "tetum", p: "tet", lang: "tet", title: "Aprende Tetun: Learn Tetum", credit: TET_CREDIT,
   hello: () => { const h = new Date().getHours(); return h >= 4 && h < 12 ? "Bondia!" : h >= 12 && h < 18 ? "Botardi!" : "Bonoiti!" },
   intro: "This is a trial of the Tetum course: Chapter One, taught in English. Tetum is an official language of Timor-Leste, with Portuguese, and the one most Timorese share. You will learn the Tetum of Dili, the capital.",
