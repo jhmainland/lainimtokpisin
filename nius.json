@@ -1,0 +1,76 @@
+{
+ "source": "https://www.abc.net.au/feeds/9416490/podcast.xml",
+ "fetched": "2026-12-31T01:44:46+00:00",
+ "items": [
+  {
+   "title": "Wantok program Friday 18 Decemba",
+   "date": "2026-12-18T18:30:00+11:00",
+   "link": "https://www.abc.net.au/pacific/programs/wantok/wantok-marape-madang-simbu-munda-kids-basketball/107493346",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rh/Z/dt.mp3",
+   "mins": 29
+  },
+  {
+   "title": "Wantok program Fonde 17 Decemba",
+   "date": "2026-12-17T18:30:00+11:00",
+   "link": "https://www.abc.net.au/pacific/programs/wantok/wantok-madang-barker-sambom-papu-leatherback-atisson/107491762",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rg/Z/2e.mp3",
+   "mins": 29
+  },
+  {
+   "title": "Wantok program Trinde 16 Decemba",
+   "date": "2026-12-16T18:30:00+11:00",
+   "link": "https://www.abc.net.au/pacific/programs/wantok/wantok-sambom-malaita-atisson/107486030",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rf/Z/0a.mp3",
+   "mins": 29
+  },
+  {
+   "title": "Wantok program Tunde 15 Decemba",
+   "date": "2026-12-15T18:30:00+11:00",
+   "link": "https://www.abc.net.au/pacific/programs/wantok/wantok-indonesia-papua-tsi-santo-celcor/107481974",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rd/Z/ts.mp3",
+   "mins": 29
+  },
+  {
+   "title": "Wantok program Mande 14 Decemba",
+   "date": "2026-12-14T18:30:00+11:00",
+   "link": "https://www.abc.net.au/pacific/programs/wantok/wantok-siicac-tsi-australia-hagen-fifa/107477526",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/rc/Z/ql.mp3",
+   "mins": 29
+  },
+  {
+   "title": "Wantok Program Fraide 11 Disemba",
+   "date": "2026-12-11T18:30:00+11:00",
+   "link": "https://www.abc.net.au/pacific/programs/wantok/png-queensland-domestic-violence-afunakwa-foundation/107466366",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/ra/Z/t3.mp3",
+   "mins": 29
+  },
+  {
+   "title": "Wantok Program Fonde 10 Disemba",
+   "date": "2026-12-10T18:30:00+11:00",
+   "link": "https://www.abc.net.au/pacific/programs/wantok/wenda-west-papua-deaths-solomon-islands-anti-corruption/107464746",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r9/Z/l8.mp3",
+   "mins": 29
+  },
+  {
+   "title": "Wantok Program Trinde 9 Disemba",
+   "date": "2026-12-09T18:30:00+11:00",
+   "link": "https://www.abc.net.au/pacific/programs/wantok/west-papua-vanuatu-meet-pacific-games-funding/107459628",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r8/Z/bo.mp3",
+   "mins": 29
+  },
+  {
+   "title": "Wantok Program Tunde 8 Disemba",
+   "date": "2026-12-08T18:30:00+11:00",
+   "link": "https://www.abc.net.au/pacific/programs/wantok/charlene-niaring-death-brisbane-bougainville-veterans/107454548",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r7/Z/67.mp3",
+   "mins": 29
+  },
+  {
+   "title": "Wantok Program Mande 7 Disemba",
+   "date": "2026-12-07T18:30:00+11:00",
+   "link": "https://www.abc.net.au/pacific/programs/wantok/bougainville-independence-barker-png-vote/107449582",
+   "audio": "https://mediacore-live-production.akamaized.net/audio/02/r6/Z/44.mp3",
+   "mins": 29
+  }
+ ]
+}
