@@ -2331,8 +2331,8 @@ const TET = {
   tp: "Hasoru malu", en: "Meeting people",
   lessons: [
     { bi: "Bondia!", en: "Greetings",
-      meet: ["Bondia! Ha'u-nia naran Avó Lafaek.",
-        "Good morning! My name is Avó Lafaek, Grandfather Crocodile. In Timor, crocodiles are spoken of as grandfathers, with respect.",
+      meet: ["Bondia! Ha'u-nia naran Lafaek.",
+        "Good morning! My name is Lafaek, the Tetum word for crocodile. Out of respect, many Timorese call a crocodile Avó Lafaek, Grandfather Crocodile.",
         "They tell a story here about one of us. A boy once found a young crocodile too weak to reach the sea, and carried him there. The two became friends, and for years the boy crossed the oceans on the crocodile's back. When the crocodile grew old and knew he would die, he turned himself into an island, so that the boy and his children would always have a home. That island is Timor, and its mountains are the ridges of his back.",
         "I will be with you in every lesson.",
         "The story is our short retelling of the Timorese legend Lafaek Di'ak, the Good Crocodile. There are many versions."],
@@ -2397,7 +2397,7 @@ const TET = {
   ]
 };
 const TET_CREDIT = "The grammar notes follow Catharina Williams-van Klinken, Tetun Language Course (Peace Corps East Timor, 2015), and Williams-van Klinken, Hajek and Nordlinger, A short grammar of Tetun Dili (LINCOM Europa, 2002). The spelling is the official one of Timor-Leste. This is a trial chapter: a Timorese reviewer has not checked it yet.";
-/* There is no listen button: no voice here has learnt Tetum. The guide is called Avó Lafaek, Grandfather Crocodile: crocodiles are sacred to many Timorese, and lafaek alone can sound rude. He tells the legend about another crocodile and never claims to be the ancestor himself. */
+/* There is no listen button: no voice here has learnt Tetum. The guide is called Lafaek (John's choice for now; Avó Lafaek, Grandfather Crocodile, is the respectful form, so ask the Timorese reviewer). Crocodiles are sacred to many Timorese. He tells the legend about another crocodile and never claims to be the ancestor himself. */
 TRIALS.tet = E => trialCourse({ data: TET, key: "tet", home: "tetum", p: "tet", lang: "tet", title: "Aprende Tetun: Learn Tetum", credit: TET_CREDIT,
   hello: () => { const h = new Date().getHours(); return h >= 4 && h < 12 ? "Bondia!" : h >= 12 && h < 18 ? "Botardi!" : "Bonoiti!" },
   intro: "This is a trial of the Tetum course: Chapter One, taught in English. Tetum is an official language of Timor-Leste, with Portuguese, and the one most Timorese share. You will learn the Tetum of Dili, the capital.",

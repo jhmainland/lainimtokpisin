@@ -37,7 +37,7 @@ with P() as p:
     go(a,U+'#tetum');want(re.search('(Bondia|Botardi|Bonoiti) Zoe!',M(a)) and 'Sign in or make' not in M(a),'greeting',M(a)[:300]);fits(a,'home');finish(a,1);want('Lesson finished, Zoe!' in M(a),'name at the end');a.wait_for_timeout(2200);want(json.loads(DB['zoe-b']['tpi']['stringValue'])["tet"]['done']=={'0':1,'1':1},'sent')
     go(c,U+'#tet-3');go(c,F);enter(c,'in','zoe-b');go(c,U+'#tetum');want('2 of 6 lessons finished' in M(c),'arrives on the other device',M(c)[-300:]);go(c,U+'#tet-3');want('Word quiz' in M(c),'a lesson opens after signing in');finish(c,3);c.wait_for_timeout(2200);go(a,U+'#tetum');a.wait_for_timeout(500);want('3 of 6 lessons finished' in M(a),'and back',M(a)[-300:])
     go(a,F);a.click('[data-out]');a.wait_for_timeout(500);go(a,U+'#tetum');want('0 of 6 lessons finished' in M(a),'clean after signing out')
-    go(a,U+'#tet-0');want('Avó Lafaek' in M(a) and M(a).index('Avó Lafaek')<M(a).lower().index('grammar tips'),'introduces himself first');go(a,U+'#tet-1');want(not a.locator('#meet').count(),'only in lesson 1')
+    go(a,U+'#tet-0');want('naran Lafaek' in M(a) and M(a).index('naran Lafaek')<M(a).lower().index('grammar tips'),'introduces himself first');go(a,U+'#tet-1');want(not a.locator('#meet').count(),'only in lesson 1')
     # every sentence can be built, and each word has one meaning in the quiz
     for n in range(6):
         go(a,U+f'#tet-{n}');fits(a,f'l{n}');go(c,U+f'#tet-{n}');fits(c,f'l{n}')
