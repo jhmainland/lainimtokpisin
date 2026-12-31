@@ -24,6 +24,7 @@ These notes are for any Claude chat that takes over the course. Talk to John in 
   - Also `ps.py`, `wq.py`, `n.py` and `foot.py`. `fb.py` fails for an unrelated, known reason.
 - `tools/setup.sh` links `/home/claude/tp` (the repo), `/home/claude/t` (checks) and `/home/claude/fr` (French build), which is where the scripts expect them.
 - `tools/art/PICTURES.md` is the picture stock list: what is used where and what is still unused. The lithograph plates are in `tools/art/plates/` and the cut-outs in `tools/art/cutouts/`. `plate-haus-pos-2.png` (carved figures, sensitive) is left out of the repo on purpose and is only in John's zip.
+- The text versions of the reference books used for fact-checking (Pacific Linguistics C-70, Verhaar's *Toward a Reference Grammar of Tok Pisin*, Crowley's *Bislama Reference Grammar*) are left out because they are copyrighted. No script needs them. Ask John for the PDFs if you need to check a fact.
 - `tools/nius.py` builds `nius.json` (Harim nius: SBS Tok Pisin and Wantok episodes), run by a GitHub Action.
 
 ## John's standing rules
