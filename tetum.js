@@ -70,10 +70,9 @@ const TET = {
   ]
 };
 const TET_CREDIT = "The grammar notes follow Catharina Williams-van Klinken, Tetun Language Course (Peace Corps East Timor, 2015), and Williams-van Klinken, Hajek and Nordlinger, A short grammar of Tetun Dili (LINCOM Europa, 2002). The spelling is the official one of Timor-Leste. This is a trial chapter: a Timorese reviewer has not checked it yet.";
-/* The flag of Timor-Leste is the only picture until there are Timorese prints. There is no listen button: no voice here has learnt Tetum. */
-const TET_FLAG = cls => `<img src="guide/timor-leste.svg" class="${cls}" style="align-self:start" alt="The flag of Timor-Leste">`;
+/* There is no listen button: no voice here has learnt Tetum. The crocodile is for the legend in which Timor was once a crocodile. */
 TRIALS.tet = E => trialCourse({ data: TET, key: "tet", home: "tetum", p: "tet", lang: "tet", title: "Aprende Tetun: Learn Tetum", credit: TET_CREDIT,
   hello: () => { const h = new Date().getHours(); return h >= 4 && h < 12 ? "Bondia!" : h >= 12 && h < 18 ? "Botardi!" : "Bonoiti!" },
   intro: "This is a trial of the Tetum course: Chapter One, taught in English. Tetum is an official language of Timor-Leste, with Portuguese, and the one most Timorese share. You will learn the Tetum of Dili, the capital.",
-  pic: () => TET_FLAG("wide"), head: (E, h) => h, say: () => "",
-  french: () => `<section class="band sun"><div class="in"><h1>Tetum</h1></div></section><section class="band"><div class="in"><div class="kapul flag bi-say">${TET_FLAG("wide")}<div><p style="margin:0">The Tetum course has just begun. Its first chapter is open as a trial, for now only in English.</p></div></div></div></section>` }, E);
+  pic: E => E.kapulPic("lafaek"), head: (E, h) => E.kh("lafaek", h), say: () => "",
+  french: E => `<section class="band sun"><div class="in"><h1>Tetum</h1></div></section><section class="band"><div class="in"><div class="kapul flag bi-say">${E.kapulPic("lafaek")}<div><p style="margin:0">The Tetum course has just begun. Its first chapter is open as a trial, for now only in English.</p></div></div></div></section>` }, E);

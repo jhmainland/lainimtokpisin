@@ -205,6 +205,12 @@ const KAPUL_PIC={
   532,
   "A flying fox holding the flag of Vanuatu"
  ],
+ "lafaek": [
+  "guide/lafaek.webp",
+  569,
+  560,
+  "A stone crocodile holding the flag of Timor-Leste"
+ ],
  "face": [
   "guide/face.webp",
   200,
