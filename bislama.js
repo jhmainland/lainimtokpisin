@@ -67,7 +67,9 @@ const BIS_CREDIT = "The grammar notes follow Terry Crowley, Bislama Reference Gr
 let BIS_V, BIS_A;
 /* The site passes in its helpers once it has made them: they live inside its own script, out of reach of this file. */
 function bisInstall(E) {
-const bisS = () => (E.S.bis ??= { done: {}, b: {}, q: {} });
+const bisS = () => { const x = E.S.bis ??= {}; x.done ??= {}; x.b ??= {}; x.q ??= {}; return x };
+/* A finished lesson is saved to the username at once. Without a username, on the public site, a line offers one. */
+const bisAsk = () => window.NAMES?.on && !NAMES.me ? `<p style="margin:10px 0 0"><a href="pacific/">Sign in or make a username</a> to keep your progress on your phone and your laptop.</p>` : "";
 const bisFox = () => E.kapulPic("flaengfoks");
 const bisWords = t => t.replace(/[.?!]+$/, "").split(/\s+/);
 const bisShuffle = (n, seed) => { const a = [...Array(n).keys()]; let x = seed + 7; for (let i = n - 1; i > 0; i--) { x = (x * 9301 + 49297) % 233280; const j = Math.floor(x / 233280 * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a.join() === [...Array(n).keys()].join() && n > 1 ? [...a.slice(1), a[0]] : a };
@@ -81,7 +83,7 @@ const bisBuild = n => { const L = BIS.lessons[n], st = bisS().b[n] ??= { s: 0, l
   <div class="row">${st.ok || st.shown ? `<button class="go" data-a="bnext" data-n="${n}">Next sentence</button>` : `<button data-a="bshow" data-n="${n}">Show the answer</button>`}<span class="note">Sentence ${st.s + 1} of ${set.length}</span></div></div></section>` };
 /* Word quiz: each Bislama word once, with four English meanings to choose from, all taken from this lesson or earlier ones. 75% or better finishes the lesson. */
 const bisQuiz = n => { const L = BIS.lessons[n], q = bisS().q[n] ??= { i: 0, right: 0 }, W = L.words;
-  if (q.end) { const ok = q.right / W.length >= .75; return `<section class="band"><div class="in" id="bquiz">${E.kh("flaengfoks", `<h2>Word quiz</h2><p>You got <b>${q.right} of ${W.length}</b> right.${ok ? " Lesson finished!" : " Get three quarters right to finish the lesson."}</p>`)}<div class="row">${ok && n < BIS.lessons.length - 1 ? `<a class="btn go" href="#bis-${n + 1}">Next lesson</a>` : ""}<button data-a="bqagain" data-n="${n}">Try the quiz again</button></div></div></section>` }
+  if (q.end) { const ok = q.right / W.length >= .75; return `<section class="band"><div class="in" id="bquiz">${E.kh("flaengfoks", `<h2>Word quiz</h2><p>You got <b>${q.right} of ${W.length}</b> right.${ok ? ` Lesson finished${window.NAMES?.call() || ""}!` : " Get three quarters right to finish the lesson."}</p>`)}<div class="row">${ok && n < BIS.lessons.length - 1 ? `<a class="btn go" href="#bis-${n + 1}">Next lesson</a>` : ""}<button data-a="bqagain" data-n="${n}">Try the quiz again</button></div></div></section>` }
   const [bi, en] = W[q.i], all = BIS.lessons.slice(0, +n + 1).flatMap(x => x.words.map(y => y[1])).filter(x => x !== en);
   const pick = [...new Set(all)].sort((a, b) => ((a.length * 7 + q.i * 13) % 11) - ((b.length * 7 + q.i * 13) % 11)).slice(0, 3), opts = [...pick, en].sort((a, b) => (a + q.i).length % 5 - (b + q.i).length % 5 || a.localeCompare(b));
   return `<section class="band"><div class="in" id="bquiz">${E.kh("flaengfoks", `<h2>Word quiz</h2><p>What does this mean? ${q.i + 1} of ${W.length}</p>`)}
@@ -92,7 +94,7 @@ BIS_V = {
   bislamaFr() { return `<section class="band sun"><div class="in"><h1>Bislama</h1></div></section><section class="band"><div class="in"><div class="kapul flag bi-say">${bisFox()}<div><p class="tp" lang="bi" style="margin:0 0 10px">Kos blong Bislama i stap long plan, be i no redi yet. Bae mi wok long hem afta we ol man blong Papua Niu Gini oli jekem kos blong Tok Pisin.</p><p style="margin:0">The Bislama course is planned but not yet ready. I will turn my mind to it once the Tok Pisin course has been finalised with native speakers.</p></div></div></div></section>` },
   bislama() { if (E.LANG.fr) return BIS_V.bislamaFr(); const d = bisS().done, k = BIS.lessons.filter((_, n) => d[n]).length;
     return `<section class="band sun"><div class="in"><p class="note" style="margin:0 0 6px">Lanem Bislama: Learn Bislama</p><h1>Chapter One: ${E.esc(BIS.tp)}</h1><p style="margin:0">${E.esc(BIS.en)}. Level 1, A1.</p></div></section>
-    <section class="band"><div class="in"><div class="kapul flag bi-say">${bisFox()}<div><p style="margin:0 0 10px">Welkam! This is a trial of the Bislama course: Chapter One, taught in English. Bislama is the national language of Vanuatu and a close cousin of Tok Pisin.</p><p class="note" style="margin:0">${E.esc(BIS_CREDIT)}</p></div></div></div></section>
+    <section class="band"><div class="in"><div class="kapul flag bi-say">${bisFox()}<div><p style="margin:0 0 10px">${E.esc(window.NAMES?.hail("Welkam!") ?? "Welkam!")} This is a trial of the Bislama course: Chapter One, taught in English. Bislama is the national language of Vanuatu and a close cousin of Tok Pisin.</p><p class="note" style="margin:0">${E.esc(BIS_CREDIT)}</p>${bisAsk()}</div></div></div></section>
     <section class="band soft"><div class="in"><h2>Lessons <span class="note" style="font-size:16px;font-weight:400">${k} of ${BIS.lessons.length} lessons finished</span></h2><ol class="lessons">${BIS.lessons.map((l, n) => `<li><a href="#bis-${n}">${E.paddle(d[n])}${E.esc(l.bi)} <span class="note">${E.esc(l.en)}</span></a></li>`).join("")}</ol></div></section>` },
   bisLesson(n) { if (E.LANG.fr || !BIS.lessons[n]) return BIS_V.bislama(); const L = BIS.lessons[n], sec = x => `<section class="band"><div class="in">${x}</div></section>`, nav = (m, d) => BIS.lessons[m] ? `<a href="#bis-${m}">${d === "p" ? `<b aria-hidden="true">\u2190</b> ${E.esc(BIS.lessons[m].bi)}` : `${E.esc(BIS.lessons[m].bi)} <b aria-hidden="true">\u2192</b>`}</a>` : "";
     return `<section class="band sun"><div class="in"><div class="topline ltop"><p class="note" style="margin:0">Lesson ${n + 1} of ${BIS.lessons.length}</p><div><a href="#bislama" class="note" style="color:inherit">Chapter One: ${E.esc(BIS.tp)}</a><div role="navigation" aria-label="Previous and next lesson">${nav(n - 1, "p")}${nav(n + 1, "n")}</div></div></div><h1 lang="bi">${E.esc(L.bi)}</h1><p style="margin:0">${E.esc(L.en)}</p></div></section>
@@ -110,7 +112,7 @@ BIS_A = {
   bnext: e => { const st = bisS().b[e.n], L = BIS.lessons[e.n]; if (st.s >= L.build.length - 1) { st.fin = st.ever = 1 } else Object.assign(st, { s: st.s + 1, line: [], ok: 0, shown: 0, m: "" }); E.keep(); E.draw() },
   bagain: e => { bisS().b[e.n] = { s: 0, line: [], ever: 1 }; E.keep(); E.draw(); E.$("bbuild")?.scrollIntoView({ block: "center" }) },
   bpick: e => { const q = bisS().q[e.n], en = BIS.lessons[e.n].words[q.i][1]; q.pick = e.o; if (e.o === en) q.right++; E.keep(); E.draw() },
-  bqnext: e => { const q = bisS().q[e.n], W = BIS.lessons[e.n].words; q.pick = 0; if (q.i + 1 < W.length) q.i++; else { q.end = 1; if (q.right / W.length >= .75) bisS().done[e.n] = 1 } E.keep(); E.draw() },
+  bqnext: e => { const q = bisS().q[e.n], W = BIS.lessons[e.n].words; q.pick = 0; if (q.i + 1 < W.length) q.i++; else { q.end = 1; if (q.right / W.length >= .75) { bisS().done[e.n] = 1; E.sync() } } E.keep(); E.draw() },
   bqagain: e => { bisS().q[e.n] = { i: 0, right: 0 }; E.keep(); E.draw(); E.$("bquiz")?.scrollIntoView({ block: "center" }) }
 };
 return { BIS_V, BIS_A } }

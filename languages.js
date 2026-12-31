@@ -5,7 +5,7 @@ const LEARN = {tpi:["Tok Pisin","Papua New Guinea"],bi:["Bislama","Vanuatu","Bic
 const READY = ["en-tpi","fr-tpi"];
 // Shown for a pair that is not ready yet: [message, button]
 const PLANNED = {
-"en-bi":["Bislama is planned but not ready yet. Its close cousin, Tok Pisin, is open now.","Start with Tok Pisin"],
+"en-bi":["Chapter One is open as a trial.","Try Bislama"],
 // A third item adds a link: [link text, address, text after the link]
 "en-fr":["French for Jesse, a French course built on the same engine.","Go to French for Jesse"],
 "fr-bi":["Le cours de bichelamar est pr\u00e9vu, mais il n\u2019est pas encore pr\u00eat. Son proche cousin, le tok pisin, est d\u00e9j\u00e0 ouvert.","Commencer par le tok pisin"]};

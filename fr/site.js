@@ -2168,7 +2168,7 @@ const LEARN = {tpi:["Tok Pisin","Papua New Guinea"],bi:["Bislama","Vanuatu","Bic
 const READY = ["en-tpi","fr-tpi"];
 // Shown for a pair that is not ready yet: [message, button]
 const PLANNED = {
-"en-bi":["Bislama is planned but not ready yet. Its close cousin, Tok Pisin, is open now.","Start with Tok Pisin"],
+"en-bi":["Chapter One is open as a trial.","Try Bislama"],
 // A third item adds a link: [link text, address, text after the link]
 "en-fr":["French for Jesse, a French course built on the same engine.","Go to French for Jesse"],
 "fr-bi":["Le cours de bichelamar est pr\u00e9vu, mais il n\u2019est pas encore pr\u00eat. Son proche cousin, le tok pisin, est d\u00e9j\u00e0 ouvert.","Commencer par le tok pisin"]};
@@ -2251,7 +2251,9 @@ const BIS_CREDIT = "The grammar notes follow Terry Crowley, Bislama Reference Gr
 let BIS_V, BIS_A;
 /* The site passes in its helpers once it has made them: they live inside its own script, out of reach of this file. */
 function bisInstall(E) {
-const bisS = () => (E.S.bis ??= { done: {}, b: {}, q: {} });
+const bisS = () => { const x = E.S.bis ??= {}; x.done ??= {}; x.b ??= {}; x.q ??= {}; return x };
+/* A finished lesson is saved to the username at once. Without a username, on the public site, a line offers one. */
+const bisAsk = () => window.NAMES?.on && !NAMES.me ? `<p style="margin:10px 0 0"><a href="pacific/">Sign in or make a username</a> to keep your progress on your phone and your laptop.</p>` : "";
 const bisFox = () => E.kapulPic("flaengfoks");
 const bisWords = t => t.replace(/[.?!]+$/, "").split(/\s+/);
 const bisShuffle = (n, seed) => { const a = [...Array(n).keys()]; let x = seed + 7; for (let i = n - 1; i > 0; i--) { x = (x * 9301 + 49297) % 233280; const j = Math.floor(x / 233280 * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a.join() === [...Array(n).keys()].join() && n > 1 ? [...a.slice(1), a[0]] : a };
@@ -2265,7 +2267,7 @@ const bisBuild = n => { const L = BIS.lessons[n], st = bisS().b[n] ??= { s: 0, l
   <div class="row">${st.ok || st.shown ? `<button class="go" data-a="bnext" data-n="${n}">Next sentence</button>` : `<button data-a="bshow" data-n="${n}">Show the answer</button>`}<span class="note">Sentence ${st.s + 1} of ${set.length}</span></div></div></section>` };
 /* Word quiz: each Bislama word once, with four English meanings to choose from, all taken from this lesson or earlier ones. 75% or better finishes the lesson. */
 const bisQuiz = n => { const L = BIS.lessons[n], q = bisS().q[n] ??= { i: 0, right: 0 }, W = L.words;
-  if (q.end) { const ok = q.right / W.length >= .75; return `<section class="band"><div class="in" id="bquiz">${E.kh("flaengfoks", `<h2>Word quiz</h2><p>You got <b>${q.right} of ${W.length}</b> right.${ok ? " Lesson finished!" : " Get three quarters right to finish the lesson."}</p>`)}<div class="row">${ok && n < BIS.lessons.length - 1 ? `<a class="btn go" href="#bis-${n + 1}">Next lesson</a>` : ""}<button data-a="bqagain" data-n="${n}">Try the quiz again</button></div></div></section>` }
+  if (q.end) { const ok = q.right / W.length >= .75; return `<section class="band"><div class="in" id="bquiz">${E.kh("flaengfoks", `<h2>Word quiz</h2><p>You got <b>${q.right} of ${W.length}</b> right.${ok ? ` Lesson finished${window.NAMES?.call() || ""}!` : " Get three quarters right to finish the lesson."}</p>`)}<div class="row">${ok && n < BIS.lessons.length - 1 ? `<a class="btn go" href="#bis-${n + 1}">Next lesson</a>` : ""}<button data-a="bqagain" data-n="${n}">Try the quiz again</button></div></div></section>` }
   const [bi, en] = W[q.i], all = BIS.lessons.slice(0, +n + 1).flatMap(x => x.words.map(y => y[1])).filter(x => x !== en);
   const pick = [...new Set(all)].sort((a, b) => ((a.length * 7 + q.i * 13) % 11) - ((b.length * 7 + q.i * 13) % 11)).slice(0, 3), opts = [...pick, en].sort((a, b) => (a + q.i).length % 5 - (b + q.i).length % 5 || a.localeCompare(b));
   return `<section class="band"><div class="in" id="bquiz">${E.kh("flaengfoks", `<h2>Word quiz</h2><p>What does this mean? ${q.i + 1} of ${W.length}</p>`)}
@@ -2276,7 +2278,7 @@ BIS_V = {
   bislamaFr() { return `<section class="band sun"><div class="in"><h1>Bislama</h1></div></section><section class="band"><div class="in"><div class="kapul flag bi-say">${bisFox()}<div><p class="tp" lang="bi" style="margin:0 0 10px">Kos blong Bislama i stap long plan, be i no redi yet. Bae mi wok long hem afta we ol man blong Papua Niu Gini oli jekem kos blong Tok Pisin.</p><p style="margin:0">The Bislama course is planned but not yet ready. I will turn my mind to it once the Tok Pisin course has been finalised with native speakers.</p></div></div></div></section>` },
   bislama() { if (E.LANG.fr) return BIS_V.bislamaFr(); const d = bisS().done, k = BIS.lessons.filter((_, n) => d[n]).length;
     return `<section class="band sun"><div class="in"><p class="note" style="margin:0 0 6px">Lanem Bislama: Learn Bislama</p><h1>Chapter One: ${E.esc(BIS.tp)}</h1><p style="margin:0">${E.esc(BIS.en)}. Level 1, A1.</p></div></section>
-    <section class="band"><div class="in"><div class="kapul flag bi-say">${bisFox()}<div><p style="margin:0 0 10px">Welkam! This is a trial of the Bislama course: Chapter One, taught in English. Bislama is the national language of Vanuatu and a close cousin of Tok Pisin.</p><p class="note" style="margin:0">${E.esc(BIS_CREDIT)}</p></div></div></div></section>
+    <section class="band"><div class="in"><div class="kapul flag bi-say">${bisFox()}<div><p style="margin:0 0 10px">${E.esc(window.NAMES?.hail("Welkam!") ?? "Welkam!")} This is a trial of the Bislama course: Chapter One, taught in English. Bislama is the national language of Vanuatu and a close cousin of Tok Pisin.</p><p class="note" style="margin:0">${E.esc(BIS_CREDIT)}</p>${bisAsk()}</div></div></div></section>
     <section class="band soft"><div class="in"><h2>Lessons <span class="note" style="font-size:16px;font-weight:400">${k} of ${BIS.lessons.length} lessons finished</span></h2><ol class="lessons">${BIS.lessons.map((l, n) => `<li><a href="#bis-${n}">${E.paddle(d[n])}${E.esc(l.bi)} <span class="note">${E.esc(l.en)}</span></a></li>`).join("")}</ol></div></section>` },
   bisLesson(n) { if (E.LANG.fr || !BIS.lessons[n]) return BIS_V.bislama(); const L = BIS.lessons[n], sec = x => `<section class="band"><div class="in">${x}</div></section>`, nav = (m, d) => BIS.lessons[m] ? `<a href="#bis-${m}">${d === "p" ? `<b aria-hidden="true">\u2190</b> ${E.esc(BIS.lessons[m].bi)}` : `${E.esc(BIS.lessons[m].bi)} <b aria-hidden="true">\u2192</b>`}</a>` : "";
     return `<section class="band sun"><div class="in"><div class="topline ltop"><p class="note" style="margin:0">Lesson ${n + 1} of ${BIS.lessons.length}</p><div><a href="#bislama" class="note" style="color:inherit">Chapter One: ${E.esc(BIS.tp)}</a><div role="navigation" aria-label="Previous and next lesson">${nav(n - 1, "p")}${nav(n + 1, "n")}</div></div></div><h1 lang="bi">${E.esc(L.bi)}</h1><p style="margin:0">${E.esc(L.en)}</p></div></section>
@@ -2294,7 +2296,7 @@ BIS_A = {
   bnext: e => { const st = bisS().b[e.n], L = BIS.lessons[e.n]; if (st.s >= L.build.length - 1) { st.fin = st.ever = 1 } else Object.assign(st, { s: st.s + 1, line: [], ok: 0, shown: 0, m: "" }); E.keep(); E.draw() },
   bagain: e => { bisS().b[e.n] = { s: 0, line: [], ever: 1 }; E.keep(); E.draw(); E.$("bbuild")?.scrollIntoView({ block: "center" }) },
   bpick: e => { const q = bisS().q[e.n], en = BIS.lessons[e.n].words[q.i][1]; q.pick = e.o; if (e.o === en) q.right++; E.keep(); E.draw() },
-  bqnext: e => { const q = bisS().q[e.n], W = BIS.lessons[e.n].words; q.pick = 0; if (q.i + 1 < W.length) q.i++; else { q.end = 1; if (q.right / W.length >= .75) bisS().done[e.n] = 1 } E.keep(); E.draw() },
+  bqnext: e => { const q = bisS().q[e.n], W = BIS.lessons[e.n].words; q.pick = 0; if (q.i + 1 < W.length) q.i++; else { q.end = 1; if (q.right / W.length >= .75) { bisS().done[e.n] = 1; E.sync() } } E.keep(); E.draw() },
   bqagain: e => { bisS().q[e.n] = { i: 0, right: 0 }; E.keep(); E.draw(); E.$("bquiz")?.scrollIntoView({ block: "center" }) }
 };
 return { BIS_V, BIS_A } }
@@ -6922,11 +6924,11 @@ Promise.all([use("db"),use("user")]).then(async([d,u])=>{db=d;if(!d)return;
   try{uid=await u?.id()}catch(e){}
   if(uid)try{const p=await d.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).get();if(p.exists){const v=p.data();if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}const ids=new Set(S.results.map(r=>r.id));S.results=[...S.results,...(v.results||[]).filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);keep();draw()}}catch(e){}
 });
-/* Review switches (rw) and places in the spaced review (sr) from elsewhere: for each word the newest wins. */
-const newest=v=>["rw","sr"].forEach(k=>Object.entries(v[k]||{}).forEach(([w,x])=>{if(!(S[k]?.[w]?.[0]>=x[0]))(S[k]??={})[w]=x}));
-const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30),rw:S.rw||{},sr:S.sr||{}}).catch(()=>{});window.NAMES?.soon()};
+/* Finished Bislama lessons (bis), review switches (rw) and places in the spaced review (sr) from elsewhere: for each word the newest wins. */
+const newest=v=>{if(v.bis?.done){const b=S.bis??={};b.done={...v.bis.done,...b.done}}["rw","sr"].forEach(k=>Object.entries(v[k]||{}).forEach(([w,x])=>{if(!(S[k]?.[w]?.[0]>=x[0]))(S[k]??={})[w]=x}))};
+const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30),rw:S.rw||{},sr:S.sr||{},bis:{done:S.bis?.done||{}}}).catch(()=>{});window.NAMES?.soon()};
 /* On the public site, progress is also kept under the learner's username, if they made one on the front page (names.js). */
-window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results,S.rw||{},S.sr||{}]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
+window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results,S.rw||{},S.sr||{},S.bis?.done||{}]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
 
 /* ---------- AI ---------- */
 const STYLE=()=>`You are an expert in Tok Pisin as spoken in Papua New Guinea. Write standard Tok Pisin in the common written spelling (bilong, long, save, dispela, mipela, wantaim).
@@ -7399,7 +7401,7 @@ async function submit(){const x=S.ex;if(!x)return;const f=x.form,wrong=[];
 /* ---------- actions ---------- */
 const A={
 vall:e=>{(S.all??={})[e.n]=!S.all[e.n];keep();draw()},
-  langgo:()=>{const l=(S.pick||S.pair||SIDE).split("-")[0];delete S.pick;keep();LTP.go(l+"-tpi")},
+  langgo:()=>{const p=S.pick||S.pair||SIDE,l=p.split("-")[0];delete S.pick;keep();LTP.go(l+"-tpi");if(p==="en-bi")location.hash="bislama"},
 jumble:e=>{const j=jum(e.k),n=core(e.k).map((_,i)=>i);Object.assign(j,{on:true,put:[],tiles:mix(n),rows:mix(n),m1:""});pick=null;keep();draw()},
 skipjumble:e=>{const j=jum(e.k);j.on=false;j.done=true;pick=null;keep();draw();$("build")?.scrollIntoView({block:"center"})},
 unjumble:e=>{jum(e.k).on=false;pick=null;keep();draw()},
@@ -7525,7 +7527,7 @@ M.addEventListener("pointerdown",e=>{const b=e.target.closest(".tile");if(!b||e.
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.hash!==location.hash)return;e.preventDefault();const behavior=matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
   scrollTo({top:0,behavior})});
 M.addEventListener("submit",e=>{e.preventDefault();F[e.target.dataset.f]?.(e.target.dataset)});
-bisInstall({get S(){return S},LANG,keep,draw,esc,sp,kh,kapulPic,paddle,$});Object.assign(A,BIS_A);
+bisInstall({get S(){return S},LANG,keep,sync,draw,esc,sp,kh,kapulPic,paddle,$});Object.assign(A,BIS_A);
 M.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
   if(b.dataset.mic){if(listening){mic.stop()}else{listening=b.dataset.mic;b.textContent="Stop";mic.start().catch(()=>{listening=null;b.textContent="Speak"})}return}
   if(b.dataset.say){const stop=()=>{tts?tts.stop():window.speechSynthesis?.cancel()};if(speaking===b){stop();speaking=null;b.dataset.icon?b.classList.remove("on"):b.textContent=b.dataset.l||"Listen";return}if(speaking){stop();speaking.dataset.icon?speaking.classList.remove("on"):speaking.textContent=speaking.dataset.l||"Listen"}speak(b.dataset.say);speaking=b;b.dataset.icon?b.classList.add("on"):b.textContent="Stop";return}

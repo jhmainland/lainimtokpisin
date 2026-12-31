@@ -185,11 +185,11 @@ Promise.all([use("db"),use("user")]).then(async([d,u])=>{db=d;if(!d)return;
   try{uid=await u?.id()}catch(e){}
   if(uid)try{const p=await d.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).get();if(p.exists){const v=p.data();if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}const ids=new Set(S.results.map(r=>r.id));S.results=[...S.results,...(v.results||[]).filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);keep();draw()}}catch(e){}
 });
-/* Review switches (rw) and places in the spaced review (sr) from elsewhere: for each word the newest wins. */
-const newest=v=>["rw","sr"].forEach(k=>Object.entries(v[k]||{}).forEach(([w,x])=>{if(!(S[k]?.[w]?.[0]>=x[0]))(S[k]??={})[w]=x}));
-const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30),rw:S.rw||{},sr:S.sr||{}}).catch(()=>{});window.NAMES?.soon()};
+/* Finished Bislama lessons (bis), review switches (rw) and places in the spaced review (sr) from elsewhere: for each word the newest wins. */
+const newest=v=>{if(v.bis?.done){const b=S.bis??={};b.done={...v.bis.done,...b.done}}["rw","sr"].forEach(k=>Object.entries(v[k]||{}).forEach(([w,x])=>{if(!(S[k]?.[w]?.[0]>=x[0]))(S[k]??={})[w]=x}))};
+const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30),rw:S.rw||{},sr:S.sr||{},bis:{done:S.bis?.done||{}}}).catch(()=>{});window.NAMES?.soon()};
 /* On the public site, progress is also kept under the learner's username, if they made one on the front page (names.js). */
-window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results,S.rw||{},S.sr||{}]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
+window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results,S.rw||{},S.sr||{},S.bis?.done||{}]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
 
 /* ---------- AI ---------- */
 const STYLE=()=>`You are an expert in Tok Pisin as spoken in Papua New Guinea. Write standard Tok Pisin in the common written spelling (bilong, long, save, dispela, mipela, wantaim).
@@ -662,7 +662,7 @@ async function submit(){const x=S.ex;if(!x)return;const f=x.form,wrong=[];
 /* ---------- actions ---------- */
 const A={
 vall:e=>{(S.all??={})[e.n]=!S.all[e.n];keep();draw()},
-  langgo:()=>{const l=(S.pick||S.pair||SIDE).split("-")[0];delete S.pick;keep();LTP.go(l+"-tpi")},
+  langgo:()=>{const p=S.pick||S.pair||SIDE,l=p.split("-")[0];delete S.pick;keep();LTP.go(l+"-tpi");if(p==="en-bi")location.hash="bislama"},
 jumble:e=>{const j=jum(e.k),n=core(e.k).map((_,i)=>i);Object.assign(j,{on:true,put:[],tiles:mix(n),rows:mix(n),m1:""});pick=null;keep();draw()},
 skipjumble:e=>{const j=jum(e.k);j.on=false;j.done=true;pick=null;keep();draw();$("build")?.scrollIntoView({block:"center"})},
 unjumble:e=>{jum(e.k).on=false;pick=null;keep();draw()},
@@ -788,7 +788,7 @@ M.addEventListener("pointerdown",e=>{const b=e.target.closest(".tile");if(!b||e.
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.hash!==location.hash)return;e.preventDefault();const behavior=matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
   scrollTo({top:0,behavior})});
 M.addEventListener("submit",e=>{e.preventDefault();F[e.target.dataset.f]?.(e.target.dataset)});
-bisInstall({get S(){return S},LANG,keep,draw,esc,sp,kh,kapulPic,paddle,$});Object.assign(A,BIS_A);
+bisInstall({get S(){return S},LANG,keep,sync,draw,esc,sp,kh,kapulPic,paddle,$});Object.assign(A,BIS_A);
 M.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
   if(b.dataset.mic){if(listening){mic.stop()}else{listening=b.dataset.mic;b.textContent="Stop";mic.start().catch(()=>{listening=null;b.textContent="Speak"})}return}
   if(b.dataset.say){const stop=()=>{tts?tts.stop():window.speechSynthesis?.cancel()};if(speaking===b){stop();speaking=null;b.dataset.icon?b.classList.remove("on"):b.textContent=b.dataset.l||"Listen";return}if(speaking){stop();speaking.dataset.icon?speaking.classList.remove("on"):speaking.textContent=speaking.dataset.l||"Listen"}speak(b.dataset.say);speaking=b;b.dataset.icon?b.classList.add("on"):b.textContent="Stop";return}
