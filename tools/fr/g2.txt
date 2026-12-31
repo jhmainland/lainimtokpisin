@@ -1,0 +1,686 @@
+#bandis
+bandage
+vérifier, examiner
+opération
+guérir, remettre en état
+guéri, rétabli
+santé
+sûr, en sécurité
+surveiller, monter la garde
+gardien
+enceinte
+accoucher
+allaiter
+mourir, s'évanouir
+mort
+cimetière, tombe
+devoir
+pouvoir, avoir le droit de
+il ne faut pas, interdit de
+histoire, bavarder
+mer
+obscurité, sombre
+quitter, perdre
+appeler, crier
+une fois
+lac, étang
+source d'une rivière
+forêt profonde
+embouchure
+cascade
+grotte
+trou
+herbes hautes, prairie
+marécage
+volcan
+récif
+mer, vagues
+fossé, canal
+esprit de la brousse ou de l'eau
+esprit d'un mort, ombre
+sorcellerie, sorcier
+sorcellerie, poison
+ennemi, accident
+voleur
+ennuis, problème
+bagarre, se battre
+arc
+tirer sur, percer
+lance, flèche
+cochon sauvage
+lance à plusieurs pointes
+filet
+hameçon
+piège
+tuer
+frapper fort, tuer
+se cacher
+s'enfuir
+#tingim
+penser à, se souvenir de
+oublier
+regarder, observer
+rire
+rêve, rêver
+voler (dérober)
+tromper
+duper
+faire peur
+appeler quelqu'un
+savoir, reconnaître
+sursauter
+réveiller, lancer quelque chose
+perdu, perdre
+honteux, timide
+fou de joie
+avoir de la peine
+le pauvre, la pauvre
+après
+avant
+et donc, c'est pourquoi
+jusqu'à
+c'est ça, exactement
+terriblement, extrêmement
+tout à fait vrai
+légende, conte traditionnel
+pensée, opinion
+être d'accord
+discussion, débattre
+origine, raison, base
+vrai, vraiment
+faux, mentir
+changement
+problème, lourd
+renforcer, soutenir
+reconnaître, admettre
+comportement, coutume, manière
+jeune
+penser
+croyance, foi
+croire
+accepter, être d'accord
+ne pas être d'accord
+refuser
+insister
+expliquer clairement
+clair, comprendre
+idée principale, raison de fond
+juste, correct, un droit
+expression, dicton
+#long
+parce que
+peu importe, bien que
+comme, ainsi
+comme ceci
+pour cette raison
+d'un autre côté
+conclusion
+dépasser, gagner
+égal, au même niveau
+encore plus
+dur, difficile
+important
+une affaire importante
+une chose sans importance
+sorte, genre
+toutes sortes
+mieux, meilleur
+pire
+coutume
+coutume des ancêtres
+culture
+bonne conduite
+mauvaise conduite
+vie
+jeunesse, les jeunes
+homme riche
+homme pauvre
+pauvre, sans valeur, déchets
+voyou, membre d'un gang
+ivre
+drogue
+devoir d'aider ses proches et son groupe linguistique
+éducation
+lycée
+université
+enseigner à, instruire
+expert, personne instruite
+internet
+téléphone portable
+réseaux sociaux
+vidéo
+coopération, travailler ensemble
+s'unir
+soutenir, appuyer
+montrer
+utiliser
+diriger, guider
+pouvoir, électricité
+force, fort
+promesse
+se battre pour
+baisser, rabaisser
+propriétaire coutumier de la terre
+réunion, se rassembler
+avis, informer
+permission, approuver
+porte-parole
+représenter, marquer, choisir
+dirigeant
+entreprise
+endommager, abîmer
+enquête, recherche
+propriétaire de la terre
+parcelle de terrain
+frontière
+clan
+lieu sacré ou interdit
+tribu
+hameau, rangée de maisons
+coutume foncière
+terre ancestrale
+chef, dirigeant principal
+conseil
+conseiller
+président (d'une réunion, d'un groupe)
+secrétaire
+comité
+trésorier
+groupe
+association
+communauté
+chef de village à l'époque coloniale
+responsable de village à l'époque coloniale
+#vot
+vote, voter
+discours de bienvenue
+obéir, écouter
+répliquer
+prendre une décision ensemble
+régler une question
+exiger
+remercier officiellement
+signer
+contrat
+accord
+sens, signification
+mine
+or
+cuivre
+argent (métal)
+gaz
+projet
+développement
+bulldozer
+camp
+permis
+redevance
+partager, distribuer
+indemnisation
+payer
+action, part
+entreprise, clan
+service
+approvisionnement en eau
+tuyau
+réservoir
+bâtiment
+générateur
+environnement
+déchets, ordures
+eau sale
+déchets miniers
+bloquer la route
+fermer la route
+tribunal de village
+magistrat
+paiement de paix, se calmer
+travail de paix
+créer un problème
+parvenir à un accord
+vengeance, représailles
+gouvernement
+parlement
+député
+élection
+loi
+tribunal, procès
+police
+emprisonner, arrêter
+annoncer, prendre la parole
+rapport
+budget
+inondation
+Premier ministre
+ministre
+gouverneur
+district
+président du parlement
+opposition
+politique (publique)
+ministère
+fonctionnaire, responsable
+région
+administration locale
+constitution
+indépendance
+ambassade
+parti politique
+candidat
+campagne
+urne
+voter pour
+gagner une élection
+choisir un député
+impôt
+banque
+financer, déposer de l'argent
+économie
+million
+pour cent
+le prix monte
+le prix baisse
+monde
+juge
+coupable
+poursuivre en justice
+prison, prisonnier
+arrêter, tenir fermement
+inculper, accuser
+accusation
+faute, tort
+#witnes
+témoin
+preuve
+enfreindre la loi
+décision
+appel
+corruption
+soldat
+armée
+arme à feu
+nouvelles, actualités
+journal
+journaliste
+interview
+signaler, rapporter
+déclaration
+télévision
+programme, émission
+site web
+catastrophe
+glissement de terrain
+sécheresse
+pénurie de nourriture, famine
+tsunami
+cyclone
+centre d'accueil
+aide d'urgence
+grève
+manifestation
+bombe
+créer, révéler
+protéger, clôturer
+monter, augmenter
+le changement arrive
+appeler à
+parler de
+dire que
+montrer que
+rejeter
+langage codé ou caché
+langage figuré, image
+blague, plaisanter
+secret
+flatterie
+paroles en l'air
+en colère
+calme, en paix
+triste
+têtu
+peut-être
+satisfait
+contrarié
+jaloux, amer
+se repentir, changer de cœur
+exciter les esprits
+être ému, excité
+mettre enceinte
+hésiter entre deux idées
+trouver la paix
+rumeur
+commérage, dire du mal dans le dos
+moquerie, insulter
+gros mots, injurier
+paroles de colère, gronder
+mensonge, mentir
+vérité, dire la vérité
+parler franchement
+parler doucement
+avertissement
+s'excuser, compatir
+interpréter, traduire
+le sens de ce qui est dit
+l'affaire est close
+arrogant, désobéissant
+bruyant, vantard
+frimer, faire l'idiot
+paresseux
+un moins que rien
+gros travailleur
+beau parleur
+obstiné, la nuque raide
+jaloux
+convoiter, désirer fort
+manières douces
+monsieur je-sais-tout, très savant
+#sa
+forme courte de save (habitude)
+forme courte de long
+forme courte de bilong
+forme courte de mipela
+forme courte de yupela
+forme courte de dispela
+forme courte de wanpela
+forme courte de olsem
+c'est tout
+oh là là, mon Dieu
+hein ?, n'est-ce pas ?
+ici, ce ; pour insister
+pas de souci
+vraiment désolé
+laisse tomber, laisse ça
+peu importe, oublie ça
+ça va, c'est bon
+ce n'est rien
+çà et là, à peu près
+énorme
+seulement un peu
+tout, toutes les choses
+sans aucune raison
+microbe
+antibiotique
+tension artérielle
+ambulance
+urgence, problème grave
+découvrir, diagnostiquer
+faire une prise de sang
+respirer
+avoir des frissons
+centre de santé
+soignant
+corps
+combien de jours
+douleur qui va et vient
+douleur constante
+la même maladie avant
+allergie
+kilo, poids
+ne pas avoir d'appétit
+mal dormir
+changement dans le corps
+avoir du mal à respirer
+nausée
+démangeaisons
+taches, éruption
+frissonner, trembler
+yeux jaunes
+cracher du sang en toussant
+douleur en urinant
+saignement
+main engourdie
+vertiges, tête qui tourne
+fièvre, paludisme
+pneumonie
+cancer
+AVC
+crise cardiaque
+typhoïde
+sida
+maladie de peau
+maladie mentale
+contagieux, la maladie se transmet
+#glasim
+examiner de près
+radiographie
+balance
+thermomètre
+carnet de santé
+service (d'hôpital)
+rester à l'hôpital, être hospitalisé
+lettre du médecin, orientation
+oxygène
+le consentement du patient
+prendre un médicament par la bouche
+deux fois par jour
+finir tous les médicaments
+antidouleur
+vaccination
+effet secondaire
+panser une plaie
+aiguille propre
+suivre les conseils du médecin
+bien se reposer
+consultation des mères
+douleurs de l'accouchement
+lait maternel
+planification familiale
+préservatif
+bien grandir
+anxieux, trop s'inquiéter
+profondément triste
+conseiller, accompagnant psychologique
+surveiller de près
+Cour nationale
+Cour suprême
+palais de justice
+ordonnance du tribunal
+client
+affaire, dossier
+demande, requête
+contre
+accuser, rejeter la faute sur
+comparaître au tribunal
+gagner un procès, être acquitté
+perdre un procès
+président de la Cour suprême
+procureur
+avocat commis d'office (service public)
+greffier
+interprète
+l'accusé, le défendeur
+le demandeur
+responsables du tribunal de village
+prison
+faire une déposition
+dossier, registre
+copie d'un document
+photo
+empreinte digitale
+jurer sur la Bible
+une déclaration inexacte
+cacher des informations
+interroger un témoin de près
+voir de ses propres yeux
+date d'audience
+reporter une affaire
+juger une affaire
+peser les preuves
+réexaminer
+abandonner une accusation
+injonction
+libération sous caution, caution
+une amende
+le délai est dépassé
+clore une affaire
+condition, clause
+rompre un contrat
+signer de son nom
+bail
+titre de propriété
+propriétaire
+assurance
+droit coutumier
+dommages et intérêts, argent pour réparer un tort
+droit d'utiliser la terre
+vol, voler
+violence
+violence contre les femmes
+faire du mal à quelqu'un
+ordonnance de protection
+maison refuge
+porter plainte à la police
+discrimination
+droit de l'enfant
+menacer, menace
+#maining
+exploitation minière
+exploration
+promoteur du projet, exploitant
+mine à ciel ouvert
+souterrain
+foreuse, forer
+échantillon
+minerai d'or
+résidus miniers
+barrage
+société des propriétaires fonciers
+fermer une mine
+pelleteuse
+conducteur d'engin
+chargeuse
+camion-benne
+usine de traitement
+portail
+carburant
+centrale électrique
+laboratoire
+équipe, poste de travail
+chef d'équipe
+sous-traitant
+ingénieur
+géologue
+sécurité
+casque
+bottes
+gants
+lunettes de protection
+panneau d'avertissement
+accident
+un incendie se déclare
+point de rassemblement
+explosif, dynamite
+premiers secours
+risque
+arrêter une machine
+la rivière change de couleur
+poussière
+bruit
+produit chimique
+cyanure
+analyser l'eau
+les poissons meurent
+replanter des arbres
+remettre le terrain en état
+rapport environnemental
+protocole d'accord
+participation au capital
+bénéfice
+coût
+fonds fiduciaire
+compte
+contrôler les comptes
+paiement pour l'usage du terrain
+prix de l'or
+permis d'exploration
+contrat de travail
+agent de liaison avec la communauté
+plainte, se plaindre
+écouter les plaintes des gens
+déplacer un village
+nouveau village
+liste des propriétaires fonciers
+étude d'impact social
+communautés voisines
+emplois pour les gens du lieu
+obtenir d'abord le consentement
+#NGO
+organisation non gouvernementale (ONG)
+atelier
+formation
+partenaire
+donateur, bailleur de fonds
+fonds, financement
+plan d'action
+animateur, facilitateur
+bénévole
+besoin
+soutien, appui
+handicap
+planifier
+proposition
+comité de pilotage
+suivre le travail
+évaluer
+rapport de projet
+date limite
+reçu
+compétence
+le travail continue
+changement durable
+lancer une discussion
+discussion de groupe
+séance de récits
+noter des idées
+donner une chance
+décider ensemble
+respect
+s'asseoir en cercle
+reconnaître chacun
+affiche
+toilettes, latrines
+hygiène
+graine
+cacao
+petite entreprise
+économiser de l'argent
+prêt
+marché des femmes
+nourriture nutritive
+changement climatique
+prêt en cas de catastrophe
+alerte précoce
+tente
+bâche
+Croix-Rouge
+rationner, partager la nourriture
+enregistrer les noms
+personnes déplacées
+abri
+rechercher les disparus
+Nations unies
+genre
+inclusion
+égalité des droits
+femme dirigeante
+personnes en situation de handicap
+protection de l'enfance, s'occuper d'un enfant
+accompagnement psychologique
+ligne d'écoute
+garder un nom confidentiel
+être en sécurité
+plus que
+plus petit, un peu plus
+battre, dépasser
+le plus, plus que tous les autres
+aussi… que, comme
+très bon, le meilleur
+très mauvais, le pire
+deuxième
+dernier
+lourd
+jeune
+ami ; souvent un petit ami ou une petite amie
+fille, jeune femme
+ami, compagnon (sans sens amoureux)
+mon mari

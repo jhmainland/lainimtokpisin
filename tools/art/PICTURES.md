@@ -1,0 +1,14 @@
+# Pictures in stock, not yet on the site (crop only, never redraw)
+- plate-kanu-2.png — canoe plate: white canoe; 3 decorated paddles; canoe from above under frame; roofed canoe on water; outrigger (USED: Dictionary, under heading); plain paddle
+- plate-kanu-3.png — numbered canoe plate: (1) canoe from above with platforms; (2/4) cross-section with roof and outrigger; (3) steering paddle; (5, 6) planks; scale bar; roofed canoe side view; canoe end-on with roof
+- plate-haus-pos-2.png — house on carved posts over water, with six separate posts. SENSITIVE: carved human figures with nudity, likely ceremonial; reviewer to check before use
+- ../tp/art/kanu-insait.webp — canoe framework (USED: bottom of Download Flashcards)
+- ../retired/kanu-wait.webp — white canoe, retired
+- plate-ples-wara.png — water village with long canoe and sailing canoe (USED: bottom of Grammar)
+- plate-nambis-haus.png — beach village with coconut palm (USED: bottom of Dictionary, replaced the spirit house)
+- plate-ples-nambis-2.png — bay village with walkways, trees, hills (USED: bottom of About Tok Pisin)
+- plate-haus-antap-wide.png — spirit house, WIDER version (USED: bottom of Sounds and alphabet; replaces the narrower one, pending Papuan review)
+- plate-objets.png — New Guinea objects plate. USED (wide screens only, class "tool"): drum kundu-1 (Home), betel box bokis / war hat hat / combs kom, kom2 (chapter pages, rotating), clay pot sospen-1 (Hiri Motu), silver bracelet paspas (Donate), bush knife naip (Flashcards). EXCLUDED: idols (1, 2) and funerary figures (3, 4). Not used: arrow point (too thin).
+- Canoe parts USED: kanu-pes end-on (Lessons), kanu-antap2 top view with platforms (volume pages), stia steering paddle (About Tok Pisin), kanu-pret canoe under frame (Sounds). Already on the site before: decorated paddles (covers/pul-1..3), plain paddle (pul), roofed canoes (kanu-braun, kanu-haus).
+- HEADINGS (Dec 30): Lessons stia; About bokis; Sounds kom; Flashcards kom2; Grammar hat; Dictionary pos-snek + pos-pukpuk (plain posts from plate-haus-pos-2); Harim nius kundu-1; AI Tutor kanu-pret; Exams pul-raun + pul-raun2 (round paddles from canoe plate 79fae2b5, right one turned upside down). Kapul stays on Home and Contact and Donate. Chapter pages no longer carry an object.
+- kanu-antap2 (canoe from above with platforms) removed from Grammar on Dec 30; now unused (file still in art/).

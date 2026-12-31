@@ -1,0 +1,624 @@
+#Bringim suitkes i kam.
+Apporte la valise ici.
+Tiens la main de l'enfant.
+Toi, tu tires, et moi, je pousse.
+Lance la balle par ici.
+Soulève cette caisse.
+Le chien poursuit le cochon.
+Ils ont changé le pneu.
+Les outils sont dans la caisse.
+Le charpentier a un marteau et des clous.
+Coupe la planche avec une scie.
+La hache n'est pas aiguisée.
+Attache les bagages avec une corde.
+Ce câble est trop long.
+Mets les tôles sur le toit.
+Le fer est très solide.
+La chaise est cassée. Qui l'a cassée ?
+Le mécanicien a réparé le moteur.
+Relie les deux fils.
+Aiguise d'abord la hache.
+Ce n'est pas la bonne route.
+J'ai cassé le verre.
+Le verre s'est cassé.
+Tourne à gauche.
+Essaie d'ouvrir la porte.
+Ils sont retournés à Lae.
+D'accord, je vais amener mon frère.
+Si tu ne te reposes pas, tu seras encore plus malade.
+Le médecin m'a donné des médicaments.
+L'infirmière a regardé ma jambe.
+J'ai mal à la tête.
+J'ai mal au ventre.
+Je tousse.
+J'ai mal à la tête et j'ai de la fièvre.
+Il y a beaucoup de moustiques la nuit.
+Dors sous une moustiquaire.
+J'ai mal à l'œil.
+Le chien a de longues oreilles.
+L'enfant a le nez qui coule.
+Ouvre la bouche et montre-moi ta langue.
+Brosse-toi les dents le matin et le soir.
+Lave-toi le visage.
+J'ai la gorge sèche.
+Les cheveux sont longs.
+Le cerveau est à l'intérieur de la tête.
+Sa peau est chaude.
+Ma main est enflée.
+Je me suis coupé le doigt.
+J'ai mal à l'épaule et au dos.
+Il a mal à la poitrine quand il tousse.
+Mon genou n'est pas solide.
+Il s'est cassé un orteil.
+L'os est cassé.
+Du sang sort de la plaie.
+La fumée abîme les poumons.
+Je me sens faible, et je veux dormir.
+J'ai mal au ventre, et j'ai vomi deux fois.
+L'enfant a la diarrhée.
+Le médecin veut analyser tes selles et ton urine.
+Nettoie la plaie avec du savon et de l'eau.
+J'ai une petite coupure à la main.
+Sa jambe est enflée.
+L'enfant a la gale sur la main.
+La sueur coule sur son visage.
+Il est à bout de souffle, il ne peut pas courir.
+J'ai eu des vertiges et je suis tombé.
+La personne âgée est aveugle et sourde.
+Il n'est pas fou, il est seulement malade.
+La plaie est infectée.
+Je dois voir un médecin.
+Les moustiques transmettent le paludisme.
+La tuberculose abîme les poumons.
+Le médecin dit qu'elle a du diabète.
+L'infirmière s'occupe des patients et des patientes.
+La clinique est ouverte le lundi.
+Le poste de secours est au village.
+Achète les médicaments à la pharmacie.
+L'infirmière a fait une piqûre à l'enfant.
+Le médecin m'a donné des comprimés.
+Mets un pansement sur la coupure, et une bande sur la grosse plaie.
+Le médecin a examiné le sang.
+Elle a eu une opération.
+Ce médicament m'a guéri.
+Je suis guéri.
+La santé d'un enfant est une affaire importante.
+Cette eau est bonne à boire.
+Le gardien surveille l'hôpital.
+La femme est enceinte.
+Elle a accouché à l'hôpital.
+La mère allaite le bébé.
+Beaucoup de poulets meurent de cette maladie.
+Mon grand-parent est mort.
+Ils l'ont enterré au cimetière.
+Tu dois te reposer.
+Vous pouvez rentrer chez vous maintenant.
+Tu ne dois pas travailler aujourd'hui.
+Tu ne dois pas boire de bière.
+Je ne peux pas marcher.
+Tu ferais mieux de ne pas boire cette eau. Ne t'en fais pas.
+Tu as le droit d'y aller, mais es-tu capable de marcher ?
+Qu'est-ce qui ne va pas ?
+Quand cette maladie a-t-elle commencé ?
+Lundi. Je n'arrive pas à bien dormir la nuit.
+Tu dois faire une prise de sang. Ensuite, je te préviendrai.
+D'accord. Je peux travailler demain ?
+Non, tu dois d'abord te reposer.
+#Papa i stori long mipela.
+Papa nous a raconté une histoire.
+Cet homme est vieux.
+Ils sont allés dans la brousse chercher des cochons.
+Le lac est en haut de la montagne.
+Il y a beaucoup de poissons dans la mer.
+Quand la nuit est tombée, ils ont perdu le chemin.
+Il a plu, donc nous n'y sommes pas allés.
+Le petit frère a eu peur et a pleuré.
+Plus tard, ils ont entendu un chien aboyer, donc ils ont su que le village était proche.
+Un jour, deux frères sont allés dans la brousse chercher des cochons.
+La source de la rivière est dans la forêt profonde.
+Il y a des crocodiles à l'embouchure de la rivière.
+Nous nous sommes baignés à la cascade.
+Ils se sont cachés dans la grotte.
+Le rat est entré dans le trou.
+Les hautes herbes sont plus grandes que moi.
+Le camion est coincé dans le marécage.
+Le volcan est entré en éruption.
+Il y a beaucoup de poissons sur le récif.
+La mer est agitée aujourd'hui.
+Creuse un fossé pour l'eau.
+On dit qu'un esprit vit dans cette rivière.
+Il a peur de l'esprit du mort.
+On dit que la sorcellerie a causé cette maladie.
+Autrefois, on avait peur de la sorcellerie.
+L'ennemi est venu la nuit.
+La police a attrapé le voleur.
+La bagarre a apporté des ennuis au village.
+Il a tiré sur un oiseau avec un arc.
+Ils ont poursuivi le cochon sauvage et lancé une lance.
+Ils attrapent les poissons avec une lance à plusieurs pointes.
+Mets le filet dans l'eau.
+Mets de la nourriture sur l'hameçon.
+Le couscous est pris au piège.
+Ils ont tué deux cochons.
+Il a frappé le serpent avec un bâton.
+Le cochon s'est enfui et s'est caché dans la brousse.
+Je pense à mon village.
+J'ai oublié son nom.
+Elle m'a regardé et a ri.
+La nuit, j'ai rêvé de mes ancêtres.
+Qui a volé l'argent ?
+Il nous a trompés.
+Le rat a dupé le chat.
+Le chien a fait peur aux enfants.
+Appelle le groupe.
+Je connais cet homme.
+Elle a sursauté quand elle a vu le serpent.
+Réveille l'enfant, l'école commence.
+Mon chien est perdu.
+Il est trop timide pour parler.
+Maman est folle de joie.
+J'ai de la peine pour elle.
+Le pauvre, il n'a pas de famille.
+Après le repas, nous avons dormi.
+Lave-toi les mains avant le repas.
+La pluie est venue, donc nous sommes restés à la maison.
+Nous avons marché jusqu'à la nuit.
+C'est ça ! Maintenant, tu sais.
+Il a terriblement peur.
+Ce que tu dis est tout à fait vrai.
+Le vieil homme nous a raconté une légende.
+Quand j'étais petit, j'habitais au village.
+Elle a dit qu'elle reviendrait.
+Il s'est mis à parler.
+Hier, nous sommes allés dans la brousse. Nous avons cherché des cochons.
+Le grand frère a dit : « N'aie pas peur. Suivons la rivière vers le bas. »
+Ils sont arrivés au village, et leur mère était très heureuse.
+#Mi luksave long tingting
+Je reconnais ton point de vue.
+Je ne suis pas d'accord, parce que ce n'est pas juste.
+Ils se sont disputés à propos de la terre.
+Quelle est la cause de ce problème ?
+Ce n'est pas vrai, c'est un mensonge.
+Beaucoup de changements sont arrivés au village.
+L'école rend les enfants plus forts.
+Certaines personnes disent que le téléphone portable abîme le comportement des jeunes.
+Je pense qu'il viendra.
+Sa foi est forte.
+Je ne crois pas cette histoire.
+Je suis d'accord avec ton idée.
+Certains ne sont pas d'accord avec ce changement.
+J'ai demandé de l'argent, et ils ont refusé.
+Il a insisté pour que l'école ouvre.
+Le président a clairement expliqué ce travail.
+Merci, maintenant je comprends.
+Quelle est ton idée principale ?
+Tu as le droit de parler.
+Je ne connais pas cette expression.
+Je ne suis pas venu, parce que j'étais malade.
+Elle est contente parce qu'elle a gagné.
+Bien que ce soit cher, je veux l'acheter.
+Il marche comme son père.
+Fais comme ceci.
+Pour cette raison, je ne suis pas d'accord.
+D'un autre côté, le pont aidera les gens.
+C'est la conclusion de mon discours.
+Cette équipe nous a battus.
+Les deux enfants sont de la même taille.
+Je veux en savoir encore plus.
+Ce travail est dur.
+L'école est très importante.
+La terre est une affaire importante pour nous.
+Il est en colère pour une chose sans importance.
+Quel genre de musique aimes-tu ?
+Au marché, il y a toutes sortes de nourriture.
+La nouvelle route est meilleure.
+La maladie s'est aggravée.
+C'est notre coutume.
+Nous devons renforcer la coutume et la culture de nos ancêtres.
+C'est une bonne conduite d'aider les personnes âgées.
+Voler est une mauvaise conduite.
+La vie en ville est dure.
+Beaucoup de jeunes n'ont pas de travail.
+Le riche doit aider le pauvre.
+Il vit dans une maison misérable.
+Les voyous ont volé une voiture.
+Il s'est soûlé et s'est battu.
+La drogue détruit les jeunes.
+Le système wantok aide beaucoup de gens.
+L'éducation ouvre la voie au travail.
+Elle a terminé le lycée et est allée à l'université.
+Le professeur instruit les enfants.
+L'expert a écrit un livre.
+Le village n'a pas internet.
+Les téléphones portables sont chers.
+Les jeunes mettent des vidéos sur les réseaux sociaux.
+Travailler ensemble renforce la communauté.
+Nous devons nous unir.
+Nous soutenons cette idée.
+Montre-moi le chemin.
+Utilise cet outil.
+Le président dirige la réunion.
+Le village n'a pas d'électricité.
+Il n'a pas la force de travailler.
+Le député a fait une promesse.
+Les femmes se battent pour leurs droits.
+Le magasin a baissé ses prix.
+Je pense que l'école est importante.
+La route est plus abîmée qu'avant.
+Même si c'est un dur travail, nous devons essayer.
+Si tu as de l'argent, alors tu peux venir.
+Ils ne sont pas venus, parce que la route est abîmée.
+Je ne suis pas d'accord. Le téléphone peut aussi les aider à l'école.
+C'est vrai, mais beaucoup d'enfants n'écoutent plus leurs parents.
+Ce problème ne vient pas seulement du téléphone. Les parents aussi doivent donner du temps à leurs enfants.
+Nous sommes d'accord tous les deux sur une chose : les enfants doivent bien grandir.
+#Ol papagraun i stap long bung
+Les propriétaires coutumiers présents à la réunion ont dit non.
+Cette terre est à nous.
+J'ai une annonce pour vous.
+Le travail ne doit pas commencer avant que vous ayez la permission.
+Il est le porte-parole du village.
+Ils ont choisi un nouveau dirigeant.
+C'est l'endroit où l'entreprise veut construire une route.
+Nous buvons cette eau. Si vous l'abîmez, qui va réparer ?
+Nous ferons d'abord une étude, puis nous reviendrons vers vous.
+J'ai une inquiétude.
+Le propriétaire de la terre n'est pas d'accord.
+J'ai une petite parcelle de terrain.
+La rivière est la frontière entre deux clans.
+Ne va pas dans le lieu sacré.
+Les deux tribus ont fait la paix.
+Notre hameau est dans la montagne.
+L'entreprise doit connaître la coutume foncière.
+C'est notre terre ancestrale.
+Le chef parle en premier.
+Le conseiller représente le village au conseil.
+Le président ouvre la réunion, et la secrétaire note ce qui est dit.
+Le trésorier s'occupe de l'argent du comité.
+Les femmes ont lancé un groupe.
+L'association aide la communauté.
+Autrefois, le chef de village et son adjoint travaillaient avec le gouvernement.
+Tout le monde a voté.
+Le chef a fait un discours de bienvenue.
+Les enfants doivent obéir.
+Ne réplique pas à ton père.
+La réunion a décidé de construire un pont.
+Les dirigeants ont réglé la question entre les deux clans.
+Les propriétaires coutumiers ont exigé une indemnisation.
+Je veux vous remercier tous.
+Lis d'abord le contrat, puis signe-le.
+L'accord est en anglais.
+Que veut dire ce mot ?
+Cette mine a de l'or, de l'argent et du cuivre.
+Le projet de gaz a déjà commencé.
+Les gens veulent le développement.
+Le bulldozer a dégagé la route.
+Les ouvriers dorment au camp.
+L'entreprise n'a pas de permis.
+Ils partagent les redevances entre les clans.
+L'entreprise doit payer une indemnisation.
+Le propriétaire coutumier a une part dans l'entreprise.
+Le gouvernement doit apporter des services au village.
+L'approvisionnement en eau est en panne, parce que le tuyau est cassé.
+Le réservoir est plein d'eau.
+Le nouveau bâtiment a un générateur.
+Nous devons protéger l'environnement.
+Ne jette pas de déchets dans la rivière.
+L'enfant a bu de l'eau sale et est tombé malade.
+Les déchets miniers vont dans la rivière.
+Les propriétaires coutumiers ont bloqué la route.
+La police a fermé la route après l'accident.
+Le tribunal de village a entendu le litige foncier.
+Le magistrat a écouté les deux parties.
+Ils ont donné des cochons en paiement de paix.
+Les mères ont commencé le travail de paix.
+Ce contrat a créé un problème.
+Les deux clans sont parvenus à un accord.
+La vengeance ne règle pas le problème.
+Nous représentons tous les deux notre village.
+J'ai construit la maison moi-même.
+Ils l'ont choisi pour qu'il parle en leur nom.
+Un grand merci à tous ceux qui sont venus à cette réunion.
+Je représente les propriétaires coutumiers. Nous voulons entendre directement ce que pense l'entreprise.
+Nous voulons construire une route dans la zone près de la rivière.
+D'accord. Le travail ne doit pas commencer avant que vous ayez la permission.
+#Sapos gavman i bin harim
+Si le gouvernement avait écouté, ce problème ne serait pas arrivé.
+Le député a parlé au parlement.
+L'élection aura lieu l'année prochaine.
+Nous devons respecter la loi.
+Il est allé au tribunal.
+La police a emprisonné un homme.
+Le député a annoncé que le travail commencera en juin.
+Le rapport montre que beaucoup d'écoles n'ont pas de professeur.
+Le budget a déjà réservé de l'argent pour ce travail.
+Si on avait construit le pont plus tôt, deux hommes ne seraient pas morts dans l'inondation.
+Le Premier ministre a choisi un nouveau ministre.
+Le gouverneur a visité le district.
+Le président du parlement a ouvert la séance.
+L'opposition n'est pas d'accord avec la politique.
+Le fonctionnaire du ministère a écrit un rapport.
+Cette région a beaucoup de café.
+L'administration locale s'occupe de la route du village.
+La constitution renforce les droits des gens.
+Le jour de l'Indépendance, on hisse le drapeau.
+J'ai obtenu un visa à l'ambassade.
+Ce parti a beaucoup de candidats.
+La campagne a déjà commencé.
+Mets le papier dans l'urne.
+Pour qui voteras-tu ?
+Elle a gagné l'élection.
+En juin, les gens choisiront un député.
+Les travailleurs paient des impôts.
+J'ai déposé de l'argent à la banque.
+L'économie n'est pas forte.
+Le gouvernement a donné deux millions de kinas.
+Dix pour cent n'ont pas de travail.
+Quand l'essence manque, le prix monte.
+Si le prix baisse, les agriculteurs s'inquiéteront.
+Le marché mondial fait changer le prix du café.
+Le juge a dit qu'il est coupable.
+Ils ont poursuivi l'entreprise en justice.
+Il est allé en prison.
+La police a arrêté deux hommes.
+La police l'a inculpé pour vol.
+Le tribunal a abandonné cette accusation.
+Ce n'est pas ma faute.
+Le témoin a témoigné au tribunal.
+Si tu enfreins la loi, tu iras au tribunal.
+Il n'est pas d'accord avec la décision, donc il fait appel.
+La corruption ruine le pays.
+Le soldat de l'armée porte une arme.
+J'ai entendu les nouvelles à la radio.
+Elle lit le journal.
+Le journaliste a fait une interview avec le ministre.
+Ils ont signalé l'accident à la police.
+Le gouverneur a fait une déclaration.
+L'émission passe à la télévision.
+Regarde le site web de l'entreprise.
+L'inondation est une catastrophe.
+Un glissement de terrain a recouvert la route.
+La sécheresse a ruiné les jardins.
+Pendant la pénurie, ils ont reçu du riz.
+Le tsunami a détruit le village sur la côte.
+Le cyclone a arraché le toit.
+Beaucoup de familles dorment au centre d'accueil.
+Les soldats font de l'aide d'urgence.
+Les professeurs sont en grève.
+Les étudiants ont organisé une manifestation.
+Une vieille bombe est encore dans le sol.
+La nouvelle mine créera du travail.
+La loi protège les enfants.
+Le nombre de patients augmente.
+Un grand changement est en train d'arriver.
+Les infirmières réclament plus d'argent.
+Le ministre a parlé de la santé.
+Le député a dit que le travail est terminé.
+Le rapport montre que beaucoup d'écoles sont fermées.
+Les propriétaires coutumiers ont rejeté le projet.
+On l'a poursuivi en justice.
+Si j'avais su, j'aurais pu te le dire.
+La route est fermée.
+Le gouvernement a annoncé qu'il construira un nouveau pont dans la province.
+Le député dit que le travail commencera en juin.
+Mais certaines personnes demandent : où est l'argent ?
+C'est vrai. Ce problème doit prendre fin.
+#Ol lapun i save tok bokis.
+Les anciens parlent en langage codé.
+Les images rendent une histoire plus belle.
+Il plaisante, c'est tout.
+C'est un secret, ne le dis à personne.
+Le patron m'a flatté, mais ensuite il a donné le travail à un autre homme.
+Ce ne sont que des paroles en l'air. Ne te mets pas en colère.
+Reste calme.
+Je suis triste parce qu'il est mort.
+Cet enfant est têtu.
+Nous pourrions peut-être parler plus tard.
+Je suis vraiment désolé pour toi.
+Je suis satisfait maintenant.
+Il est contrarié par ce que j'ai dit.
+Ils sont jaloux de son argent.
+Le voleur s'est repenti et a rendu l'argent.
+Les paroles du dirigeant ont excité les esprits.
+Je suis ému quand j'entends les chants.
+Cet homme a mis la femme enceinte.
+J'hésite pour ce travail.
+Après la discussion, il a trouvé la paix.
+Ce n'est qu'une rumeur, ce n'est pas vrai.
+Ne dis pas de mal de ton collègue dans son dos.
+Ils se sont moqués de lui.
+Il s'est soûlé et a dit des gros mots.
+Maman m'a grondé.
+Il a menti à la police.
+Dis la vérité, tu as pris l'argent ?
+Je veux te parler franchement.
+Parle doucement, le bébé dort.
+Le médecin a donné un avertissement sur le paludisme.
+Je te présente mes excuses.
+Qui peut interpréter ?
+Au fond, la discussion porte sur la terre.
+Tout le monde était d'accord, et l'affaire était close.
+Ce garçon est désobéissant.
+Il est bruyant et n'écoute pas les autres.
+Ne fais pas l'idiot sur la route.
+Le paresseux dort à la maison.
+Je ne suis personne, je n'ai pas d'argent.
+C'est un beau parleur, pas un gros travailleur.
+Papa est obstiné, il ne change pas d'avis.
+Il est jaloux de son frère.
+Je rêve d'avoir ta voiture.
+Maman a des manières douces.
+Il croit qu'il sait tout.
+Je travaille en ville.
+C'est ma maison.
+Nous partons maintenant.
+Où allez-vous ?
+Cette voiture est en panne.
+Un homme est venu.
+Il l'a dit comme ça.
+C'est tout, merci.
+Oh là là, le poisson est gros !
+Tu es de Lae, hein ?
+Cet homme-là est professeur.
+Pas de souci, je peux attendre.
+Vraiment désolé, je suis en retard.
+Laisse, je vais arranger ça.
+Peu importe, allons-y.
+Si tu ne peux pas venir, ce n'est pas grave.
+Ce n'est rien, c'est une petite coupure.
+Ils se promènent çà et là.
+Un énorme cochon arrive !
+Donne-m'en seulement un peu.
+Ils ont tout volé.
+Il est en colère sans aucune raison.
+D'habitude, je vais en ville.
+Il est en colère.
+Je suis juste venu, sans raison particulière.
+Tu le sais déjà, non ?
+Écoute, tu es en colère contre moi ?
+Non. Je suis un peu triste.
+Pourquoi ?
+C'est vrai. J'irai peut-être lui parler.
+#Dispela em i antibaiotik, marasin
+C'est un antibiotique, un médicament qui tue les microbes.
+Je voudrais prendre ta tension. Tu es d'accord ?
+L'ambulance a emmené le patient au centre de santé.
+C'est une urgence. Le médecin doit te voir tout de suite.
+Le médecin a fait une prise de sang pour découvrir la cause de la maladie.
+J'ai du mal à respirer, et j'ai mal à la poitrine.
+J'ai des frissons, et j'ai mal partout.
+Demande à un soignant.
+Tu es malade depuis combien de jours ?
+Elle a une douleur qui va et vient.
+La douleur est-elle constante, ou disparaît-elle parfois ?
+Tu as déjà eu la même maladie avant ?
+Tu as une allergie à certains médicaments ?
+Combien pèses-tu maintenant ?
+Depuis deux semaines, il n'a pas d'appétit.
+Elle dort mal la nuit.
+Tu as remarqué un changement dans ton corps ?
+Le vieil homme a du mal à respirer.
+J'ai la nausée, et j'ai envie de vomir.
+La peau démange, et il y a une éruption sur le bras.
+Il a froid et il frissonne.
+Les yeux sont un peu jaunes.
+Il y a du sang quand tu tousses. Tu dois voir un médecin.
+Uriner fait mal depuis trois jours.
+La plaie saigne encore.
+#Han i dai
+Ma main est engourdie, je ne la sens plus.
+Quand je me lève, j'ai la tête qui tourne.
+Au village, on appelle le paludisme sik hat.
+Le bébé a une pneumonie.
+Le médecin l'a examinée pour voir si elle avait un cancer.
+Un AVC peut abîmer la parole.
+Papa a eu une crise cardiaque.
+L'eau sale peut transmettre la typhoïde.
+Il y a des médicaments pour aider les personnes qui ont le sida.
+La gale est une maladie de peau.
+Il n'y a pas de honte à avoir une maladie mentale.
+Cette maladie se transmet à d'autres personnes.
+Le médecin veut examiner ton oreille de près.
+La radiographie montre que l'os va bien.
+Mets le bébé sur la balance.
+L'infirmière a mis le thermomètre dans la bouche.
+Apporte le carnet de santé.
+Le patient est dans le service.
+Tu dois rester à l'hôpital aujourd'hui.
+Apporte la lettre du médecin au grand hôpital.
+L'infirmière lui a donné de l'oxygène.
+Il faut d'abord le consentement du patient.
+Prends le médicament avec de la nourriture.
+L'infirmière dit que je dois le prendre deux fois par jour.
+Tu dois finir tous les médicaments.
+C'est un antidouleur.
+Les enfants ont été vaccinés.
+Tu ressens des effets secondaires ?
+L'infirmière a pansé la plaie.
+Utilise toujours une aiguille propre.
+Suis les conseils du médecin, s'il te plaît.
+Rentre chez toi et repose-toi bien.
+La consultation des mères est ouverte le mardi.
+Les douleurs de l'accouchement ont commencé.
+Le lait maternel est bon pour le bébé.
+L'infirmière a parlé de la planification familiale et des préservatifs.
+Le bébé grandit bien.
+Elle est très anxieuse et n'arrive pas à dormir.
+La mère est profondément triste après son accouchement.
+Tu voudrais parler avec un conseiller ?
+S'il te plaît, surveille-la de près aujourd'hui.
+Quand cette douleur a-t-elle commencé ?
+Depuis combien de jours tousses-tu ?
+Maintenant, dis-moi : comment vas-tu prendre le médicament ?
+Bonjour. Quel problème t'amène à la clinique ?
+Quand est-ce que ça a commencé ?
+Dimanche soir. Maintenant, ça s'aggrave.
+D'accord.
+#Nesenel Kot i harim
+La Cour nationale a jugé l'affaire contre l'entreprise.
+Ils ont fait appel devant la Cour suprême.
+Le président de la Cour suprême a ouvert le nouveau palais de justice.
+L'entreprise doit respecter l'ordonnance du tribunal.
+Mon client a gagné le procès.
+Je ne peux rien te promettre. D'abord, nous faisons une demande, et le juge l'examinera.
+Ne l'accuse pas, tu n'as pas de témoin.
+Il comparaîtra au tribunal demain.
+Si nous perdons le procès, nous pouvons faire appel.
+Le procureur a appelé le témoin.
+L'avocat commis d'office aide les personnes qui n'ont pas d'argent.
+Le greffier s'occupe des documents.
+Vous pouvez demander un interprète.
+L'accusé a comparu au tribunal aujourd'hui.
+Le demandeur parle en premier.
+Les responsables du tribunal de village connaissent bien la coutume.
+Il est en prison.
+Tu veux faire une déposition à la police ?
+Le dossier du tribunal indique la date.
+Apporte une copie du document.
+La photo montre que la clôture est cassée.
+La police a pris les empreintes digitales.
+Le témoin a juré sur la Bible.
+Le juge pense que la déclaration est inexacte.
+Ne cache pas d'informations à ton avocat.
+L'avocat a interrogé le témoin de près.
+Tu l'as vu de tes propres yeux, ou tu en as seulement entendu parler ?
+L'audience est jeudi.
+Le juge a reporté l'affaire au mois prochain.
+Trois juges entendront l'affaire.
+Le juge doit peser les preuves des deux parties.
+La Cour suprême a réexaminé cette affaire.
+Le tribunal a abandonné l'accusation.
+L'injonction arrête le travail jusqu'à ce que le tribunal juge l'affaire.
+Le tribunal l'a laissé partir sous caution.
+Il doit payer une amende.
+Tu ne peux pas faire appel, parce que le délai est dépassé.
+La police a clos l'affaire.
+Lis d'abord toutes les conditions.
+L'entreprise a rompu le contrat.
+Ne signe pas si tu ne comprends pas.
+Le bail du magasin se termine cette année.
+Qui a le titre de propriété de cette terre ?
+Le propriétaire de la maison est à Lae.
+L'assurance a payé les dégâts du camion.
+Le droit coutumier est encore fort ici.
+Le tribunal lui a accordé des dommages et intérêts.
+Le clan a le droit d'utiliser la terre.
+La police l'a inculpé pour vol.
+La violence n'est pas une façon de régler un problème.
+La violence contre les femmes est contraire à la loi.
+La loi interdit de faire du mal à quelqu'un.
+Le tribunal lui a accordé une ordonnance de protection.
+Elle et les enfants sont dans une maison refuge.
+Vous pouvez porter plainte à la police aujourd'hui.
+La discrimination au travail n'est pas acceptable.
+L'école est un droit de l'enfant.
+Il m'a menacé au téléphone.
+Tu as le droit de voir un avocat.
+Le témoin dit qu'il a vu le camion.
+Voici comment faire appel.
+Assieds-toi. Ce que tu dis reste entre nous deux.
+Merci. Une entreprise a creusé sur nos terres sans demander.
+Tu as des documents ou des témoins pour cette terre ?
+Je n'ai pas de documents. Mais les anciens connaissent bien la limite.
+D'accord. Ce que disent les anciens peut aider ton dossier.
+Est-ce que le tribunal arrêtera le travail de l'entreprise ?

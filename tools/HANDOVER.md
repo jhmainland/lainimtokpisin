@@ -1,0 +1,61 @@
+# Lainim Tok Pisin: handover notes
+
+These notes are for any Claude chat that takes over the course. Talk to John in English about this project.
+
+## Where the site lives
+
+- **GitHub:** `jhmainland/lainimtokpisin`. It goes live at https://jhmainland.github.io/lainimtokpisin/ on every push to `main`. Commit as `John Mainland <jhmainland@users.noreply.github.com>`.
+- **Claude artifact:** slug `858b485f-470d-46d3-858c-8ed2f7b3415b` ("Lainim Tok Pisin"). It is private to John (read = owner). Update it with `publish_files`, sending only the changed files. Before you publish, read each file you are replacing with `read_file`; otherwise the publish is refused with a 409. The version after the Bislama trial (31 Dec 2026) is `1798711890-6156`.
+- Keep the two the same. Every change goes to both, and to the English and French sites.
+- When talking to John, say "updated", never "published", because he reads "published" as "shared".
+
+## Files
+
+- `index.html` is the English site. It holds the app script and loads the content files: content, specialist, grammar, early, vocab, sentences, first, drills, quiz, listen, exams, kapul, hirimotu, jumble, pages, languages, names, bislama.
+- `fr/site.js` is the French site, bundled into one file.
+- `bislama.js` is the Bislama trial (Chapter One, English only). The app script's variables aren't visible to other script files, so it gets what it needs through `bisInstall({...})`, which is called just before the click listener in `index.html`.
+- `tools/fr/` is the French build: `build.py` (turns s1/s2/s3.txt, m1.txt, g1/g2.txt and pages.py into fr.js), `freeze.py` (bundles every `<script src>` file into fr/site.js), `lang.js` and `NOTES.md`.
+  - Run: `cd /home/claude/fr && python3 build.py && mv -f ../tp/fr.js fr.js && python3 freeze.py && node --check ../tp/fr/site.js`.
+  - **Caution:** other chats have also changed `fr/site.js` (names.js, Word Drill, spaced review). This copy of the build may be behind theirs. Before rebuilding, compare its output with the `fr/site.js` in the repo, and keep whichever build is the newest.
+- `tools/checks/` holds the browser checks (Playwright with /usr/bin/google-chrome). Run with `PYTHONPATH=/home/claude/t`. The `sitecustomize.py` there unlocks every lesson part for tests.
+  - `iso.py`: the French must not change when the English is broken. Expect errors [] and vandalised [].
+  - `frc.py`: no English left on French pages. Expect missing [].
+  - `t.py`: the whole English course, with a mock AI. Expect ERR []. It sometimes times out; just run it again.
+  - Also `ps.py`, `wq.py`, `n.py` and `foot.py`. `fb.py` fails for an unrelated, known reason.
+- `tools/setup.sh` links `/home/claude/tp` (the repo), `/home/claude/t` (checks) and `/home/claude/fr` (French build), which is where the scripts expect them.
+- `tools/art/PICTURES.md` is the picture stock list: what is used where and what is still unused. The lithograph plates are in `tools/art/plates/` and the cut-outs in `tools/art/cutouts/`. `plate-haus-pos-2.png` (carved figures, sensitive) is left out of the repo on purpose and is only in John's zip.
+- `tools/nius.py` builds `nius.json` (Harim nius: SBS Tok Pisin and Wantok episodes), run by a GitHub Action.
+
+## John's standing rules
+
+- **Pictures:** lithographs are never redrawn or added to. Crop them, or remove the paper, and nothing else. A Papuan reviewer will check everything later. The idols and funerary figures from the objects plate are excluded.
+- **Tone:** nothing may judge Papua New Guineans.
+- **AI:** keep it to a minimum. Sentence feedback is always positive and expects short sentences. It never corrects punctuation or capitals. On the French site, tu and vous are both right.
+- **Data:** "I don't actually want unvetted people making changes to this data." The public can't edit course content.
+- **Consistency:** apply each pattern consistently. Use *em i* in "X is a Y" sentences. Teach words in pairs.
+- **Answers:** drill and test answers use only words already taught. Words in a grammar tip's example count as taught from that lesson.
+- **French site:** keep the English comparisons and word origins. Polite requests use *Pourriez-vous*. Permission sentences use *vous*.
+- **French that John gives you:** if it's wrong, tell him before you put it in. Missing accents don't count, because he has no French keyboard.
+- **Trade-offs:** always tell him about quality trade-offs and side effects (lower-resolution images, a change that only works on one version, and so on) without waiting to be asked.
+- **Kapul:** use the earlier pictures (tree kangaroos don't have long hind legs). Kapul stays in the Home and Contact & Donate headings; the other headings show objects (see PICTURES.md).
+
+## How lessons work (English, and French via site.js)
+
+- Each lesson's parts lock until the activity before them is done. The lock card says why and has an **Unlock now** button.
+- Build the sentence finishes after five sentences, with a cheering Kapul, "Complete!" and **Go again**.
+- One sentence has **Copy for your AI**, which copies a JSON task for the learner's own AI.
+
+## Bislama trial (31 Dec 2026)
+
+- Chapter One, *Mitim ol man*, has six lessons and is English only; the French site still shows the "planned" note. The grammar follows Crowley, *Bislama Reference Grammar* (University of Hawai'i Press, 2004). The book is copyrighted, so it isn't in the repo.
+- Not in it yet: drills, listening, locks, AI feedback, exams, a French version and saving to usernames.
+- The greetings aren't from Crowley and need a ni-Vanuatu reviewer. The speaker buttons use the Indonesian voice.
+
+## Open offers John hasn't taken up yet
+
+- A Resources page (waiting for his choices)
+- Higher-resolution images
+- A sample Samoan lesson
+- Making the site installable
+- An AI server
+- Matching his edits to the French Word file when he sends it back

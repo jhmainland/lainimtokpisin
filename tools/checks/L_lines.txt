@@ -1,0 +1,1453 @@
+0|Gude! Yu orait?|Hello! Are you all right?
+1|Mi orait, tenkyu.|I'm all right, thank you.
+2|Nem bilong yu wanem?|What is your name?
+3|Nem bilong mi Kathy. Na yu?|My name is Kathy. And you?
+4|Mi Mike.|I'm Mike.
+5|Nem bilong em Mike.|His name is Mike.
+6|Nem bilong ol Kathy na Mike.|Their names are Kathy and Mike.
+7|Nem bilong kapul wanem?|What is the tree kangaroo's name?
+8|Lukim yu, Mike!|See you, Mike!
+9|Gutpela moning! Yupela orait?|Good morning! Are you all well?
+10|Mipela i orait. Yu sik?|We are all right. Are you sick?
+11|Yes, mi sik tru.|Yes, I'm really sick.
+12|Sori tru!|I'm very sorry!
+13|Nogat, mi orait.|No, I'm all right.
+14|Yumi orait.|We are all right, you and I.
+15|Moning, Mike!|Morning, Mike!
+16|Apinun, Kathy!|Good afternoon, Kathy!
+17|Nem bilong yu, plis?|Your name, please?
+18|Gutpela nem!|Good name!
+19|Gutbai, Mike. Gutnait!|Goodbye, Mike. Good night!
+20|Mi wok long ples.|I work in the village.
+21|Mi man bilong Australia.|I'm a man from Australia.
+22|Wanpela meri na tupela bebi.|One woman and two babies.
+23|Nupela pren bilong mi.|My new friend.
+24|Yu wantok bilong mi.|You are my wantok.
+25|Bikpela ples!|A big village!
+26|Ol manmeri bilong Lae.|The people of Lae.
+27|Gutpela pipel!|Good people!
+28|Mi sik tude.|I'm sick today.
+29|Yumi gat planti pik!|We have lots of pigs!
+30|Em i tisa.|She is a teacher.
+31|Mike i stap long haus.|Mike is at home.
+32|Dok i kaikai.|The dog is eating.
+33|Kathy i kam tude.|Kathy came today.
+34|Ol i go long Lae.|They are going to Lae.
+35|Em i wok hia.|He works here.
+36|Olgeta pikinini i slip, tasol mi go.|All the children are asleep, but I'm going.
+37|Kamda i wok long haus.|The carpenter is working on the house.
+38|Polisman na loya i kam.|The police officer and the lawyer came.
+39|Kuk i gat planti kaikai.|The cook has lots of food.
+40|Pasto i stap long ples.|The pastor is in the village.
+41|Nes na dokta i wok long Lae.|The nurse and the doctor work in Lae.
+42|Mekanik i no wok tude.|The mechanic isn't working today.
+43|Mi sumatin, mi no tisa.|I'm a student, not a teacher.
+44|Didiman i go long ples.|The agricultural officer is going to the village.
+45|Fama i gat pik.|The farmer has pigs.
+46|Bisnisman i gat tupela haus.|The business person has two houses.
+47|Wokman i slip.|The worker is asleep.
+48|Kuskus i stap hia, tasol bos i no kam.|The clerk is here, but the boss hasn't come.
+49|Kantri bilong mi em Papua Niugini.|My country is Papua New Guinea.
+50|Lae i stap long Morobe provins.|Lae is in Morobe province.
+51|Mosbi i bikpela siti.|Port Moresby is a big city.
+52|Goroka em i taun long Hailans.|Goroka is a town in the Highlands.
+53|Ples bilong mi i stap long Sepik.|My village is in the Sepik.
+54|Mi laik go long Madang.|I want to go to Madang.
+55|Niu Ailan na Niu Briten i ailan.|New Ireland and New Britain are islands.
+56|Wantok bilong mi i stap long Bogenvil.|My wantok lives in Bougainville.
+57|Mi bilong Australia.|I'm from Australia.
+58|Em i wok long Amerika.|He works in America.
+59|Tisa bilong mi i bilong Saina.|My teacher is from China.
+60|Yu laik go long Indonesia o Fiji?|Do you want to go to Indonesia or Fiji?
+61|Ol i stap long Niu Silan.|They live in New Zealand.
+62|Mi save long Vanuatu, tasol mi no save long Solomon Ailan.|I know Vanuatu, but I don't know Solomon Islands.
+63|Yumi toktok long Tok Pisin.|Let's talk in Tok Pisin.
+64|Ol i no save long Tok Inglis.|They don't know English.
+65|Yu save long wanem tok ples?|Which local language do you know?
+66|Em i tok nogat.|He said no.
+67|Husat i kam? Tupela meri.|Who came? Two women.
+68|Haus bilong yu i stap we?|Where is your house?
+69|Yu gat hamas pikinini?|How many children do you have?
+70|Wanem taim yu kam long Lae?|When did you come to Lae?
+71|Olsem wanem long wok bilong yu?|How is your work?
+72|Bilong wanem yu no kam?|Why didn't you come?
+73|Mi askim em, tasol em i no bekim.|I asked him, but he didn't answer.
+74|Tokim mi nem bilong yu.|Tell me your name.
+75|Sanap na lukim!|Stand up and look!
+76|Givim mi kaikai, plis.|Give me some food, please.
+77|Ol i mekim nupela haus.|They are making a new house.
+78|Kam, sindaun!|Come, sit down!
+79|Haus i op.|The house is open.
+80|Welkam long ples bilong mipela!|Welcome to our village!
+81|Mi amamas long bungim yu.|I'm happy to meet you.
+82|Gude, Mike! Yu stap gut?|Hello, Mike! How are you?
+83|Mitupela i sekan.|The two of us shook hands.
+84|Yumitupela i wantok.|You and I are wantoks.
+85|Yutupela i bilong wanem hap?|Where are you two from?
+86|Mi tu mi tisa.|I'm a teacher too.
+87|Sapos yu laik, mi wok wantaim yu.|If you like, I'll work with you.
+88|Mi laikim dispela ples.|I like this village.
+89|Mi sik, mi no inap wok.|I'm sick, I can't work.
+90|Mi hangre, mi laik kaikai.|I'm hungry, I want to eat.
+91|Nek i drai tru.|I'm very thirsty.
+92|Mi les long wok.|I'm tired of work.
+93|Tude mi fri.|Today I'm free.
+94|Bebi i krai.|The baby is crying.
+95|Mi pilim gut.|I feel good.
+96|Mi wari long yu.|I'm worried about you.
+97|Bos i kros long mi.|The boss is angry with me.
+98|Em i pret long dok.|She is afraid of the dog.
+99|Mi laikim yu tru. Yu lewa bilong mi.|I love you. You are my darling.
+100|Dispela kaikai i nogut.|This food is bad.
+101|Olpela haus i naispela.|The old house is pretty.
+102|Narapela man i kam.|Another man came.
+103|Mi gat liklik haus.|I have a small house.
+104|Sampela man i kam tude.|Some men came today.
+105|Givim kaikai long wanwan pikinini.|Give food to each child.
+106|Givim mi moa kaikai, plis.|Give me more food, please.
+107|Haus i bikpela tumas.|The house is too big.
+108|Planti taim mi go long Lae.|I often go to Lae.
+109|Tupela haus i wankain, tasol tupela man i narakain.|The two houses are the same, but the two men are different.
+110|Bebi i krai nating.|The baby is crying for no reason.
+111|Tokim mi gen.|Tell me again.
+112|Dispela mangi i lukim dok.|This boy is looking at the dog.
+113|Poroman bilong mi i wok long Madang.|My mate works in Madang.
+114|Bikman i toktok wantaim misis bilong em.|The leader is talking with his wife.
+115|Lain bilong mi i bilong Sepik.|My clan is from the Sepik.
+116|Mi Kapul.|I am Kapul.
+117|Nem bilong mi Kathy. Mi bilong Australia.|My name is Kathy. I am from Australia.
+118|Yumi orait. Mipela i sik.|We are all right (you and I). We are sick (not you).
+119|Tupela bikpela ples.|Two big villages.
+120|Mi wok long Lae.|I work in Lae.
+121|Em i tisa. Ol i kam. Mi tisa.|She is a teacher. They are coming. I am a teacher.
+122|Em i no kam. Mi no tisa.|He didn't come. I'm not a teacher.
+123|Mi laik go.|I want to go.
+124|Nem bilong ol Kathy na Mike. Na yu?|Their names are Kathy and Mike. And you?
+125|Mi Kapul. Yu Mike.|I'm Kapul. You're Mike.
+126|Mi orait, tenkyu. Na yu?|I'm all right, thank you. And you?
+127|Mi orait. Nem bilong yu wanem?|I'm all right. What is your name?
+128|Nem bilong mi Mike.|My name is Mike.
+129|Na nem bilong kapul wanem?|And what is the tree kangaroo's name?
+130|Nem bilong em Kapul!|His name is Kapul!
+131|Em i salim popo long maket.|She sells papayas at the market.
+132|Wanpela hip i faiv kina.|One heap is five kina.
+133|Banana i fifti toea.|The banana is fifty toea.
+134|Mi baim wanpela hip kaukau.|I bought one heap of sweet potato.
+135|Mi no laik buai.|I don't want betel nut.
+136|I gat planti kumu long maket.|There are lots of greens at the market.
+137|Mi gat mani, tasol stua i no op.|I have money, but the store isn't open.
+138|Mi gat wanpela haus na tripela pikinini.|I have one house and three children.
+139|Fopela man na faipela meri i kam.|Four men and five women came.
+140|Em i baim sikispela popo.|She bought six papayas.
+141|Sevenpela na tripela i mekim tenpela.|Seven and three make ten.
+142|Etpela pikinini i go, na nainpela i stap.|Eight children went, and nine stayed.
+143|Dispela i wan handet kina.|This costs one hundred kina.
+144|Wan tausen manmeri i kam.|One thousand people came.
+145|Wanem namba bilong haus bilong yu?|What is your house number?
+146|Em i namba wan tisa.|She is the best teacher.
+147|Mi laikim banana na painap.|I like bananas and pineapple.
+148|Meri i salim kokonas.|The woman is selling coconuts.
+149|Givim mi wanpela kulau, plis.|Give me a green coconut, please.
+150|Ol mango i swit tru.|The mangoes are very sweet.
+151|Dispela muli i no mau.|This orange is not ripe.
+152|Melen i bikpela tumas.|The watermelon is too big.
+153|Ol lain bilong Hailans i save kaikai marita.|People from the Highlands eat red pandanus fruit.
+154|Mi baim wanpela hip galip.|I bought a heap of galip nuts.
+155|Mi baim taro, yam na mami.|I bought taro, yams and small sweet yams.
+156|Ol lain bilong Sepik i save kaikai saksak.|People from the Sepik eat sago.
+157|Dispela meri i salim tapiok na kon.|This woman is selling cassava and corn.
+158|Mi laikim bin na pinat.|I like beans and peanuts.
+159|Yu gat aibika o pitpit?|Do you have aibika greens or pitpit shoots?
+160|Dispela pamken i bikpela tru.|This pumpkin is very big.
+161|Hamas long tomato na anian?|How much are the tomatoes and onions?
+162|Mi no laikim kukamba.|I don't like cucumber.
+163|Kabis i nupela na i gutpela.|The cabbage is fresh and good.
+164|Yu gat kawawar?|Do you have ginger?
+165|Mi laik baim rais na bret.|I want to buy rice and bread.
+166|Stua i gat plaua.|The store has flour.
+167|Rais i gat abus?|Does the rice come with meat?
+168|Mi no save kaikai mit, mi save kaikai pis tasol.|I don't eat meat, I only eat fish.
+169|Planti pipel i save kaikai rais na tinpis.|Many people eat rice and tinned fish.
+170|Kakaruk i gat tupela kiau.|The hen has two eggs.
+171|Fama i gat sipsip na bulmakau.|The farmer has sheep and cattle.
+172|Mi laikim kindam, tasol mi no laikim kuka.|I like prawns, but I don't like crab.
+173|Givim mi wara, plis.|Give me some water, please.
+174|Yu laikim ti o kopi?|Would you like tea or coffee?
+175|Putim susu na suga long kopi.|Put milk and sugar in the coffee.
+176|Em i no save dring bia.|He doesn't drink beer.
+177|Putim sol long kaikai.|Put salt on the food.
+178|Dispela pik i gat planti gris.|This pig has lots of fat.
+179|Mi laik baim wel.|I want to buy oil.
+180|Putim bata long bret.|Put butter on the bread.
+181|Prais i dia tumas.|The price is too high.
+182|Mi gat gutpela pe.|I have good pay.
+183|Mi no laikim dinau.|I don't like debt.
+184|Skelim kaukau, plis.|Weigh the sweet potato, please.
+185|Kaunim mani bilong yu.|Count your money.
+186|Givim mi wanpela bek rais.|Give me one bag of rice.
+187|Putim kumu long basket o bilum.|Put the greens in a basket or a string bag.
+188|Mi baim wanpela botol wel na tupela tin pis.|I bought a bottle of oil and two tins of fish.
+189|Dispela mumu i swit moa!|This mumu is delicious!
+190|Bilum i pulap long kaukau.|The string bag is full of sweet potato.
+191|Bel bilong mi i pulap.|I'm full (my belly is full).
+192|Dispela pis i sting.|This fish stinks.
+193|Ol i save kaikai buai wantaim daka na kambang.|They chew betel nut with pepper and lime.
+194|Em i smok brus.|He smokes home-grown tobacco.
+195|Tripela banana.|Three bananas.
+196|Hamas long kaukau?|How much is the sweet potato?
+197|Yu no laik kopi? Yes, mi no laik.|Don't you want coffee? No, I don't.
+198|I no gat man i kam.|Nobody came.
+199|Yu laikim kopi, a?|You want coffee, don't you?
+200|Inap yu givim mi wara?|Can you give me some water?
+201|Haus i bikpela. Wara i kol. Klos i doti.|The house is big. The water is cold. The clothes are dirty.
+202|Moning! Hamas long kaukau?|Good morning! How much is the sweet potato?
+203|Na popo?|And the papaya?
+204|Popo i tu kina.|The papaya is two kina.
+205|Orait, mi laik baim wanpela hip kaukau na tupela popo.|All right, I want to buy one heap of sweet potato and two papayas.
+206|Em i nain kina olgeta.|That's nine kina altogether.
+207|Papa i stap insait long haus.|Father is inside the house.
+208|Mama i stap long gaden.|Mother is in the garden.
+209|Brata bilong mi i stap long Lae.|My brother lives in Lae.
+210|Susa bilong mi i tisa.|My sister is a teacher.
+211|Tumbuna bilong mi i lapun.|My grandparent is old.
+212|Kandre bilong mi i givim mi pik.|My uncle, on my mother's side, gave me a pig.
+213|Famili bilong yu i stap we?|Where is your family?
+214|Tambu bilong mi i stap long Lae.|My in-law lives in Lae.
+215|Kapul i stap antap long haus.|The tree kangaroo is on top of the house.
+216|Haus bilong mi i stap klostu long maket.|My house is near the market.
+217|Papamama i lukautim ol pikinini.|Parents look after their children.
+218|Mi gat wanpela pikinini man na tupela pikinini meri.|I have one son and two daughters.
+219|Bikbrata bilong mi i marit.|My older brother is married.
+220|Smolpapa i stap long Lae, na smolmama i stap long ples.|My uncle lives in Lae, and my aunt lives in the village.
+221|Yumi wanblut.|We are of one blood.
+222|Tumbuna bilong mi i lapun tru.|My grandfather is very old.
+223|Haus i gat tripela rum.|The house has three rooms.
+224|Opim dua na pasim windo.|Open the door and close the window.
+225|Ruf i nupela, tasol plua i olpela.|The roof is new, but the floor is old.
+226|Kam antap long lata.|Come up the ladder.
+227|Banis i stap klostu long gaden.|The fence is near the garden.
+228|Mama i stap long haus kuk.|Mother is in the kitchen.
+229|Haus waswas i stap klostu long haus pekpek.|The bathroom is near the toilet.
+230|Ol man i sindaun long haus win.|The men are sitting in the open shelter.
+231|Haus man i bikpela tru.|The men's house is very big.
+232|Haus tambaran i stap long Sepik.|The spirit house is in the Sepik.
+233|Mi slip long liklik haus kunai.|I slept in a small grass hut.
+234|Haus yam i pulap.|The yam house is full.
+235|Haus i sanap antap long ol pos.|The house stands on posts.
+236|Ol i mekim banis long mambu.|They make walls out of bamboo.
+237|Putim blanket na pilo long bet.|Put the blanket and pillow on the bed.
+238|Tebol i gat fopela sia.|The table has four chairs.
+239|Yu gat lam o masis?|Do you have a lamp or matches?
+240|Dispela rum i no gat lait.|This room has no light.
+241|Ki i stap long tebol.|The key is on the table.
+242|Wanem samting i stap long bokis?|What is in the box?
+243|Rais i stap long sospen.|The rice is in the saucepan.
+244|Putim plet, dis na kap long tebol.|Put the plate, bowl and cup on the table.
+245|Givim mi spun, pok na naip.|Give me a spoon, fork and knife.
+246|Papa i gat nupela bus naip.|Father has a new machete.
+247|Putim wara long baket.|Put water in the bucket.
+248|Brum i stap klostu long dua.|The broom is near the door.
+249|Sop na taul i stap long haus waswas.|The soap and towel are in the bathroom.
+250|Yu save go long lotu?|Do you go to church services?
+251|Haus lotu i stap klostu long nambis.|The church is near the beach.
+252|Plaua bilong diwai i naispela.|The tree's blossom is pretty.
+253|Diwai i gat planti lip.|The tree has many leaves.
+254|Gras i bikpela tumas.|The grass is too long.
+255|Nambis i gat wesan na ston.|The beach has sand and stones.
+256|Mama i sindaun long graun.|Mother is sitting on the ground.
+257|Maunten i gat bikpela bus.|The mountain has a big forest.
+258|Pusi i laik kaikai rat.|The cat wants to eat the rat.
+259|Snek i stap long gras.|The snake is in the grass.
+260|Pukpuk i stap long wara.|The crocodile is in the river.
+261|Em i sindaun antap long hos.|She is sitting on a horse.
+262|Trausel i slip long nambis.|The turtle is sleeping on the beach.
+263|Planti lang na anis i stap long kaikai.|There are lots of flies and ants on the food.
+264|Kumul i naispela pisin.|The bird of paradise is a beautiful bird.
+265|Muruk i bikpela tru, tasol em i no save flai.|The cassowary is very big, but it can't fly.
+266|Palai i stap long banis, na rokrok i stap long wara.|The lizard is on the fence, and the frog is in the water.
+267|Bataplai i binatang.|A butterfly is an insect.
+268|Pisin i stap antap.|The bird is up there.
+269|Mama i stap insait.|Mother is inside.
+270|Ol pikinini i stap ausait.|The children are outside.
+271|Maket i klostu.|The market is near.
+272|Ples i stap daunbilo.|The village is down below.
+273|Haus bilong mi i stap long hap.|My house is over there.
+274|Pusi i slip aninit long tebol.|The cat is sleeping under the table.
+275|Dok i slip ausait long haus.|The dog sleeps outside the house.
+276|Gaden i stap baksait long haus.|The garden is behind the house.
+277|Haus bilong mi i stap namel long stua na haus lotu.|My house is between the store and the church.
+278|Ol i sindaun arere long wara.|They are sitting beside the river.
+279|Plak i gat retpela na blakpela hap.|The flag has a red part and a black part.
+280|Dispela haus i gat waitpela banis na blupela dua.|This house has white walls and a blue door.
+281|Wanem kala yu laikim?|What colour do you like?
+282|Mi laikim yelopela banana, tasol i no grinpela.|I like yellow bananas, but not green ones.
+283|Longpela man i marit long sotpela meri.|The tall man is married to a short woman.
+284|Patpela pik i slip.|The fat pig is sleeping.
+285|Strongpela man i putim ston long graun.|The strong man puts the stone on the ground.
+286|Mi laik dring klinpela na kolpela wara.|I want to drink clean, cold water.
+287|Mi laikim hatpela kopi.|I like hot coffee.
+288|Plua i doti.|The floor is dirty.
+289|Haus bilong papa.|Father's house.
+290|Mi stap long Goroka.|I live in Goroka.
+291|Dok i stap aninit long haus.|The dog is under the house.
+292|Yu stap we?|Where are you?
+293|Papamama i lapun. Tupela i stap long ples.|My parents are old. The two of them live in the village.
+294|Em i pik bilong ples.|It is a village pig.
+295|Haus bilong en i nupela. Dispela haus i bilong em.|His house is new. This house is his.
+296|Papa na mama i stap long ples. Mi stap long Lae.|My father and mother are in the village. I live in Lae.
+297|Mi gat tripela: tupela meri na wanpela man.|I have three: two girls and a boy.
+298|Haus bilong yu i stap klostu long maket?|Is your house near the market?
+299|Nogat, em i stap longwe liklik.|No, it's a little far.
+300|Mi bin go long taun asde.|I went to town yesterday.
+301|Yu kam long wanem taim?|What time did you come?
+302|Tumora bai mi kam.|I will come tomorrow.
+303|Ren i pundaun nau.|It has started to rain.
+304|Long moning mi go long wok.|In the morning I go to work.
+305|Mi malolo long apinun.|I rest in the afternoon.
+306|Long nait mi slip.|At night I sleep.
+307|Mi stap wanpela wik long Lae.|I stayed in Lae for one week.
+308|Mi stap tupela mun long ples.|I stayed in the village for two months.
+309|Mi stap tupela yia long Lae.|I lived in Lae for two years.
+310|Kaikai pastaim, bai yumi go.|Eat first, then we'll go.
+311|Bihain bai mi go long ples.|Later I will go to the village.
+312|Tude em i wanem de?|What day is it today?
+313|Mi wok long Mande.|I work on Monday.
+314|Long Tunde mi go long gaden.|On Tuesday I go to the garden.
+315|Maket i op long Trinde.|The market is open on Wednesday.
+316|Mi lukim yu long Fonde.|I'll see you on Thursday.
+317|Stua i op long Fraide.|The store is open on Friday.
+318|Long Sarere mipela i stap long haus.|On Saturday we stay at home.
+319|Long Sande mipela i go long lotu.|On Sunday we go to church.
+320|Janueri em i namba wan mun.|January is the first month.
+321|Februeri i sotpela mun.|February is a short month.
+322|Mi kam long Mas o Epril.|I came in March or April.
+323|Mi bin kam long Me.|I came in May.
+324|Bai mi stap long Lae long Jun na Julai.|I will be in Lae in June and July.
+325|Mipela bai go long Ogas.|We will go in August.
+326|De bilong Independens i stap long Septemba.|Independence Day is in September.
+327|Oktoba i hatpela mun.|October is a hot month.
+328|Bai mi marit long Novemba.|I will get married in November.
+329|Krismas i stap long Disemba.|Christmas is in December.
+330|Wanem taim nau? Em i tu klok.|What time is it now? It's two o'clock.
+331|Bai mi kam long faipela minit.|I'll come in five minutes.
+332|Mi bin wok etpela aua.|I worked for eight hours.
+333|Kakaruk i krai long tulait.|The rooster crows at dawn.
+334|Mipela i kaikai long belo.|We eat at midday.
+335|Em i kam long biknait.|He came late at night.
+336|Hapasde mi stap long Lae, na haptumora bai mi go long Madang.|The day before yesterday I was in Lae, and the day after tomorrow I will go to Madang.
+337|Las wik mi sik, tasol wik bihain bai mi wok.|Last week I was sick, but next week I will work.
+338|Holide i stap long Disemba.|The holiday is in December.
+339|Betde bilong mi i stap long Jun.|My birthday is in June.
+340|Bipo mi stap long ples.|I used to live in the village.
+341|Bipo tru ol tumbuna i stap hia.|Long ago our ancestors lived here.
+342|Em i kam nau tasol.|He has only just come.
+343|Kam kwik!|Come quickly!
+344|Wokabaut isi.|Walk slowly.
+345|Hariap, yumi let!|Hurry up, we're late!
+346|Em i slip yet.|She is still sleeping.
+347|Em i kam wantu.|He came at once.
+348|Wok i stat pinis.|Work has already started.
+349|Wet long mi!|Wait for me!
+350|San i hatpela tude.|The sun is hot today.
+351|Planti sta i stap long skai.|There are many stars in the sky.
+352|I gat planti klaut, na ren i pundaun.|There are lots of clouds, and rain is falling.
+353|Bikpela win i kam.|A strong wind is coming.
+354|Long nait em i kol.|At night it is cold.
+355|Putim ais long wara.|Put ice in the water.
+356|Long moning sno i stap long maunten.|In the morning there is fog on the mountain.
+357|Renbo i naispela tru.|The rainbow is very beautiful.
+358|Yu pilim guria long nait?|Did you feel the earthquake in the night?
+359|Long taim bilong san wara i liklik.|In the dry season the river is small.
+360|Long taim bilong ren gras i grinpela.|In the rainy season the grass is green.
+361|Digim graun na planim kaukau.|Dig the ground and plant sweet potato.
+362|Katim gras long bus naip.|Cut the grass with the machete.
+363|Brumim plua na wasim ol plet.|Sweep the floor and wash the plates.
+364|Klinim rum bilong yu.|Clean your room.
+365|Pulimapim baket long wara.|Fill the bucket with water.
+366|Mama i redim kaikai.|Mother is preparing food.
+367|Helpim mi, plis.|Help me, please.
+368|Traim dispela kaikai.|Try this food.
+369|Mi laik lainim Tok Pisin.|I want to learn Tok Pisin.
+370|Mi painim ki bilong mi.|I'm looking for my key.
+371|Mi wetim pren bilong mi.|I'm waiting for my friend.
+372|Mi no redi yet.|I'm not ready yet.
+373|Statim wok nau na pinisim tumora.|Start the work now and finish it tomorrow.
+374|Larim pikinini i slip.|Let the child sleep.
+375|Mi go bek long haus, na bai mi kam bek tumora.|I'm going back home, and I'll come back tomorrow.
+376|Mi kaikai pinis.|I have already eaten.
+377|Em i no kam yet.|He hasn't come yet.
+378|Mi opim dua. Dua i op.|I opened the door. The door is open.
+379|Asde yu bin mekim wanem?|What did you do yesterday?
+380|Mi bin go long gaden na planim taro.|I went to the garden and planted taro.
+381|Na tumora?|And tomorrow?
+382|Tumora bai mi stretim haus.|Tomorrow I will fix up the house.
+383|Yu kaikai pinis?|Have you eaten?
+384|Nogat, mi no kaikai yet.|No, I haven't eaten yet.
+385|Mi save kirap long sikis klok.|I usually get up at six o'clock.
+386|Em i laik waswas.|She wants to have a wash.
+387|Sampela taim mi save kukim rais.|Sometimes I cook rice.
+388|Mi save kirap long sikis klok na wokim paia.|I get up at six and make a fire.
+389|Mi laik malolo nau.|I want to rest now.
+390|Ol pikinini i pilai long ples.|The children play in the village.
+391|Yu harim mi?|Do you hear me?
+392|Em i raitim nem bilong en.|He writes his name.
+393|Olgeta de em i save wok long gaden.|Every day she works in the garden.
+394|Oltaim em i save karim wara.|He always carries water.
+395|Rausim dok long haus!|Get the dog out of the house!
+396|Em i kapsaitim wara long plua.|He spilled water on the floor.
+397|Boilim kaukau na praim pis.|Boil the sweet potato and fry the fish.
+398|Hangamapim taul ausait.|Hang the towel outside.
+399|Mama i samapim blanket.|Mother is sewing a blanket.
+400|Yu smelim kaikai?|Can you smell the food?
+401|Testim dispela kopi.|Taste this coffee.
+402|Wasim ol klos.|Wash the clothes.
+403|Em i putim siot na trausis.|He is wearing a shirt and trousers.
+404|Mama i putim meri blaus na laplap.|Mother is wearing a dress and a wraparound cloth.
+405|Su na sokis bilong mi i doti.|My shoes and socks are dirty.
+406|San i hatpela, putim hat.|The sun is hot, put on a hat.
+407|Mi no lukim gut sapos mi no gat aiglas.|I don't see well if I don't have my glasses.
+408|Em i kol, putim kolsiot.|It's cold, put on a jumper.
+409|Ren i pundaun. Yu gat ambrela?|It's raining. Do you have an umbrella?
+410|Bilas bilong yu i naispela.|Your decorations are beautiful.
+411|Kom na resa i stap long haus waswas.|The comb and razor are in the bathroom.
+412|Ol pikinini i go long skul.|The children go to school.
+413|Klas bilong mi i gat planti sumatin.|My class has many students.
+414|Ritim dispela buk.|Read this book.
+415|Mi gat pepa, tasol mi no gat pensil.|I have paper, but I don't have a pencil.
+416|Mi raitim pas long famili.|I'm writing a letter to my family.
+417|Eksam em i hatwok.|The exam is hard work.
+418|Em i painim wok mani.|He is looking for paid work.
+419|Bos i gat miting long opis.|The boss has a meeting at the office.
+420|Kompyuta na fon i stap long tebol.|The computer and phone are on the table.
+421|Dispela mesin i nupela.|This machine is new.
+422|Husat i bosim dispela wok?|Who is in charge of this job?
+423|Mi bisi, askim wanwok bilong mi.|I'm busy, ask my workmate.
+424|Ol i paitim kundu na garamut long singsing.|They beat the hand drums and slit drums at the festival.
+425|Em i pilai gita.|She plays the guitar.
+426|Mi laikim musik na danis.|I like music and dancing.
+427|Harim redio.|Listen to the radio.
+428|Mipela i lukim piksa.|We watched a film.
+429|Long skul ol i pilai futbal, ragbi na basketbal.|At school they play football, rugby and basketball.
+430|Givim mi bal!|Give me the ball!
+431|Em i namba wan long resis.|She came first in the race.
+432|Ol i pilai kas long nait.|They play cards at night.
+433|Ol pikinini i swim long wara.|The children swim in the river.
+434|Em i ran na kalap long wara.|He ran and jumped into the water.
+435|Long Sande mipela i go long lotu na beten.|On Sunday we go to church and pray.
+436|Mama i ritim Baibel long ol pikinini.|Mother reads the Bible to the children.
+437|Pater i autim tok long haus lotu.|The priest is preaching in the church.
+438|Mi laikim dispela singsing bilong lotu.|I like this hymn.
+439|Papa God i stap long heven.|God the Father is in heaven.
+440|Gutnius em i stori bilong Jisas.|The gospel is the story of Jesus.
+441|God i marimari long yumi.|God has mercy on us.
+442|Pasto i blesim kaikai.|The pastor blesses the food.
+443|Ensel i kamap na toktok long ol.|An angel appeared and spoke to them.
+444|I gat diwai kros antap long haus lotu.|There is a cross on top of the church.
+445|Misin i gat skul na haus sik.|The mission has a school and a hospital.
+446|Olgeta manmeri i tok Amen.|Everyone said Amen.
+447|Em i wok long kukim kaikai.|She is cooking food.
+448|Ol i toktok i stap.|They are talking.
+449|Ol i toktok i stap i stap.|They kept on talking for a long time.
+450|Em i mas i go nau.|He must go now.
+451|Mi stap gut. Em i tisa.|I am well. She is a teacher.
+452|Long moning yu save mekim wanem?|What do you usually do in the morning?
+453|Na pikinini bilong yu?|And your child?
+454|Nau em i wok long waswas. Bihain em i save wokabaut i go long skul.|Right now he's washing. Afterwards he walks to school.
+455|Long apinun em i save helpim yu?|Does he help you in the afternoon?
+456|Yes, oltaim em i save karim wara.|Yes, he always carries water.
+457|Dispela rot i go long Lae.|This road goes to Lae.
+458|Yu go stret, kamap long bris, na tanim long han sut.|Go straight, get to the bridge and turn right.
+459|Draiva bilong PMV i wet long maket.|The PMV driver is waiting at the market.
+460|Nogat, klostu tasol. Tasol kar bilong yu i bagarap.|No, just nearby. But your car is broken.
+461|Yes, mi laik painim man bilong stretim kar.|Yes, I want to find someone to fix the car.
+462|Trak i karim ol wokman.|The truck carries the workers.
+463|Kisim bilum i kam.|Bring the string bag.
+464|Em i longwe?|Is it far?
+465|Plis, haus sik i stap we?|Please, where is the hospital?
+466|Kar i no gat petrol.|The car has no petrol.
+467|Bas i pulap.|The bus is full.
+468|Mi gat basikel, na brata bilong mi i gat motobaik.|I have a bicycle, and my brother has a motorbike.
+469|Balus i stap antap long skai.|The plane is up in the sky.
+470|Sip i bikpela moa long bot.|A ship is bigger than a boat.
+471|Dingi i gat ensin, tasol kanu i no gat.|The dinghy has an engine, but the canoe doesn't.
+472|Taia i bagarap, na wil i no tanim.|The tyre is ruined, and the wheel doesn't turn.
+473|Mi baim tiket long bas stop.|I bought a ticket at the bus stop.
+474|Ol pasindia i wet long ples balus.|The passengers are waiting at the airport.
+475|Pailat i bosim balus, na kapten i bosim sip.|A pilot is in charge of a plane, and a captain is in charge of a ship.
+476|Stesin i stap longwe long taun.|The station is far from town.
+477|Bikrot i longwe, kisim sotkat.|The highway is far, take the shortcut.
+478|Turis i slip long ges haus o hotel.|The tourist stays at a guest house or a hotel.
+479|Tanim long han sut, na bihain long han kais.|Turn right, and then left.
+480|Skul i stap long narasait bilong rot.|The school is on the other side of the road.
+481|Gaden i stap long hapsait bilong wara.|The garden is on the far side of the river.
+482|Rot i go daun long nambis.|The road goes down to the beach.
+483|San i save kam antap long is na go daun long wes.|The sun comes up in the east and goes down in the west.
+484|Madang i stap long not, na Mosbi i stap long saut.|Madang is in the north, and Port Moresby is in the south.
+485|Lukim mak long mep.|Look at the mark on the map.
+486|Stua i stap long kona.|The store is on the corner.
+487|Em i tenpela kilomita.|It's ten kilometres.
+488|Mi laik raun long taun.|I want to go around town.
+489|Bihainim dispela rot.|Follow this road.
+490|Ol i kamap long nait.|They arrived at night.
+491|Go daun long wara.|Go down to the river.
+492|Goap long trak!|Climb onto the truck!
+493|Bas i ron long bikrot.|The bus runs on the highway.
+494|Husat i draivim kar?|Who is driving the car?
+495|Yu abrusim haus pinis.|You have already passed the house.
+496|Stopim bas!|Stop the bus!
+497|Lukaut long dok!|Be careful of the dog!
+498|Mi laik visitim famili.|I want to visit my family.
+499|Lotim kago long trak.|Load the cargo onto the truck.
+500|Bringim suitkes i kam.|Bring the suitcase here.
+501|Holim han bilong pikinini.|Hold the child's hand.
+502|Yu pulim, na mi subim.|You pull, and I'll push.
+503|Tromoi bal i kam.|Throw the ball here.
+504|Litimapim dispela bokis.|Lift this box.
+505|Dok i ronim pik.|The dog is chasing the pig.
+506|Ol i senisim taia.|They changed the tyre.
+507|Ol tul i stap long bokis.|The tools are in the box.
+508|Kamda i gat hama na nil.|The carpenter has a hammer and nails.
+509|Katim plang long so.|Cut the plank with a saw.
+510|Tamiok i no sap.|The axe isn't sharp.
+511|Pasim kago long rop.|Tie the cargo with rope.
+512|Dispela waia i longpela tumas.|This wire is too long.
+513|Putim kapa long ruf.|Put the roofing iron on the roof.
+514|Ain i strongpela tru.|Iron is very strong.
+515|Sia i bruk. Husat i brukim?|The chair is broken. Who broke it?
+516|Mekanik i fiksim ensin.|The mechanic fixed the engine.
+517|Joinim tupela waia.|Join the two wires.
+518|Sapim tamiok pastaim.|Sharpen the axe first.
+519|Dispela rot i rong.|This is the wrong road.
+520|Mi brukim glas.|I broke the glass.
+521|Glas i bruk.|The glass broke.
+522|Tanim long han kais.|Turn left.
+523|Traim opim dua.|Try to open the door.
+524|Ol i go gen long Lae.|They went to Lae again.
+525|Orait, bai mi kisim brata bilong mi i kam.|All right, I'll bring my brother.
+526|Sapos yu no malolo, bai yu sik moa.|If you don't rest, you will get sicker.
+527|Dokta i givim mi marasin.|The doctor gave me medicine.
+528|Nes i lukim lek bilong mi.|The nurse looked at my leg.
+529|Het bilong mi i pen.|My head hurts.
+530|Bel bilong mi i pen.|My stomach hurts.
+531|Mi gat kus.|I have a cough.
+532|Het bilong mi i pen na skin i hat.|My head hurts and I have a fever.
+533|I gat planti natnat long nait.|There are a lot of mosquitoes at night.
+534|Slip insait long taunam.|Sleep under a mosquito net.
+535|Ai bilong mi i pen.|My eye hurts.
+536|Dok i gat longpela yau.|The dog has long ears.
+537|Wara i kam long nus bilong pikinini.|The child's nose is running.
+538|Opim maus na soim mi tang.|Open your mouth and show me your tongue.
+539|Klinim tit long moning na long nait.|Clean your teeth in the morning and at night.
+540|Wasim pes bilong yu.|Wash your face.
+541|Nek bilong mi i drai.|My throat is dry.
+542|Gras bilong het i longpela.|The hair is long.
+543|Kru bilong het i stap insait long het.|The brain is inside the head.
+544|Skin bilong en i hat.|His skin is hot.
+545|Han bilong mi i solap.|My hand is swollen.
+546|Mi katim pinga.|I cut my finger.
+547|Solda na baksait bilong mi i pen.|My shoulder and back hurt.
+548|Bros bilong en i pen taim em i kus.|His chest hurts when he coughs.
+549|Skru bilong mi i no strong.|My knee is not strong.
+550|Em i brukim pinga bilong lek.|He broke his toe.
+551|Bun i bruk.|The bone is broken.
+552|Blut i kamap long sua.|Blood is coming from the sore.
+553|Smok i bagarapim waitlewa.|Smoke damages the lungs.
+554|Skin i les, na mi laik slip.|I feel run down, and I want to sleep.
+555|Bel i pen, na mi traut tupela taim.|My stomach hurts, and I vomited twice.
+556|Pikinini i gat pekpek wara.|The child has diarrhoea.
+557|Dokta i laik testim pekpek na pispis bilong yu.|The doctor wants to test your stool and urine.
+558|Klinim sua long sop na wara.|Clean the sore with soap and water.
+559|Mi gat liklik kat long han.|I have a small cut on my hand.
+560|Lek bilong en i solap.|Her leg is swollen.
+561|Kaskas i stap long han bilong pikinini.|There is scabies on the child's hand.
+562|Tuhat i kam daun long pes.|Sweat is running down his face.
+563|Em i gat sotwin, em i no inap ran.|He is short of breath, he can't run.
+564|Mi ai raun na pundaun.|I got dizzy and fell down.
+565|Lapun i aipas na yaupas.|The old person is blind and deaf.
+566|Em i no longlong, em i sik tasol.|He is not mad, he is just sick.
+567|Sua i gat infeksen.|The sore is infected.
+568|Mi mas lukim dokta.|I need to see a doctor.
+569|Natnat i save karim malaria.|Mosquitoes carry malaria.
+570|Tibi i save bagarapim waitlewa.|Tuberculosis damages the lungs.
+571|Dokta i tok em i gat sik suga.|The doctor says she has diabetes.
+572|Nes i lukautim sikman na sikmeri.|The nurse looks after the male and female patients.
+573|Klinik i op long Mande.|The clinic is open on Monday.
+574|Aidpos i stap long ples.|The aid post is in the village.
+575|Baim marasin long haus marasin.|Buy the medicine at the pharmacy.
+576|Nes i givim sut long pikinini.|The nurse gave the child an injection.
+577|Dokta i givim mi ol tablet.|The doctor gave me some tablets.
+578|Putim plasta long kat, na bandis long bikpela sua.|Put a plaster on the cut, and a bandage on the big sore.
+579|Dokta i sekim blut.|The doctor checked the blood.
+580|Em i bin kisim operesen.|She had an operation.
+581|Dispela marasin i oraitim mi.|This medicine cured me.
+582|Mi orait gen.|I'm well again.
+583|Helt bilong pikinini i bikpela samting.|A child's health is an important matter.
+584|Dispela wara i sef long dring.|This water is safe to drink.
+585|Wasman i was long haus sik.|The guard keeps watch at the hospital.
+586|Meri i gat bel.|The woman is pregnant.
+587|Em i karim pikinini long haus sik.|She gave birth at the hospital.
+588|Mama i givim susu long bebi.|The mother is breastfeeding the baby.
+589|Planti kakaruk i dai long dispela sik.|Many chickens die from this disease.
+590|Tumbuna bilong mi i dai pinis.|My grandparent is dead.
+591|Ol i planim em long matmat.|They buried him in the cemetery.
+592|Yu mas malolo.|You must rest.
+593|Yu ken go long haus nau.|You can go home now.
+594|Yu no ken wok tude.|You must not work today.
+595|Yu no ken dring bia.|You must not drink beer.
+596|Mi no inap wokabaut.|I can't walk.
+597|Nogut yu dring dispela wara. Maski long wari.|You had better not drink this water. Don't worry about it.
+598|Yu ken go, tasol yu inap wokabaut?|You may go, but are you able to walk?
+599|Wanem samting i rong?|What is wrong?
+600|Dispela sik i stat long wanem taim?|When did this illness start?
+601|Long Mande. Mi no inap slip gut long nait.|On Monday. I can't sleep well at night.
+602|Yu mas testim blut. Bihain bai mi toksave long yu.|You must have a blood test. Then I'll let you know.
+603|Orait. Mi ken wok tumora?|All right. Can I work tomorrow?
+604|Nogat, yu mas malolo pastaim.|No, you must rest first.
+605|Papa i stori long mipela.|Father told us a story.
+606|Dispela man i lapun.|This man is old.
+607|Ol i go long bus bilong painim pik.|They went to the bush to look for pigs.
+608|Raunwara i stap antap long maunten.|The lake is up on the mountain.
+609|Planti pis i stap long solwara.|There are many fish in the sea.
+610|Taim tudak i kamap, tupela i lusim rot.|When it got dark, they lost the path.
+611|Ren i pundaun, olsem na mipela i no go.|It rained, so we didn't go.
+612|Liklik brata i pret na i krai.|The younger brother was afraid and cried.
+613|Bihain tupela i harim dok i singaut, olsem na tupela i save ples i stap klostu.|Later they heard a dog barking, so they knew the village was near.
+614|Wanpela taim tupela brata i go long bus bilong painim pik.|Once two brothers went to the bush to look for pigs.
+615|Hetwara i stap long bikbus.|The river's source is in the deep forest.
+616|Pukpuk i stap long maus wara.|There are crocodiles at the river mouth.
+617|Mipela i waswas long wara kalap.|We bathed at the waterfall.
+618|Ol i hait long hul bilong ston.|They hid in the cave.
+619|Rat i go insait long hul.|The rat went into the hole.
+620|Kunai i longpela moa long mi.|The tall grass is taller than me.
+621|Trak i pas long tais.|The truck is stuck in the swamp.
+622|Maunten paia i pairap.|The volcano erupted.
+623|Planti pis i stap long rip.|There are many fish on the reef.
+624|Si i bikpela tude.|The sea is rough today.
+625|Digim baret bilong wara.|Dig a ditch for the water.
+626|Ol i tok masalai i stap long dispela wara.|They say a spirit lives in this river.
+627|Em i pret long tewel bilong man i dai pinis.|He is afraid of the dead man's spirit.
+628|Ol i tok sanguma i kamapim dispela sik.|They say sorcery caused this illness.
+629|Bipo ol i pret long posin.|In the past they were afraid of sorcery.
+630|Birua i kam long nait.|The enemy came at night.
+631|Polis i kisim stilman.|The police caught the thief.
+632|Pait i bringim trabel long ples.|The fight brought trouble to the village.
+633|Em i sutim pisin long bunara.|He shot a bird with a bow.
+634|Ol i ronim welpik na tromoi spia.|They chased the wild pig and threw a spear.
+635|Ol i kisim pis long supsup.|They catch fish with a pronged spear.
+636|Putim umben long wara.|Put the net in the water.
+637|Putim kaikai long huk.|Put food on the hook.
+638|Kapul i pas long trep.|The cuscus is caught in the trap.
+639|Ol i kilim i dai tupela pik.|They killed two pigs.
+640|Em i kilim snek long stik.|He hit the snake with a stick.
+641|Pik i ronowe na hait long bus.|The pig ran away and hid in the bush.
+642|Mi tingim ples bilong mi.|I think of my village.
+643|Mi lusim tingting long nem bilong en.|I forgot his name.
+644|Em i lukluk long mi na lap.|She looked at me and laughed.
+645|Long nait mi driman long tumbuna.|At night I dreamed about my ancestors.
+646|Husat i stilim mani?|Who stole the money?
+647|Em i giamanim mipela.|He deceived us.
+648|Rat i trikim pusi.|The rat tricked the cat.
+649|Dok i pretim ol pikinini.|The dog frightened the children.
+650|Singautim ol lain i kam.|Call the group to come.
+651|Mi save long dispela man.|I know this man.
+652|Em i kirap nogut taim em i lukim snek.|She was startled when she saw the snake.
+653|Kirapim pikinini, skul i stat.|Wake the child, school is starting.
+654|Dok bilong mi i lus.|My dog is lost.
+655|Em i sem long toktok.|He is too shy to talk.
+656|Mama i amamas nogut tru.|Mother is overjoyed.
+657|Mi pilim sori long em.|I feel sorry for her.
+658|Tarangu, em i no gat famili.|Poor thing, he has no family.
+659|Bihain long kaikai mipela i slip.|After the meal we slept.
+660|Wasim han paslain long kaikai.|Wash your hands before the meal.
+661|Ren i kam, olsem na mipela i stap long haus.|It rained, so we stayed at home.
+662|Mipela i wokabaut inap long tudak.|We walked until dark.
+663|Em nau! Yu save pinis.|That's it! Now you know.
+664|Em i pret nogut tru.|He is terribly afraid.
+665|Tok bilong yu i tru tumas.|What you say is very true.
+666|Lapun i tokim mipela wanpela tumbuna stori.|The old man told us a legend.
+667|Taim mi liklik, mi stap long ples.|When I was small, I lived in the village.
+668|Em i tok olsem em bai kam bek.|She said that she would come back.
+669|Em i kirap na toktok.|He began to speak.
+670|Asde mipela i go long bus. Mipela i painim pik.|Yesterday we went to the bush. We looked for pigs.
+671|Bikpela brata i tok olsem, "No ken pret. Yumi bihainim wara i go daun."|The older brother said, "Don't be afraid. Let's follow the river down."
+672|Tupela i kamap long ples, na mama i amamas tru.|They reached the village, and their mother was very happy.
+673|Mi luksave long tingting bilong yu.|I recognise your point of view.
+674|Mi no wanbel, long wanem dispela i no stret.|I don't agree, because this is not right.
+675|Ol i tok pait long graun.|They argued about land.
+676|Wanem as bilong dispela hevi?|What is the cause of this problem?
+677|Em i no tru, em i giaman.|It isn't true, it's a lie.
+678|Planti senis i kamap long ples.|Many changes have happened in the village.
+679|Skul i strongim ol pikinini.|School makes children stronger.
+680|Sampela man i tok mobail fon i bagarapim pasin bilong ol yangpela.|Some people say mobile phones ruin young people's behaviour.
+681|Mi ting em bai kam.|I think he will come.
+682|Bilip bilong en i strong.|Her faith is strong.
+683|Mi no bilipim dispela stori.|I don't believe this story.
+684|Mi agri long tingting bilong yu.|I agree with your idea.
+685|Sampela i no wanbel long dispela senis.|Some disagree with this change.
+686|Mi askim long mani, na ol i tok nogat.|I asked for money, and they refused.
+687|Em i tok strong olsem skul i mas op.|He insisted that the school must open.
+688|Siaman i tok klia long dispela wok.|The chairman explained this work clearly.
+689|Tenkyu, nau mi klia.|Thank you, now I understand.
+690|Wanem em i as tingting bilong yu?|What is your main idea?
+691|Yu gat rait long toktok.|You have a right to speak.
+692|Mi no save long dispela hap tok.|I don't know this phrase.
+693|Mi no kam, long wanem mi sik.|I didn't come, because I was sick.
+694|Em i amamas bikos em i win.|She is happy because she won.
+695|Maski em i dia, mi laik baim.|Although it is expensive, I want to buy it.
+696|Em i wokabaut olsem papa bilong en.|He walks like his father.
+697|Mekim kain olsem.|Do it like this.
+698|Long dispela as, mi no wanbel.|For this reason, I don't agree.
+699|Long narapela sait, bris bai helpim ol pipel.|On the other hand, the bridge will help people.
+700|Em i pinis bilong tok bilong mi.|That is the conclusion of my talk.
+701|Dispela tim i winim mipela.|This team beat us.
+702|Tupela pikinini i wanmak.|The two children are the same size.
+703|Mi laik save moa yet.|I want to know even more.
+704|Dispela wok i hat.|This job is hard.
+705|Skul i impoten tru.|School is very important.
+706|Graun i bikpela samting long mipela.|Land is an important matter to us.
+707|Em i kros long samting nating.|He is angry about something unimportant.
+708|Yu laikim wanem kain musik?|What kind of music do you like?
+709|Maket i gat kain kain kaikai.|The market has all kinds of food.
+710|Nupela rot i gutpela moa.|The new road is better.
+711|Sik i kamap nogut moa.|The illness got worse.
+712|Dispela em i kastam bilong mipela.|This is our custom.
+713|Yumi mas strongim pasin tumbuna na kalsa.|We must strengthen ancestral custom and culture.
+714|Em i gutpela pasin long helpim ol lapun.|It is good behaviour to help old people.
+715|Stil em i pasin nogut.|Stealing is bad behaviour.
+716|Laip long taun i hat.|Life in town is hard.
+717|Planti yut i no gat wok.|Many young people have no work.
+718|Maniman i mas helpim rabisman.|The rich man must help the poor man.
+719|Em i stap long rabis haus.|He lives in a poor house.
+720|Ol raskol i stilim kar.|The criminals stole a car.
+721|Em i spak na pait.|He got drunk and fought.
+722|Drag i bagarapim ol yangpela.|Drugs ruin young people.
+723|Wantok sistem i helpim planti pipel.|The wantok system helps many people.
+724|Edukesen i opim rot long wok.|Education opens the way to work.
+725|Em i pinisim haiskul na go long yunivesiti.|She finished high school and went to university.
+726|Tisa i skulim ol pikinini.|The teacher teaches the children.
+727|Saveman i raitim buk.|The expert wrote a book.
+728|Ples i no gat intanet.|The village has no internet.
+729|Mobail fon i dia.|Mobile phones are expensive.
+730|Ol yangpela i putim video long sosel midia.|Young people put videos on social media.
+731|Wokbung i strongim komuniti.|Working together strengthens the community.
+732|Yumi mas bung wantaim.|We must unite.
+733|Mipela i sapotim dispela tingting.|We support this idea.
+734|Soim mi rot.|Show me the way.
+735|Yusim dispela tul.|Use this tool.
+736|Siaman i stiaim miting.|The chairman steers the meeting.
+737|Ples i no gat pawa.|The village has no electricity.
+738|Em i no gat strong bilong wok.|He has no strength to work.
+739|Memba i mekim tok promis.|The member made a promise.
+740|Ol meri i pait long rait bilong ol.|The women fight for their rights.
+741|Stua i daunim prais.|The store lowered the price.
+742|Mi ting olsem skul i bikpela samting.|I think that school is important.
+743|Rot i bagarap moa long bipo.|The road is worse than before.
+744|Maski em i hatwok, yumi mas traim.|Even though it is hard work, we must try.
+745|Sapos yu gat mani, orait yu ken kam.|If you have money, then you can come.
+746|Ol i no kam, long wanem rot i bagarap.|They didn't come, because the road is ruined.
+747|Mi no wanbel. Fon i ken helpim ol long skul tu.|I don't agree. Phones can also help them at school.
+748|Tru, tasol planti pikinini i no save harim tok bilong papamama moa.|True, but many children no longer listen to their parents.
+749|Dispela hevi i no kamap long fon tasol. Papamama tu i mas givim taim long pikinini.|That problem doesn't come only from phones. Parents must also give time to their children.
+750|Yumi tupela i wanbel long wanpela samting: pikinini i mas kamap gut.|The two of us agree on one thing: children must grow up well.
+751|Ol papagraun i stap long bung i tok nogat.|The landowners who are at the meeting said no.
+752|Dispela graun i bilong mipela.|This land is ours.
+753|Mi gat toksave long yupela.|I have a notice for you all.
+754|Wok i no ken stat inap long yupela i kisim tok orait.|Work must not start until you get permission.
+755|Em i mausman bilong ples.|He is the village spokesperson.
+756|Ol i makim nupela lida.|They chose a new leader.
+757|Dispela em i hap we kampani i laik wokim rot.|This is the place where the company wants to build a road.
+758|Mipela i save dring dispela wara. Sapos yupela i bagarapim, husat bai stretim?|We drink this water. If you damage it, who will fix it?
+759|Mipela bai mekim wok painimaut pastaim na kam bek long yupela.|We will do a study first and come back to you.
+760|Mi gat wanpela wari.|I have one concern.
+761|Papa bilong graun i no wanbel.|The landowner does not agree.
+762|Mi gat liklik hap graun.|I have a small plot of land.
+763|Wara em i boda namel long tupela klen.|The river is the border between two clans.
+764|No ken go long ples tambu.|Don't go to the sacred place.
+765|Tupela traib i sekan.|The two tribes made peace.
+766|Hauslain bilong mipela i stap long maunten.|Our hamlet is on the mountain.
+767|Kampani i mas save long pasin bilong graun.|The company must know about land custom.
+768|Dispela em i tumbuna graun bilong mipela.|This is our ancestral land.
+769|Hetman i toktok pastaim.|The head man speaks first.
+770|Kaunsila i makim ples long kaunsil.|The councillor represents the village on the council.
+771|Siaman i opim miting, na sekreteri i raitim tok.|The chairman opens the meeting, and the secretary writes down what is said.
+772|Tresara i lukautim mani bilong komiti.|The treasurer looks after the committee's money.
+773|Ol meri i kirapim wanpela grup.|The women started a group.
+774|Asosiesen i helpim komuniti.|The association helps the community.
+775|Bipo luluai na tultul i wok wantaim gavman.|In the past the village head and his official worked with the government.
+776|Olgeta i vot.|Everyone voted.
+777|Hetman i givim tok welkam.|The head man gave a speech of welcome.
+778|Ol pikinini i mas harim tok.|Children must obey.
+779|No ken tok bek long papa.|Don't answer back to your father.
+780|Bung i pasim tok long wokim bris.|The meeting decided to build a bridge.
+781|Ol lida i stretim tok namel long tupela klen.|The leaders settled the issue between the two clans.
+782|Ol papagraun i askim strong long kompensesen.|The landowners demanded compensation.
+783|Mi laik tok tenkyu long yupela.|I want to thank you all.
+784|Ritim kontrak pastaim, bihain sainim.|Read the contract first, then sign it.
+785|Agrimen i stap long Tok Inglis.|The agreement is in English.
+786|Wanem mining bilong dispela tok?|What is the meaning of this word?
+787|Dispela main i gat gol, silva na kopa.|This mine has gold, silver and copper.
+788|Ges projek i stat pinis.|The gas project has started.
+789|Ol pipel i laikim developmen.|The people want development.
+790|Bulldosa i klinim rot.|The bulldozer cleared the road.
+791|Ol wokman i slip long kem.|The workers sleep at the camp.
+792|Kampani i no gat laisens.|The company has no licence.
+793|Ol i tilim roialti long ol klen.|They distribute the royalties to the clans.
+794|Kampani i mas peim kompensesen.|The company must pay compensation.
+795|Papagraun i gat sea long bisnis.|The landowner has a share in the business.
+796|Gavman i mas bringim sevis long ples.|The government must bring services to the village.
+797|Wara saplai i bagarap, long wanem paip i bruk.|The water supply has failed because the pipe is broken.
+798|Tenk i pulap long wara.|The tank is full of water.
+799|Nupela bilding i gat jenereta.|The new building has a generator.
+800|Yumi mas lukautim envairomen.|We must look after the environment.
+801|No ken tromoi pipia long wara.|Don't throw rubbish in the river.
+802|Pikinini i dring doti wara na i sik.|The child drank dirty water and got sick.
+803|Pipia bilong main i go long wara.|Mine waste goes into the river.
+804|Ol papagraun i blokim rot.|The landowners blocked the road.
+805|Polis i pasim rot bihain long birua.|The police closed the road after the accident.
+806|Vilis kot i harim kros bilong graun.|The village court heard the land dispute.
+807|Majistret i harim tupela sait.|The magistrate heard both sides.
+808|Ol i givim pik long belkol.|They gave pigs as a peace payment.
+809|Ol mama i statim wok bel isi.|The mothers started the peace work.
+810|Dispela kontrak i kamapim hevi.|This contract caused a problem.
+811|Tupela klen i kamap wanbel.|The two clans came to agreement.
+812|Pasin bilong bekim i no stretim hevi.|Payback does not solve the problem.
+813|Mitupela i makim ples bilong mipela.|The two of us represent our village.
+814|Mi yet i wokim haus.|I built the house myself.
+815|Ol i makim em bai em i toktok long ol.|They chose him so that he would speak for them.
+816|Tenkyu tru long olgeta husat i kam long dispela bung.|Many thanks to everyone who has come to this meeting.
+817|Mi makim ol papagraun. Mipela i laik harim stret tingting bilong kampani.|I represent the landowners. We want to hear directly what the company thinks.
+818|Mipela i laik wokim rot long hap i stap klostu long wara.|We want to build a road in the area near the river.
+819|Orait. Wok i no ken stat inap long yupela i kisim tok orait.|All right. Work must not start until you get permission.
+820|Sapos gavman i bin harim, dispela hevi i no inap kamap.|If the government had listened, this problem would not have happened.
+821|Memba i toktok long palamen.|The member spoke in parliament.
+822|Ileksen bai kamap long neks yia.|The election will be held next year.
+823|Yumi mas bihainim lo.|We must follow the law.
+824|Em i go long kot.|He went to court.
+825|Polis i kalabusim wanpela man.|The police locked up a man.
+826|Memba i tokaut olsem wok bai stat long Jun.|The member announced that work will start in June.
+827|Ripot i soim olsem planti skul i no gat tisa.|The report shows that many schools have no teacher.
+828|Baset i makim pinis mani bilong dispela wok.|The budget has already set aside money for this work.
+829|Sapos ol i bin wokim bris bipo, tupela man i no inap dai long tait.|If the bridge had been built earlier, two men would not have died in the flood.
+830|Praim minista i makim nupela minista.|The prime minister chose a new minister.
+831|Gavana i visitim distrik.|The governor visited the district.
+832|Spika i opim palamen.|The speaker opened parliament.
+833|Opisisen i no wanbel long polisi.|The opposition does not agree with the policy.
+834|Opisa bilong dipatmen i raitim ripot.|The department's officer wrote a report.
+835|Dispela rijon i gat planti kopi.|This region has a lot of coffee.
+836|Lokal level gavman i lukautim rot bilong ples.|Local-level government looks after the village road.
+837|Mama lo i strongim rait bilong ol pipel.|The constitution strengthens people's rights.
+838|Long de bilong independens ol i litimapim plak.|On Independence Day they raise the flag.
+839|Mi kisim visa long embasi.|I got a visa at the embassy.
+840|Dispela pati i gat planti kandidet.|This party has many candidates.
+841|Kempen i stat pinis.|The campaign has started.
+842|Putim pepa long bokis vot.|Put the paper in the ballot box.
+843|Husat bai yu votim?|Who will you vote for?
+844|Em i winim ileksen.|She won the election.
+845|Long mun Jun ol pipel bai makim memba.|In June the people will choose a member.
+846|Wokman i save peim takis.|Workers pay tax.
+847|Mi putim mani long benk.|I deposited money in the bank.
+848|Ekonomi i no strong.|The economy is not strong.
+849|Gavman i givim tupela milien kina.|The government gave two million kina.
+850|Tenpela pesen i no gat wok.|Ten percent have no work.
+851|Taim petrol i sot, prais i go antap.|When petrol is short, the price rises.
+852|Sapos prais i go daun, ol fama bai wari.|If the price falls, the farmers will worry.
+853|Wol maket i senisim prais bilong kopi.|The world market changes the price of coffee.
+854|Jas i tok em i gilti.|The judge said he is guilty.
+855|Ol i kotim kampani.|They took the company to court.
+856|Em i go long kalabus.|He went to prison.
+857|Polis i holim pas tupela man.|The police arrested two men.
+858|Polis i sasim em long stil.|The police charged him with stealing.
+859|Kot i rausim dispela sas.|The court dismissed this charge.
+860|Em i no asua bilong mi.|It is not my fault.
+861|Witnes i givim evidens long kot.|The witness gave evidence in court.
+862|Sapos yu brukim lo, bai yu go long kot.|If you break the law, you will go to court.
+863|Em i no wanbel long disisen, olsem na em i apil.|He does not agree with the decision, so he is appealing.
+864|Korapsen i bagarapim kantri.|Corruption ruins the country.
+865|Soldia bilong ami i karim gan.|The army soldier carries a gun.
+866|Mi harim nius long redio.|I heard the news on the radio.
+867|Em i ritim niuspepa.|She is reading the newspaper.
+868|Ripota i mekim intaviu wantaim minista.|The reporter did an interview with the minister.
+869|Ol i ripotim birua long polis.|They reported the accident to the police.
+870|Gavana i givim stetmen.|The governor gave a statement.
+871|Program i kamap long televisen.|The programme is on television.
+872|Lukim websait bilong kampani.|Look at the company's website.
+873|Tait em i bikpela birua.|The flood is a disaster.
+874|Graun i bruk na karamapim rot.|There was a landslide, and it covered the road.
+875|Bikpela san i bagarapim ol gaden.|The drought ruined the gardens.
+876|Long taim hangre ol i kisim rais.|In the food shortage they received rice.
+877|Sunami i bagarapim ples long nambis.|The tsunami destroyed the village on the coast.
+878|Saiklon i rausim ruf.|The cyclone took off the roof.
+879|Planti famili i slip long kea senta.|Many families are sleeping at the care centre.
+880|Ol soldia i mekim wok helpim.|The soldiers are doing relief work.
+881|Ol tisa i straik.|The teachers are on strike.
+882|Ol sumatin i mekim protes.|The students held a protest.
+883|Olpela bom i stap yet long graun.|An old bomb is still in the ground.
+884|Nupela main bai kamapim wok.|The new mine will create jobs.
+885|Lo i banisim ol pikinini.|The law protects children.
+886|Namba bilong sikman i go antap.|The number of patients is rising.
+887|Bikpela senis i kamap.|A big change is happening.
+888|Ol nes i singaut long moa mani.|The nurses are calling for more money.
+889|Minista i tok long helt.|The minister talked about health.
+890|Memba i tok olsem wok i pinis.|The member said that the work is finished.
+891|Ripot i soim olsem planti skul i pas.|The report shows that many schools are closed.
+892|Ol papagraun i tok nogat long projek.|The landowners rejected the project.
+893|Ol i bin kotim em.|He was taken to court.
+894|Sapos mi save, mi inap tokim yu.|If I had known, I could have told you.
+895|Rot i pas pinis.|The road has been closed.
+896|Gavman i tokaut olsem bai i wokim nupela bris long provins.|The government has announced that it will build a new bridge in the province.
+897|Memba i tok wok bai stat long mun Jun.|The member says work will start in June.
+898|Tasol sampela pipel i askim, mani i stap we?|But some people are asking, where is the money?
+899|Em i tru. Dispela hevi i mas pinis.|That is true. This problem must end.
+900|Ol lapun i save tok bokis.|The old people use coded speech.
+901|Tok piksa i mekim stori i gutpela moa.|Imagery makes a story better.
+902|Em i tok pilai tasol.|He is only joking.
+903|Dispela em i tok hait, no ken tokim narapela.|This is a secret, don't tell anyone else.
+904|Bos i tok gris long mi, tasol bihain em i givim wok long narapela man.|The boss flattered me, but then he gave the job to another man.
+905|Em i mauswara tasol. No ken bel hat.|It was just empty talk. Don't be angry.
+906|Stap bel isi tasol.|Just stay calm.
+907|Mi bel hevi, long wanem em i dai pinis.|I'm sad because he has died.
+908|Dispela pikinini i het strong.|This child is stubborn.
+909|Ating yumi ken toktok bihain.|Perhaps we can talk later.
+910|Mi sori tru long yu.|I'm very sorry for you.
+911|Mi bel gut nau.|I'm content now.
+912|Em i bel nogut long tok bilong mi.|He is upset by what I said.
+913|Ol i bel kaskas long mani bilong en.|They are jealous of his money.
+914|Stilman i tanim bel na givim bek mani.|The thief had a change of heart and gave back the money.
+915|Tok bilong lida i kirapim bel bilong ol.|The leader's words stirred them up.
+916|Bel i kirap taim mi harim singsing.|I feel stirred when I hear the singing.
+917|Dispela man i givim bel long meri.|This man made the woman pregnant.
+918|Mi gat tupela tingting long dispela wok.|I'm in two minds about this job.
+919|Bihain long toktok em i kisim bel isi.|After the talk he found peace.
+920|Em i tok win tasol, i no tru.|It's only a rumour, it's not true.
+921|No ken tok baksait long wanwok.|Don't gossip about your workmate.
+922|Ol i tok bilas long em.|They mocked him.
+923|Em i spak na tok nogut.|He got drunk and swore.
+924|Mama i tok kros long mi.|Mother scolded me.
+925|Em i tok giaman long polis.|He lied to the police.
+926|Tok tru, yu kisim mani?|Tell the truth, did you take the money?
+927|Mi laik tok stret long yu.|I want to speak plainly to you.
+928|Tok isi, bebi i slip.|Speak softly, the baby is asleep.
+929|Dokta i givim tok lukaut long malaria.|The doctor gave a warning about malaria.
+930|Mi tok sori long yu.|I apologise to you.
+931|Husat inap tanim tok?|Who can interpret?
+932|As bilong tok em i graun.|The point of the discussion is land.
+933|Olgeta i wanbel, na tok i dai.|Everyone agreed, and the matter was closed.
+934|Dispela mangi i bikhet.|This boy is disobedient.
+935|Em i bikmaus na i no save harim narapela.|He is loud and doesn't listen to others.
+936|No ken hambak long rot.|Don't fool about on the road.
+937|Lesman i slip long haus.|The lazy man sleeps at home.
+938|Mi man nating, mi no gat mani.|I'm a nobody, I have no money.
+939|Em i man bilong toktok, i no man bilong wok.|He is a talker, not a hard worker.
+940|Papa i strongnek, em i no senisim tingting.|Father is stiff-necked, he doesn't change his mind.
+941|Em i jeles long brata bilong en.|He is jealous of his brother.
+942|Mi mangal long kar bilong yu.|I long for your car.
+943|Mama i gat pasin isi.|Mother has gentle ways.
+944|Em i ting em i save tumas.|He thinks he knows everything.
+945|Mi sa wok lo taun.|I work in town.
+946|Em haus blo mi.|That's my house.
+947|Mipla go nau.|We're going now.
+948|Yupla go we?|Where are you all going?
+949|Disla kar i bagarap.|This car is broken.
+950|Wanpla man i kam.|A man came.
+951|Em i tok osem.|He said it like that.
+952|Em tasol, tenkyu.|That's all, thank you.
+953|Olaman, pis i bikpela!|Wow, the fish is big!
+954|Yu bilong Lae, laka?|You're from Lae, right?
+955|Dispela man ya i tisa.|This man here is a teacher.
+956|No wari, mi ken wet.|No worries, I can wait.
+957|Sori tru, mi let.|Very sorry, I'm late.
+958|Larim i stap, bai mi stretim.|Leave it alone, I'll fix it.
+959|Maski long en, yumi go.|Never mind about it, let's go.
+960|Sapos yu no inap kam, i orait.|If you can't come, it's fine.
+961|I no samting, em i liklik kat.|It's nothing, it's a small cut.
+962|Ol i raun nambaut.|They are wandering here and there.
+963|Traipela pik i kam!|A huge pig is coming!
+964|Givim mi liklik tasol.|Give me only a little.
+965|Ol i stilim olgeta samting.|They stole everything.
+966|Em i kros nating nating.|He is angry for no reason at all.
+967|Mi save go long taun. (Mi sa go lo taun.)|I usually go to town.
+968|Bel bilong en i hat.|He is angry.
+969|Mi kam nating.|I just came, for no special reason.
+970|Yu save pinis, laka?|You already know, don't you?
+971|Harim, yu kros long mi?|Listen, are you angry with me?
+972|Nogat. Bel bilong mi i hevi liklik.|No. I'm a little sad.
+973|Bilong wanem?|Why?
+974|Tru. Ating bai mi go toktok wantaim em.|True. Perhaps I'll go and talk with him.
+975|Dispela em i antibaiotik, marasin bilong kilim ol jem.|This is an antibiotic, a medicine that kills germs.
+976|Mi laik sekim blut presa bilong yu. Em i orait long yu?|I'd like to check your blood pressure. Is that all right with you?
+977|Ambulans i bringim sikman i go long helt senta.|The ambulance took the patient to the health centre.
+978|Dispela em i bikpela hevi. Dokta i mas lukim yu nau yet.|This is an emergency. The doctor must see you right now.
+979|Dokta i testim blut bilong painimaut as bilong sik.|The doctor tested the blood to find out the cause of the illness.
+980|Mi hat long pulim win, na bros bilong mi i pen.|I have trouble breathing, and my chest hurts.
+981|Skin i kol, na bodi i pen.|I have chills, and my body aches.
+982|Askim wokman bilong haus sik.|Ask a health worker.
+983|Yu sik hamas de?|How many days have you been sick?
+984|Em i gat pen i kam na go.|She has pain that comes and goes.
+985|Pen i stap olgeta taim, o em i lus sampela taim?|Is the pain constant, or does it go away sometimes?
+986|Yu bin gat wankain sik bipo?|Have you had the same illness before?
+987|Yu gat alaji long sampela marasin?|Do you have an allergy to any medicine?
+988|Yu hamas kilo nau?|What do you weigh now?
+989|Tupela wik nau em i no laik kaikai.|For two weeks he has had no appetite.
+990|Em i slip nogut long nait.|She sleeps badly at night.
+991|Yu lukim sampela senis long bodi?|Have you noticed any change in your body?
+992|Lapun i hat long pulim win.|The old man has trouble breathing.
+993|Bel i tanim, na mi laik traut.|I feel nauseous, and I want to vomit.
+994|Skin i skrap, na i gat makmak long han.|The skin itches, and there is a rash on the arm.
+995|Em i pilim kol na skin i guria.|He feels cold and is shivering.
+996|Ai i yelo liklik.|The eyes are a little yellow.
+997|Kus i gat blut. Yu mas lukim dokta.|There is blood when you cough. You must see a doctor.
+998|Pispis i pen inap long tripela de.|It has hurt to urinate for three days.
+999|Blut i ron yet long sua.|The sore is still bleeding.
+1000|Han i dai, mi no inap pilim.|My hand is numb, I can't feel it.
+1001|Taim mi sanap, het i raun.|When I stand up, I get dizzy.
+1002|Long ples ol i kolim malaria sik hat.|In the village they call malaria sik hat.
+1003|Bebi i gat niumonia.|The baby has pneumonia.
+1004|Dokta i sekim em long kensa.|The doctor checked her for cancer.
+1005|Strok i save bagarapim toktok bilong man.|A stroke can damage a person's speech.
+1006|Papa i bin kisim hat atek.|Father had a heart attack.
+1007|Doti wara i ken bringim taifoid.|Dirty water can bring typhoid.
+1008|I gat marasin bilong helpim ol lain i gat sik AIDS.|There is medicine to help people who have AIDS.
+1009|Kaskas em i sik bilong skin.|Scabies is a skin disease.
+1010|Sik bilong tingting i no samting bilong sem.|Mental illness is nothing to be ashamed of.
+1011|Dispela sik i kalap long narapela man.|This illness spreads to other people.
+1012|Dokta i laik glasim yau bilong yu.|The doctor wants to examine your ear closely.
+1013|Eksrei i soim olsem bun i orait.|The X-ray shows that the bone is fine.
+1014|Putim bebi long skel.|Put the baby on the scales.
+1015|Nes i putim glas bilong skin hat long maus.|The nurse put the thermometer in the mouth.
+1016|Bringim buk bilong klinik.|Bring the clinic record book.
+1017|Sikman i stap long wod.|The patient is on the ward.
+1018|Yu mas slip long haus sik tude.|You need to stay in hospital today.
+1019|Kisim pas bilong dokta i go long bikpela haus sik.|Take the doctor's letter to the main hospital.
+1020|Nes i givim em oksijen.|The nurse gave him oxygen.
+1021|Tok orait bilong sikman i mas kam pastaim.|The patient's consent must come first.
+1022|Dringim marasin wantaim kaikai.|Take the medicine with food.
+1023|Nes i tok mi mas kisim tupela taim long de.|The nurse says I must take it twice a day.
+1024|Yu mas pinisim olgeta marasin.|You must finish all the medicine.
+1025|Dispela em i marasin bilong daunim pen.|This is a painkiller.
+1026|Ol pikinini i kisim sut bilong stopim sik.|The children had their vaccinations.
+1027|Yu pilim sampela hevi bilong marasin?|Do you feel any side effects?
+1028|Nes i karamapim sua.|The nurse dressed the wound.
+1029|Oltaim yusim klinpela nil.|Always use a clean needle.
+1030|Plis bihainim tok bilong dokta.|Please follow the doctor's advice.
+1031|Go long haus na malolo gut.|Go home and rest well.
+1032|Klinik bilong ol mama i op long Tunde.|The mothers' clinic is open on Tuesday.
+1033|Pen bilong karim i stat pinis.|The labour pains have started.
+1034|Susu bilong mama i gutpela long bebi.|Breast milk is good for the baby.
+1035|Nes i toktok long famili plening na kondom.|The nurse talked about family planning and condoms.
+1036|Bebi i gro gut.|The baby is growing well.
+1037|Em i wari tumas na i no inap slip.|She is very anxious and can't sleep.
+1038|Mama i bel hevi tumas bihain long em i karim pikinini.|The mother is deeply sad after giving birth.
+1039|Yu laik toktok wantaim kaunsela?|Would you like to talk with a counsellor?
+1040|Plis was gut long em tude.|Please keep a close watch on her today.
+1041|Dispela pen i stat long wanem taim?|When did this pain start?
+1042|Yu gat kus inap long hamas de?|For how many days have you had a cough?
+1043|Nau yu tokim mi: bai yu kisim marasin olsem wanem?|Now tell me: how will you take the medicine?
+1044|Gude. Wanem hevi i bringim yu long klinik?|Hello. What problem brings you to the clinic?
+1045|Dispela i stat long wanem taim?|When did this start?
+1046|Long Sande nait. Nau em i kamap nogut moa.|On Sunday night. Now it is getting worse.
+1047|Em i orait.|That's fine.
+1048|Nesenel Kot i harim keis agensim kampani.|The National Court heard the case against the company.
+1049|Ol i apil long Suprim Kot.|They appealed to the Supreme Court.
+1050|Sif Jastis i opim nupela kot haus.|The Chief Justice opened the new courthouse.
+1051|Kampani i mas bihainim oda bilong kot.|The company must obey the court order.
+1052|Klaien bilong mi i winim kot.|My client won the case.
+1053|Mi no inap promisim yu. Pastaim yumi mekim aplikesen, na jas bai skelim.|I can't promise you. First we make an application, and the judge will consider it.
+1054|No ken sutim tok long em, yu no gat witnes.|Don't accuse him, you have no witness.
+1055|Em bai sanap long kot tumora.|He will appear in court tomorrow.
+1056|Sapos yumi lus long kot, yumi ken apil.|If we lose the case, we can appeal.
+1057|Prosikiuta i kolim nem bilong witnes.|The prosecutor called the witness.
+1058|Pablik solisita i helpim ol lain i no gat mani.|The public solicitor helps people who have no money.
+1059|Klak bilong kot i lukautim ol pepa.|The court clerk looks after the documents.
+1060|Yu ken askim long man bilong tanim tok.|You can ask for an interpreter.
+1061|Man i gat kot i sanap long kot tude.|The accused appeared in court today.
+1062|Man i bringim kot i toktok pastaim.|The person bringing the case speaks first.
+1063|Lain bilong vilis kot i save gut long kastam.|The village court officials know custom well.
+1064|Em i stap long haus kalabus.|He is in jail.
+1065|Yu laik givim stetmen long polis?|Do you want to give a statement to the police?
+1066|Rekot bilong kot i soim de.|The court record shows the date.
+1067|Bringim kopi bilong pepa.|Bring a copy of the document.
+1068|Poto i soim olsem banis i bruk.|The photo shows that the fence is broken.
+1069|Polis i kisim fingapren.|The police took fingerprints.
+1070|Witnes i tok tru antap long Baibel.|The witness swore on the Bible.
+1071|Jas i ting olsem tok i no stret.|The judge thinks the statement is not right.
+1072|No ken haitim tok long loya bilong yu.|Don't conceal information from your lawyer.
+1073|Loya i askim strong long witnes.|The lawyer questioned the witness closely.
+1074|Yu lukim long ai bilong yu yet, o yu harim tasol?|Did you see it with your own eyes, or did you only hear about it?
+1075|De bilong kot em i Fonde.|The court date is Thursday.
+1076|Jas i surukim kot i go long neks mun.|The judge adjourned the case to next month.
+1077|Tripela jas bai harim keis.|Three judges will hear the case.
+1078|Jas i mas skelim evidens bilong tupela sait.|The judge must weigh the evidence of both sides.
+1079|Suprim Kot i skelim gen dispela keis.|The Supreme Court reviewed this case.
+1080|Kot i rausim sas.|The court dismissed the charge.
+1081|Injaksen i stopim wok inap long kot i harim keis.|The injunction stops the work until the court hears the case.
+1082|Kot i larim em i go long beil.|The court let him go on bail.
+1083|Em i mas peim fain.|He must pay a fine.
+1084|Yu no ken apil, long wanem taim i pinis.|You can't appeal, because the time limit has passed.
+1085|Polis i pasim keis.|The police closed the case.
+1086|Ritim olgeta kondisen pastaim.|Read all the conditions first.
+1087|Kampani i brukim kontrak.|The company breached the contract.
+1088|No ken putim nem sapos yu no klia.|Don't sign if you don't understand.
+1089|Lis bilong stua i pinis long dispela yia.|The store's lease ends this year.
+1090|Husat i gat taitol long dispela graun?|Who has the title to this land?
+1091|Ona bilong haus i stap long Lae.|The owner of the house is in Lae.
+1092|Insurens i peim bagarap bilong trak.|The insurance paid for the damage to the truck.
+1093|Lo bilong tumbuna i strong yet long hia.|Customary law is still strong here.
+1094|Kot i givim em mani bilong bekim bagarap.|The court gave her damages.
+1095|Klen i gat rait bilong yusim graun.|The clan has the right to use the land.
+1096|Polis i sasim em long stil.|The police charged him with theft.
+1097|Vailens i no pasin bilong stretim hevi.|Violence is not a way to solve a problem.
+1098|Paitim meri i brukim lo.|Violence against women breaks the law.
+1099|Lo i tambuim man long bagarapim narapela.|The law forbids a person to harm another.
+1100|Kot i givim em protekson oda.|The court gave her a protection order.
+1101|Em na ol pikinini i stap long sef haus.|She and the children are at a safe house.
+1102|Yu ken ripot long polis tude.|You can report it to the police today.
+1103|Diskriminesen long wok i no stret.|Discrimination at work is not right.
+1104|Skul em i rait bilong pikinini.|School is a child's right.
+1105|Em i tok pret long mi long fon.|He threatened me on the phone.
+1106|Yu gat rait long lukim loya.|You have the right to see a lawyer.
+1107|Witnes i tok olsem em i lukim trak.|The witness says that he saw the truck.
+1108|Dispela em i rot bilong apil.|This is how to appeal.
+1109|Sindaun. Tok bilong yu i stap namel long yumi tupela tasol.|Sit down. What you say stays between the two of us.
+1110|Tenkyu. Wanpela kampani i digim graun bilong mipela na i no askim.|Thank you. A company dug up our land and did not ask.
+1111|Yu gat pepa o witnes long dispela graun?|Do you have documents or witnesses for this land?
+1112|Mi no gat pepa. Tasol ol lapun i save gut long boda.|I have no documents. But the old people know the boundary well.
+1113|Orait. Tok bilong ol lapun i ken helpim keis bilong yu.|All right. What the old people say can help your case.
+1114|Bai kot i stopim wok bilong kampani?|Will the court stop the company's work?
+1115|Maining i bringim wok long papagraun kampani.|Mining brings work to the landowner company.
+1116|Eksploresen i no promis bilong main. Sapos wok i go het, bai yumi sindaun na toktok gen.|Exploration is not a promise of a mine. If work goes ahead, we will sit down and talk again.
+1117|Divelopa i laik wokim op pit, i no andagraun main.|The developer wants to build an open pit, not an underground mine.
+1118|Gude olgeta. Mipela i laik dril long tripela hap long neks mun.|Hello everyone. We want to drill in three places next month.
+1119|Sempel i soim ston i gat gol.|The sample shows gold ore.
+1120|Teiling i stap long dem.|The tailings are in the dam.
+1121|Ol i laik pasim main long narapela yia.|They want to close the mine in another year.
+1122|Opereta i statim eksaveta.|The operator started the excavator.
+1123|Loda i pulimapim damp trak.|The loader fills the dump truck.
+1124|Ston i go long prosesing plent.|The rock goes to the processing plant.
+1125|Stop long geit na soim kad.|Stop at the gate and show your card.
+1126|Fiul bilong pawa stesin i sot.|Fuel for the power station is short.
+1127|Leb i testim ol sempel.|The laboratory tests the samples.
+1128|Sif bilong nait i stat long sikis klok.|The night shift starts at six o'clock.
+1129|Askim supavaisa bilong yu.|Ask your supervisor.
+1130|Kontrakta i kisim tenpela nupela wokman.|The contractor hired ten new workers.
+1131|Enjinia i sekim dem.|The engineer checked the dam.
+1132|Jiolojis i makim ples bilong dril.|The geologist marked the place to drill.
+1133|Sefti i namba wan samting.|Safety is the most important thing.
+1134|Putim helmet, but, glav na sefti glas.|Put on your helmet, boots, gloves and safety glasses.
+1135|Lukim sain bilong lukaut.|Look at the warning sign.
+1136|Ripotim aksiden wantu.|Report an accident at once.
+1137|Sapos paia i kamap, go long ples bung.|If a fire breaks out, go to the assembly point.
+1138|Ol i yusim dainamait long brukim ston.|They use explosives to break the rock.
+1139|Husat i save long fes eid?|Who knows first aid?
+1140|Dispela wok i gat bikpela risk.|This job has a big risk.
+1141|Stopim masin pastaim, bihain klinim.|Stop the machine first, then clean it.
+1142|Bihain long ren wara i senis kala.|After the rain the river changes colour.
+1143|Das bilong rot i go long ol haus.|Dust from the road gets into the houses.
+1144|Nois bilong masin i no pinis long nait.|The noise of the machines doesn't stop at night.
+1145|Kemikal i no ken go long wara.|Chemicals must not go into the river.
+1146|Sainait em i posin.|Cyanide is a poison.
+1147|Ol i save testim wara long olgeta mun.|They test the water every month.
+1148|Ol pis i dai long wara.|The fish are dying in the river.
+1149|Kampani i mas planim diwai gen.|The company must replant trees.
+1150|Taim main i pinis, ol i mas stretim graun bek.|When the mine ends, they must restore the land.
+1151|Envairomen ripot i stap long opis.|The environment report is at the office.
+1152|Olgeta sait i sainim memorendam.|All sides signed the memorandum of agreement.
+1153|Ol papagraun i gat ekwiti long projek.|The landowners have equity in the project.
+1154|Dispela yia kampani i no mekim profit.|This year the company made no profit.
+1155|Kos bilong fiul i go antap.|The cost of fuel is rising.
+1156|Mani i stap long trast fan.|The money is in the trust fund.
+1157|Husat i lukautim akaun?|Who looks after the account?
+1158|Wanpela saveman i mas sekim akaun.|An expert must audit the accounts.
+1159|Klen i kisim mani bilong yusim graun.|The clan received payment for land use.
+1160|Prais bilong gol i go daun.|The gold price is falling.
+1161|Eksploresen laisens bilong ol i pinis.|Their exploration licence has expired.
+1162|Wok kontrak bilong mi i tupela yia.|My work contract is for two years.
+1163|Opisa bilong komuniti i kam long Mande.|The community liaison officer comes on Monday.
+1164|Sapos yu gat komplen, raitim long hia.|If you have a complaint, write it here.
+1165|Kampani i mas harim krai bilong ol.|The company must hear their grievances.
+1166|Ol i laik surukim ples i go antap long maunten.|They want to relocate the village up the mountain.
+1167|Nupela hauslain i gat wara saplai.|The new settlement has a water supply.
+1168|Lis bilong ol papagraun i no stret yet.|The landowner list is not right yet.
+1169|Stadi long sindaun bilong ol i kisim wanpela yia.|The social impact study took one year.
+1170|Ol lain klostu long main i laik save moa.|The communities near the mine want to know more.
+1171|Kontrak i tok long wok bilong ol asples.|The contract covers jobs for local people.
+1172|Yu mas kisim tok orait pastaim.|You must get consent first.
+1173|Putim helmet, nogut ston i pundaun long yu.|Wear a helmet, in case a rock falls on you.
+1174|Rot i stap long plen yet.|The road is still only a plan.
+1175|Ol papagraun i gat faipela pesen bilong projek.|The landowners have five percent of the project.
+1176|Paslain long wok i stat, yumi mas toktok.|Before work starts, we must talk.
+1177|Dril bai go daun hamas mita?|How many metres down will the drill go?
+1178|Samting olsem tu handet mita. Bihain mipela bai pasim hul gen.|About two hundred metres. Afterwards we will close the hole again.
+1179|Long dispela hap i gat matmat. Yupela i no ken wok klostu.|There is a cemetery in this area. You must not work near it.
+1180|Tenkyu long tokim mipela. Plis soim mipela boda, na mipela bai makim long mep.|Thank you for telling us. Please show us the boundary, and we will mark it on the map.
+1181|Na sapos yupela i painim gol?|And if you find gold?
+1182|Gutpela. Planti taim ol NGO i kam, raitim nem, na i no kam bek.|Good. Often NGOs come, write down names, and don't come back.
+1183|Fasiliteta i statim woksop.|The facilitator started the workshop.
+1184|Mipela i gat trening long Trinde.|We have training on Wednesday.
+1185|Patna bilong mipela i givim sapot.|Our partner gives support.
+1186|Dona i givim fan long projek.|The donor gave funding to the project.
+1187|Orait, bai yumi putim dispela namba wan long akson plen.|All right, let's put this first in the action plan.
+1188|Tripela volantia i helpim mipela.|Three volunteers helped us.
+1189|Yumi mas harim nid bilong ol lain i gat disabiliti.|We must listen to the needs of people with disabilities.
+1190|Bai yumi plenim wok wantaim.|Let's plan the work together.
+1191|Dona i laikim propousel bilong mipela.|The donor likes our proposal.
+1192|Stiakomiti i bung long olgeta mun.|The steering committee meets every month.
+1193|Husat bai sekim wok long ples?|Who will monitor the work in the village?
+1194|Bihain long wanpela yia mipela bai skelim wok.|After one year we will evaluate the work.
+1195|Ripot bilong projek i go long dona.|The project report goes to the donor.
+1196|Las de bilong salim pepa em i Fraide.|The deadline for sending the papers is Friday.
+1197|Lukautim ol risit gut.|Keep the receipts carefully.
+1198|Trening i givim ol nupela skil.|The training gives them new skills.
+1199|Fan i pinis, tasol wok i go het.|The funding has ended, but the work continues.
+1200|Mipela i laikim senis i stap longtaim.|We want lasting change.
+1201|Wanpela lapun i opim toktok.|An old man started the discussion.
+1202|Long grup toktok ol i ken askim planti samting.|In the group discussion they can ask many things.
+1203|Bihain long kaikai i gat taim bilong stori.|After the meal there is a storytelling session.
+1204|Plis raitim tingting bilong yupela long pepa.|Please write down your ideas on the paper.
+1205|Givim sans long ol yangpela tu.|Give the young people a chance too.
+1206|Meri na man i mas pasim tok wantaim.|Women and men must decide together.
+1207|Yumi soim rispek long tok bilong narapela.|We show respect for what others say.
+1208|Bai yumi sindaun raun.|Let's sit in a circle.
+1209|Gutpela fasiliteta i luksave long olgeta.|A good facilitator acknowledges everyone.
+1210|Piksa pepa i helpim ol lain i no save rit.|The poster helps people who can't read.
+1211|Ol i digim hul wara klostu long skul.|They dug a well near the school.
+1212|Komuniti i wokim sikispela nupela toilet.|The community built six new toilets.
+1213|Klinpela pasin i daunim sik.|Hygiene reduces illness.
+1214|Projek i givim sid long ol fama.|The project gives seeds to the farmers.
+1215|Prais bilong kako i gutpela nau.|The price of cocoa is good now.
+1216|Em i statim liklik bisnis.|She started a small business.
+1217|Ol mama i save sevim mani long grup.|The mothers save money in a group.
+1218|Mi laik kisim lon long benk.|I want to get a loan from the bank.
+1219|Maket bilong ol mama i gat nupela ruf.|The women's market has a new roof.
+1220|Ol pikinini i mas kisim kaikai i gat strong.|Children must get nutritious food.
+1221|Klaimet senis i bringim moa saiklon.|Climate change brings more cyclones.
+1222|Ples i mas redi long birua.|The village must be prepared for disaster.
+1223|Toksave hariap i ken helpim planti laip.|An early warning can save many lives.
+1224|Redkros i bringim tent na tapolin.|The Red Cross brought tents and tarpaulins.
+1225|Ol volantia i skelim kaikai.|The volunteers shared out the food.
+1226|Plis raitim nem bilong olgeta famili.|Please register the names of all the families.
+1227|Ol lain i lusim ples i nidim blanket.|The displaced people need blankets.
+1228|Skul i kamap ples bilong hait.|The school became a shelter.
+1229|Ol i go painim ol lain i lus.|They went to search for the missing people.
+1230|Yunaited Nesen i salim balus wantaim kago.|The United Nations sent a plane with supplies.
+1231|Trening i toktok long jenda na inklusen.|The training covers gender and inclusion.
+1232|Meri na man i gat wankain rait.|Women and men have equal rights.
+1233|Ol i makim em olsem meri lida.|They chose her as a woman leader.
+1234|Ol lain i gat disabiliti i mas stap long komiti.|People with disabilities must be on the committee.
+1235|Olgeta wokman i mas save long lukautim pikinini.|Every worker must know about child protection.
+1236|Yu ken kisim kaunselin long hia.|You can get counselling here.
+1237|Ringim helpim lain sapos yu pret.|Call the helpline if you are afraid.
+1238|Mipela bai haitim nem bilong yu.|We will keep your name private.
+1239|Bikpela samting em olsem yu stap sef.|The important thing is that you are safe.
+1240|Bai yumi toktok pastaim long ol hevi.|Let's talk first about the problems.
+1241|Wanem samting i hatwok tru long yupela?|What is really hard for you?
+1242|Wanwan i ken tokaut.|Each person can speak up.
+1243|Mipela i no inap promisim mani.|We cannot promise money.
+1244|Welkam long woksop. Tude mi no kam bilong skulim yupela. Mi kam bilong harim yupela.|Welcome to the workshop. Today I haven't come to teach you. I've come to listen to you.
+1245|Mi harim. Wanem samting i hatwok tru long yupela nau?|I hear you. What is really hard for you now?
+1246|Wara. Ol meri i save wokabaut tupela aua long kisim wara.|Water. The women walk two hours to get water.
+1247|Husat i save pasim tok long ol samting bilong wara?|Who makes the decisions about water?
+1248|Ol man tasol. Mipela ol meri i no gat sia long komiti.|Only the men. We women have no seat on the committee.
+1249|Mi orait.|I am all right.
+1250|Yu orait?|Are you all right?
+1251|Nem bilong mi Kathy.|My name is Kathy. (of)
+1252|Mi bilong Australia.|I am from Australia. (from)
+1253|Nem bilong em Mike.|His name is Mike. (of)
+1254|Yumi orait.|We are all right. (you too)
+1255|Mipela i sik.|We are sick. (not you)
+1256|Yupela orait?|Are you all well?
+1257|Gutpela moning!|Good morning!
+1258|Tupela bebi.|Two babies.
+1259|Bikpela ples.|A big village.
+1260|Wok bilong mi long Madang.|My work in Madang.
+1261|Ol i gat planti pik.|They have lots of pigs.
+1262|Pik i slip.|The pig is asleep.
+1263|Mi no tisa.|I am not a teacher.
+1264|Em i no kam.|He didn't come.
+1265|Ol i no slip.|They are not asleep.
+1266|Yu laik kaikai?|Do you want to eat?
+1267|Em i laik go long Lae.|She wants to go to Lae.
+1268|Yu bilong wanem ples?|Which village are you from?
+1269|Husat i kam?|Who came?
+1270|Mi orait. Na yu?|I'm all right. And you?
+1271|Kathy na Mike.|Kathy and Mike.
+1272|Mi orait na em orait.|I'm all right and he is all right.
+1273|Tripela popo.|Three papayas.
+1274|Wanpela man i kam.|One man came.
+1275|Bikpela maket.|A big market.
+1276|I gat tupela stua.|There are two stores.
+1277|I gat buai long maket.|There is betel nut at the market.
+1278|Hamas long popo?|How much is the papaya?
+1279|Hamas man i kam?|How many men came?
+1280|Yu no save? Yes, mi no save.|Don't you know? No, I don't.
+1281|Yu no gat mani? Yes, mi no gat.|Don't you have any money? No, I don't.
+1282|Em i no kam? Yes, em i no kam.|Didn't he come? No, he didn't.
+1283|I no gat kaukau.|There is no sweet potato.
+1284|I no gat mani.|There is no money.
+1285|Em i tisa, a?|She's a teacher, isn't she?
+1286|Yu kam o nogat?|Are you coming or not?
+1287|Inap yu helpim mi?|Can you help me?
+1288|Inap yu tokim mi gen?|Can you tell me again?
+1289|Wara i kol.|The water is cold.
+1290|Haus i bikpela.|The house is big.
+1291|Klos i doti.|The clothes are dirty.
+1292|Gaden bilong mama i bikpela.|Mother's garden is big.
+1293|Ol i go long gaden.|They are going to the garden.
+1294|Em i kam long Madang.|He came from Madang.
+1295|Pisin i stap antap long haus.|The bird is on top of the house.
+1296|Mama i stap insait long haus.|Mother is inside the house.
+1297|Yu go we?|Where are you going?
+1298|Mi gat tupela brata. Tupela i wok long Lae.|I have two brothers. They both work in Lae.
+1299|Papa na mama i kam. Tupela i amamas.|Father and mother came. They are both happy.
+1300|Mi man bilong Australia.|I am a man from Australia.
+1301|Em i kaikai bilong Sepik.|It is food from the Sepik.
+1302|Haus bilong en i nupela.|His house is new. (his)
+1303|Mama bilong en i stap long Lae.|Her mother lives in Lae. (her)
+1304|Em i wokim haus bilong em yet.|He is building his own house. (his)
+1305|Mi bin go long maket asde.|I went to the market yesterday.
+1306|Ol i bin kam long moning.|They came in the morning.
+1307|Bai yumi go long Lae.|We will go to Lae.
+1308|Em bai kam long apinun.|He will come in the afternoon.
+1309|Em i go pinis.|He has already gone.
+1310|Ol i kam pinis.|They have arrived.
+1311|Mi no kaikai yet.|I haven't eaten yet.
+1312|Ol i no go yet.|They haven't gone yet.
+1313|Em i krai nau.|She has started to cry.
+1314|Ol i wok nau.|They have started to work.
+1315|Slip pastaim, bai yu wok.|Sleep first, then you'll work.
+1316|Kam pastaim, bai yumi toktok.|Come first, then we'll talk.
+1317|Mi lukim haus.|I see the house.
+1318|Em i opim dua.|She opened the door.
+1319|Mi helpim mama.|I am helping mother.
+1320|Em i save wok long gaden.|She usually works in the garden.
+1321|Ol i save pilai long Sarere.|They usually play on Saturday.
+1322|Mi wok long raitim pas.|I am writing a letter.
+1323|Ol i wok long pilai.|They are playing.
+1324|Pikinini i slip i stap.|The child is sleeping.
+1325|Mama i kukim rais i stap.|Mother is cooking rice.
+1326|Mi save malolo long Sande oltaim.|I always rest on Sunday.
+1327|Ren i pundaun i stap i stap.|It kept on raining for a long time.
+1328|Mi wet i stap i stap.|I waited and waited.
+1329|Em i mas i go nau.|He must go now. (with the extra little word)
+1330|Yu ken i kam insait.|You may come in. (with the extra little word)
+1331|Ol i laik i stap.|They want to stay. (with the extra little word)
+1332|Mi stap gut.|I am well.
+1333|Klos bilong mi i stap klin.|My clothes are clean. (for now)
+1334|Meri bilong mi i stap bos.|My wife is in charge at the moment.
+1335|Mekanik i stretim kar.|The mechanic fixed the car.
+1336|Dua i op.|The door is open.
+1337|Sia i bruk.|The chair broke.
+1338|Karim kago i go.|Take the cargo away.
+1339|Kisim wara i kam.|Bring the water.
+1340|Tanim long han sut.|Turn right.
+1341|Haus sik i stap long han sut.|The hospital is on the right.
+1342|Traim kisim tiket.|Try to get a ticket.
+1343|Traim stretim kar.|Try to fix the car.
+1344|Kar i bagarap gen.|The car has broken down again.
+1345|Yu mas kisim marasin.|You must take medicine.
+1346|Em i inap kaikai.|She is able to eat.
+1347|Mi no inap slip.|I can't sleep.
+1348|Bel bilong en i pen.|Her stomach hurts.
+1349|Lek bilong pikinini i pen.|The child's leg hurts.
+1350|Sapos yu sik, go long haus sik.|If you are sick, go to the hospital.
+1351|Sapos ren i pundaun, bai mi stap long haus.|If it rains, I will stay at home.
+1352|Nogut yu dring dispela wara.|You had better not drink this water.
+1353|Maski long wari.|Don't bother worrying.
+1354|Nogut yu wok tude.|You had better not work today.
+1355|Yu ken sindaun hia.|You may sit here.
+1356|Yu inap karim dispela?|Are you able to carry this?
+1357|Taim em i kam, mi slip.|When he came, I was asleep.
+1358|Taim ren i pundaun, mipela i stap insait.|When it rained, we stayed inside.
+1359|Mi sik, olsem na mi no kam.|I was sick, so I didn't come.
+1360|Mi laik go, tasol mi no gat mani.|I want to go, but I have no money.
+1361|Ol i tok olsem rot i bagarap.|They said that the road is ruined.
+1362|Papa i tok olsem yu mas kam.|Father said that you must come.
+1363|Mi kam bilong lukim yu.|I came to see you.
+1364|Em i gat naip bilong katim gras.|He has a knife for cutting grass.
+1365|Ol i kirap na singaut.|They began to shout.
+1366|Pikinini i kirap na krai.|The child began to cry.
+1367|Asde mi go long maket. Mi baim kumu.|Yesterday I went to the market. I bought greens.
+1368|Asde em i kam. Em i kaikai wantaim mipela.|Yesterday he came. He ate with us.
+1369|Mi ting olsem em i tru.|I think that it is true.
+1370|Mi ting olsem yu rong.|I think that you are wrong.
+1371|Em i amamas, long wanem pikinini i kam bek.|She is happy, because the child came back.
+1372|Haus bilong yu i bikpela moa long haus bilong mi.|Your house is bigger than my house.
+1373|Maski ren i pundaun, bai mi go.|Even if it rains, I will go.
+1374|Maski em i dia, mi laik baim.|Even though it is expensive, I want to buy it.
+1375|Sapos yu redi, orait yumi go.|If you are ready, then let's go.
+1376|Sapos yu laik, orait bai mi helpim yu.|If you like, then I will help you.
+1377|Mi hangre, long wanem mi no kaikai yet.|I'm hungry, because I haven't eaten yet.
+1378|Mi les, long wanem mi wok long nait.|I'm tired, because I worked at night.
+1379|Meri i toktok em i lida.|The woman who is speaking is the leader.
+1380|Man i kam asde em i loya.|The man who came yesterday is a lawyer.
+1381|Dispela em i ples we mi stap bipo.|This is the village where I used to live.
+1382|Mi save long hap we ol i bung.|I know the place where they meet.
+1383|Mitupela i kam wantaim.|The two of us came together (not you).
+1384|Yutupela i stap we?|Where are you two?
+1385|Wet inap long mi kam bek.|Wait until I come back.
+1386|Stap hia inap long tumora.|Stay here until tomorrow.
+1387|Em yet i tokim mi.|He told me himself.
+1388|Yu yet i tok olsem.|You said so yourself.
+1389|Mi kam bilong toktok wantaim yu.|I came to talk with you.
+1390|Ol i bung bilong painim rot.|They met to find a way.
+1391|Ol i stilim kar.|The car was stolen.
+1392|Ol i makim nupela memba.|A new member was chosen.
+1393|Sapos mi bin save, mi inap helpim yu.|If I had known, I could have helped you.
+1394|Sapos ol i bin kam, mi inap lukim ol.|If they had come, I could have seen them.
+1395|Minista i tok olsem rot bai op.|The minister says that the road will open.
+1396|Gavman i tokaut olsem skul bai op long Mande.|The government announced that school will open on Monday.
+1397|Ripot i soim olsem prais i go antap.|The report shows that prices are going up.
+1398|Dispela wok i soim olsem ol i save.|This work shows that they know how.
+1399|Sapos mi gat mani, mi inap baim.|If I had money, I could buy it.
+1400|Sapos yu askim, mi inap helpim yu.|If you had asked, I could have helped you.
+1401|Haus i bagarap pinis.|The house has been ruined.
+1402|Stua i op pinis.|The store has been opened.
+1403|Mi save go long taun.|I usually go to town. (You may hear: sa)
+1404|Em i stap long haus.|He is at home. (You may hear: lo)
+1405|Haus bilong mi.|My house. (You may hear: blo)
+1406|Bel bilong mi i hevi.|I am sad.
+1407|Bel bilong mi i isi.|I feel calm.
+1408|Ating em i no save.|Perhaps he doesn't know.
+1409|Ating bai ren i pundaun.|Perhaps it will rain.
+1410|Em i tok tru.|He is telling the truth.
+1411|Dispela em i tok hait.|This is a secret.
+1412|Em i krai nating.|She is crying for no reason.
+1413|Mi askim nating.|I was just asking.
+1414|Em i gutpela stori, laka?|It's a good story, isn't it?
+1415|Yumi go nau, laka?|Let's go now, shall we?
+1416|Kus i stat long wanem taim?|When did the cough start?
+1417|Yu kisim marasin long wanem taim?|When did you take the medicine?
+1418|Mi gat pen inap long tripela de.|I have had pain for three days.
+1419|Em i sik inap long wanpela wik.|She has been sick for a week.
+1420|Dispela em i marasin bilong kus.|This is a medicine for coughs.
+1421|Klinik em i haus bilong helpim ol sikman.|A clinic is a house for helping patients.
+1422|Plis, tokim mi gen.|Please tell me again.
+1423|Bai yu kisim marasin olsem wanem?|How will you take the medicine?
+1424|Em i gat rait long toktok.|He has the right to speak.
+1425|Yu gat rait long askim.|You have the right to ask.
+1426|Em i tok olsem em i no stilim.|He says that he didn't steal it.
+1427|Polis i tok olsem em i ronowe.|The police say that he ran away.
+1428|Yumi mas bihainim lo.|We must obey the law.
+1429|Em i no bihainim oda.|He did not obey the order.
+1430|Dispela em i rot bilong painim loya.|This is how to find a lawyer.
+1431|Toktok em i rot bilong stretim hevi.|Talking is the way to settle a problem.
+1432|Kisim ambrela, nogut ren i pundaun.|Take an umbrella, in case it rains.
+1433|Wokabaut isi, nogut yu pundaun.|Walk slowly, in case you fall.
+1434|Nupela skul i stap long plen yet.|The new school is still only a plan.
+1435|Dispela wok i stap long plen yet.|This work is still only a plan.
+1436|Gavman i gat tenpela pesen bilong projek.|The government has ten percent of the project.
+1437|Em i kisim tupela pesen bilong mani.|He gets two percent of the money.
+1438|Paslain long yu go insait, putim helmet.|Before you go in, put on a helmet.
+1439|Paslain long yu kaikai, wasim han.|Before you eat, wash your hands.
+1440|Bai yumi malolo liklik.|Let's rest a little.
+1441|Bai yumi stat nau.|Let's start now.
+1442|Wanem samting i gutpela long dispela ples?|What is good about this place?
+1443|Wanem samting yupela i laikim?|What would you like?
+1444|Wanwan i ken askim.|Each person can ask.
+1445|Givim buk long wanwan man.|Give a book to each person.
+1446|Mi no inap promisim yu.|I cannot promise you.
+1447|Mipela i no inap mekim olgeta samting.|We cannot do everything.
+1448|Nem bilong mi Kathy.|My name is Kathy.
+1449|Nem bilong mi Kapul.|My name is Kapul.
+1450|Nem bilong em wanem?|What is her name?
+1451|Nem bilong ol wanem?|What are their names?
+1452|Gude, yu orait?|Hello, are you all right?

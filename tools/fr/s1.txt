@@ -1,0 +1,510 @@
+#Gude! Yu orait?
+Bonjour ! Ça va ?
+Ça va, merci.
+Comment t'appelles-tu ?
+Je m'appelle Kathy. Et toi ?
+Moi, c'est Mike.
+Il s'appelle Mike.
+Ils s'appellent Kathy et Mike.
+Comment s'appelle le kangourou arboricole ?
+À bientôt, Mike !
+Bonjour ! Vous allez bien ?
+Nous allons bien. Tu es malade ?
+Oui, je suis vraiment malade.
+Je suis vraiment désolé !
+Non, ça va.
+Nous allons bien, toi et moi.
+Bonjour, Mike !
+Bon après-midi, Kathy !
+Ton nom, s'il te plaît ?
+C'est un joli nom !
+Au revoir, Mike. Bonne nuit !
+#Mi wok long ples.
+Je travaille au village.
+Je suis un homme d'Australie.
+Une femme et deux bébés.
+Mon nouvel ami.
+Tu es mon wantok.
+Un grand village !
+Les gens de Lae.
+Des gens bien !
+Je suis malade aujourd'hui.
+Nous avons beaucoup de cochons !
+Elle est professeure.
+Mike est à la maison.
+Le chien mange.
+Kathy est venue aujourd'hui.
+Ils vont à Lae.
+Il travaille ici.
+Tous les enfants dorment, mais moi, je pars.
+Le charpentier travaille sur la maison.
+Le policier et l'avocat sont venus.
+Le cuisinier a beaucoup de nourriture.
+Le pasteur est au village.
+L'infirmière et le médecin travaillent à Lae.
+Le mécanicien ne travaille pas aujourd'hui.
+Je suis étudiant, pas professeur.
+L'agent agricole va au village.
+L'agriculteur a des cochons.
+L'homme d'affaires a deux maisons.
+L'ouvrier dort.
+L'employé est là, mais le patron n'est pas venu.
+#Kantri bilong mi
+Mon pays est la Papouasie-Nouvelle-Guinée.
+Lae se trouve dans la province de Morobe.
+Port Moresby est une grande ville.
+Goroka est une ville des Hautes-Terres.
+Mon village est dans le Sepik.
+Je veux aller à Madang.
+La Nouvelle-Irlande et la Nouvelle-Bretagne sont des îles.
+Mon wantok habite à Bougainville.
+Je viens d'Australie.
+Il travaille en Amérique.
+Mon professeur vient de Chine.
+Tu veux aller en Indonésie ou aux Fidji ?
+Ils habitent en Nouvelle-Zélande.
+Je connais le Vanuatu, mais je ne connais pas les Îles Salomon.
+Parlons en tok pisin.
+Ils ne connaissent pas l'anglais.
+Quelle langue locale connais-tu ?
+Il a dit non.
+Qui est venu ? Deux femmes.
+Où est ta maison ?
+Combien d'enfants as-tu ?
+Quand es-tu venu à Lae ?
+Comment se passe ton travail ?
+Pourquoi n'es-tu pas venu ?
+Je lui ai demandé, mais il n'a pas répondu.
+Dis-moi ton nom.
+Lève-toi et regarde !
+Donne-moi à manger, s'il te plaît.
+Ils font une nouvelle maison.
+Viens, assieds-toi !
+La maison est ouverte.
+Bienvenue dans notre village !
+Je suis content de te rencontrer.
+Bonjour, Mike ! Tu vas bien ?
+Nous nous sommes serré la main, lui et moi.
+Toi et moi, nous sommes wantoks.
+D'où venez-vous, tous les deux ?
+Moi aussi, je suis professeur.
+#Sapos yu laik, mi wok
+Si tu veux, je travaillerai avec toi.
+J'aime ce village.
+Je suis malade, je ne peux pas travailler.
+J'ai faim, je veux manger.
+J'ai très soif.
+Je suis fatigué du travail.
+Aujourd'hui, je suis libre.
+Le bébé pleure.
+Je me sens bien.
+Je m'inquiète pour toi.
+Le patron est en colère contre moi.
+Elle a peur du chien.
+Je t'aime. Tu es mon amour.
+Cette nourriture est mauvaise.
+La vieille maison est jolie.
+Un autre homme est venu.
+J'ai une petite maison.
+Des hommes sont venus aujourd'hui.
+Donne à manger à chaque enfant.
+Donne-moi encore à manger, s'il te plaît.
+La maison est trop grande.
+Je vais souvent à Lae.
+Les deux maisons sont pareilles, mais les deux hommes sont différents.
+Le bébé pleure sans raison.
+Redis-le-moi.
+Ce garçon regarde le chien.
+Mon compagnon travaille à Madang.
+Le chef parle avec sa femme.
+Mon clan vient du Sepik.
+Je suis Kapul.
+Je m'appelle Kathy. Je viens d'Australie.
+Nous allons bien (toi et moi). Nous sommes malades (pas toi).
+Deux grands villages.
+Je travaille à Lae.
+Elle est professeure. Ils viennent. Je suis professeur.
+Il n'est pas venu. Je ne suis pas professeur.
+Je veux y aller.
+Ils s'appellent Kathy et Mike. Et toi ?
+Je suis Kapul. Tu es Mike.
+Ça va, merci. Et toi ?
+Ça va. Comment t'appelles-tu ?
+Je m'appelle Mike.
+Et comment s'appelle le kangourou arboricole ?
+Il s'appelle Kapul !
+#Em i salim popo
+Elle vend des papayes au marché.
+Un tas coûte cinq kinas.
+La banane coûte cinquante toeas.
+J'ai acheté un tas de patates douces.
+Je ne veux pas de noix de bétel.
+Il y a beaucoup de légumes verts au marché.
+J'ai de l'argent, mais le magasin n'est pas ouvert.
+J'ai une maison et trois enfants.
+Quatre hommes et cinq femmes sont venus.
+Elle a acheté six papayes.
+Sept et trois font dix.
+Huit enfants sont partis, et neuf sont restés.
+Ceci coûte cent kinas.
+Mille personnes sont venues.
+Quel est le numéro de ta maison ?
+C'est la meilleure professeure.
+J'aime les bananes et l'ananas.
+La femme vend des noix de coco.
+Donne-moi un coco vert, s'il te plaît.
+Les mangues sont très sucrées.
+Cette orange n'est pas mûre.
+La pastèque est trop grosse.
+Les gens des Hautes-Terres mangent le fruit rouge du pandanus.
+J'ai acheté un tas de noix de galip.
+J'ai acheté du taro, des ignames et des petites ignames sucrées.
+Les gens du Sepik mangent du sagou.
+Cette femme vend du manioc et du maïs.
+J'aime les haricots et les cacahuètes.
+Tu as de l'aibika ou des pousses de pitpit ?
+Cette citrouille est très grosse.
+Combien coûtent les tomates et les oignons ?
+Je n'aime pas le concombre.
+Le chou est frais et bon.
+Tu as du gingembre ?
+Je veux acheter du riz et du pain.
+Le magasin a de la farine.
+Il y a de la viande avec le riz ?
+Je ne mange pas de viande, je mange seulement du poisson.
+Beaucoup de gens mangent du riz et du poisson en conserve.
+La poule a deux œufs.
+L'agriculteur a des moutons et des vaches.
+J'aime les crevettes, mais je n'aime pas le crabe.
+Donne-moi de l'eau, s'il te plaît.
+Tu veux du thé ou du café ?
+Mets du lait et du sucre dans le café.
+Il ne boit pas de bière.
+Mets du sel sur la nourriture.
+Ce cochon a beaucoup de graisse.
+Je veux acheter de l'huile.
+Mets du beurre sur le pain.
+Le prix est trop élevé.
+J'ai un bon salaire.
+Je n'aime pas les dettes.
+Pèse les patates douces, s'il te plaît.
+Compte ton argent.
+Donne-moi un sac de riz.
+Mets les légumes verts dans un panier ou un bilum.
+J'ai acheté une bouteille d'huile et deux boîtes de poisson.
+Ce mumu est délicieux !
+Le bilum est plein de patates douces.
+J'ai bien mangé (mon ventre est plein).
+Ce poisson pue.
+Ils mâchent la noix de bétel avec du poivre et de la chaux.
+Il fume du tabac cultivé à la maison.
+Trois bananes.
+Combien coûtent les patates douces ?
+Tu ne veux pas de café ? Non, je n'en veux pas.
+Personne n'est venu.
+Tu veux du café, hein ?
+Pourriez-vous me donner de l'eau ?
+La maison est grande. L'eau est froide. Les vêtements sont sales.
+Bonjour ! Combien coûtent les patates douces ?
+Et la papaye ?
+La papaye coûte deux kinas.
+D'accord, je veux acheter un tas de patates douces et deux papayes.
+Ça fait neuf kinas en tout.
+#Papa i stap insait
+Papa est dans la maison.
+Maman est au jardin.
+Mon frère habite à Lae.
+Ma sœur est professeure.
+Mon grand-parent est vieux.
+Mon oncle, du côté de ma mère, m'a donné un cochon.
+Où est ta famille ?
+Mon parent par alliance habite à Lae.
+Le kangourou arboricole est sur la maison.
+Ma maison est près du marché.
+Les parents s'occupent des enfants.
+J'ai un fils et deux filles.
+Mon frère aîné est marié.
+Mon oncle habite à Lae, et ma tante habite au village.
+Nous sommes du même sang.
+Mon grand-père est très vieux.
+La maison a trois pièces.
+Ouvre la porte et ferme la fenêtre.
+Le toit est neuf, mais le plancher est vieux.
+Monte à l'échelle.
+La clôture est près du jardin.
+Maman est dans la cuisine.
+La salle de bains est près des toilettes.
+Les hommes sont assis sous l'abri.
+La maison des hommes est très grande.
+La maison des esprits est dans le Sepik.
+J'ai dormi dans une petite case au toit d'herbe.
+La maison des ignames est pleine.
+La maison est bâtie sur des poteaux.
+Ils font des murs en bambou.
+Mets la couverture et l'oreiller sur le lit.
+La table a quatre chaises.
+Tu as une lampe ou des allumettes ?
+Cette pièce n'a pas de lumière.
+La clé est sur la table.
+Qu'est-ce qu'il y a dans la boîte ?
+Le riz est dans la casserole.
+Mets l'assiette, le bol et la tasse sur la table.
+Donne-moi une cuillère, une fourchette et un couteau.
+Papa a une nouvelle machette.
+Mets de l'eau dans le seau.
+Le balai est près de la porte.
+Le savon et la serviette sont dans la salle de bains.
+Tu vas au culte ?
+L'église est près de la plage.
+Les fleurs de l'arbre sont jolies.
+L'arbre a beaucoup de feuilles.
+L'herbe est trop haute.
+La plage a du sable et des pierres.
+Maman est assise par terre.
+La montagne a une grande forêt.
+Le chat veut manger le rat.
+Le serpent est dans l'herbe.
+Le crocodile est dans la rivière.
+Elle est assise sur un cheval.
+La tortue dort sur la plage.
+Il y a beaucoup de mouches et de fourmis sur la nourriture.
+L'oiseau de paradis est un bel oiseau.
+Le casoar est très grand, mais il ne sait pas voler.
+Le lézard est sur la clôture, et la grenouille est dans l'eau.
+Le papillon est un insecte.
+L'oiseau est là-haut.
+Maman est à l'intérieur.
+Les enfants sont dehors.
+Le marché est tout près.
+Le village est en bas.
+Ma maison est là-bas.
+Le chat dort sous la table.
+Le chien dort devant la maison.
+Le jardin est derrière la maison.
+Ma maison est entre le magasin et l'église.
+Ils sont assis au bord de la rivière.
+#Plak i gat retpela
+Le drapeau a une partie rouge et une partie noire.
+Cette maison a des murs blancs et une porte bleue.
+Quelle couleur aimes-tu ?
+J'aime les bananes jaunes, mais pas les vertes.
+Le grand homme est marié à une petite femme.
+Le gros cochon dort.
+L'homme fort pose la pierre par terre.
+Je veux boire de l'eau propre et fraîche.
+J'aime le café chaud.
+Le sol est sale.
+La maison de papa.
+J'habite à Goroka.
+Le chien est sous la maison.
+Où es-tu ?
+Mes parents sont vieux. Tous les deux habitent au village.
+C'est un cochon du village.
+Sa maison est neuve. Cette maison est à lui.
+Mon père et ma mère sont au village. J'habite à Lae.
+J'en ai trois : deux filles et un garçon.
+Ta maison est près du marché ?
+Non, elle est un peu loin.
+#Mi bin go long taun asde.
+Je suis allé en ville hier.
+À quelle heure es-tu venu ?
+Je viendrai demain.
+Il commence à pleuvoir.
+Le matin, je vais au travail.
+Je me repose l'après-midi.
+La nuit, je dors.
+Je suis resté une semaine à Lae.
+Je suis resté deux mois au village.
+J'ai habité deux ans à Lae.
+Mange d'abord, ensuite nous partirons.
+Plus tard, j'irai au village.
+Quel jour sommes-nous ?
+Je travaille le lundi.
+Le mardi, je vais au jardin.
+Le marché est ouvert le mercredi.
+On se voit jeudi.
+Le magasin est ouvert le vendredi.
+Le samedi, nous restons à la maison.
+Le dimanche, nous allons à l'église.
+Janvier est le premier mois.
+Février est un mois court.
+Je suis venu en mars ou en avril.
+Je suis venu en mai.
+Je serai à Lae en juin et en juillet.
+Nous irons en août.
+La fête de l'Indépendance est en septembre.
+Octobre est un mois chaud.
+Je me marierai en novembre.
+Noël est en décembre.
+Quelle heure est-il ? Il est deux heures.
+J'arrive dans cinq minutes.
+J'ai travaillé huit heures.
+Le coq chante à l'aube.
+Nous mangeons à midi.
+Il est venu tard dans la nuit.
+Avant-hier, j'étais à Lae, et après-demain, j'irai à Madang.
+La semaine dernière, j'étais malade, mais la semaine prochaine, je travaillerai.
+Les vacances sont en décembre.
+Mon anniversaire est en juin.
+Avant, j'habitais au village.
+Il y a longtemps, nos ancêtres vivaient ici.
+Il vient juste d'arriver.
+Viens vite !
+Marche doucement.
+Dépêche-toi, nous sommes en retard !
+Elle dort encore.
+Il est venu tout de suite.
+Le travail a déjà commencé.
+Attends-moi !
+Le soleil est chaud aujourd'hui.
+Il y a beaucoup d'étoiles dans le ciel.
+Il y a beaucoup de nuages, et la pluie tombe.
+Un vent fort arrive.
+La nuit, il fait froid.
+Mets de la glace dans l'eau.
+Le matin, il y a du brouillard sur la montagne.
+L'arc-en-ciel est très beau.
+Tu as senti le tremblement de terre cette nuit ?
+À la saison sèche, la rivière est basse.
+À la saison des pluies, l'herbe est verte.
+Creuse la terre et plante des patates douces.
+Coupe l'herbe à la machette.
+Balaie le sol et lave les assiettes.
+Nettoie ta chambre.
+Remplis le seau d'eau.
+Maman prépare à manger.
+Aide-moi, s'il te plaît.
+Goûte cette nourriture.
+Je veux apprendre le tok pisin.
+Je cherche ma clé.
+J'attends mon ami.
+Je ne suis pas encore prêt.
+Commence le travail maintenant et termine-le demain.
+Laisse l'enfant dormir.
+Je rentre à la maison, et je reviendrai demain.
+J'ai déjà mangé.
+Il n'est pas encore venu.
+J'ai ouvert la porte. La porte est ouverte.
+Qu'est-ce que tu as fait hier ?
+Je suis allé au jardin et j'ai planté du taro.
+Et demain ?
+Demain, j'arrangerai la maison.
+Tu as mangé ?
+Non, je n'ai pas encore mangé.
+#Mi save kirap long sikis klok.
+D'habitude, je me lève à six heures.
+Elle veut se laver.
+Parfois, je cuisine du riz.
+Je me lève à six heures et je fais du feu.
+Je veux me reposer maintenant.
+Les enfants jouent dans le village.
+Tu m'entends ?
+Il écrit son nom.
+Elle travaille au jardin tous les jours.
+Il porte toujours de l'eau.
+Fais sortir le chien de la maison !
+Il a renversé de l'eau sur le sol.
+Fais bouillir les patates douces et frire le poisson.
+Suspends la serviette dehors.
+Maman coud une couverture.
+Tu sens l'odeur de la nourriture ?
+Goûte ce café.
+Lave les vêtements.
+Il porte une chemise et un pantalon.
+Maman porte une robe et un pagne.
+Mes chaussures et mes chaussettes sont sales.
+Le soleil est chaud, mets un chapeau.
+Je ne vois pas bien sans mes lunettes.
+Il fait froid, mets un pull.
+Il pleut. Tu as un parapluie ?
+Tes parures sont belles.
+Le peigne et le rasoir sont dans la salle de bains.
+Les enfants vont à l'école.
+Ma classe a beaucoup d'élèves.
+Lis ce livre.
+J'ai du papier, mais je n'ai pas de crayon.
+J'écris une lettre à ma famille.
+L'examen demande beaucoup de travail.
+Il cherche un travail payé.
+Le patron a une réunion au bureau.
+L'ordinateur et le téléphone sont sur la table.
+Cette machine est neuve.
+Qui est responsable de ce travail ?
+Je suis occupé, demande à mon collègue.
+Ils frappent les tambours à la fête.
+Elle joue de la guitare.
+J'aime la musique et la danse.
+Écoute la radio.
+Nous avons regardé un film.
+À l'école, ils jouent au football, au rugby et au basket.
+Donne-moi le ballon !
+Elle est arrivée première à la course.
+Ils jouent aux cartes le soir.
+Les enfants nagent dans la rivière.
+Il a couru et a sauté dans l'eau.
+Le dimanche, nous allons à l'église et nous prions.
+Maman lit la Bible aux enfants.
+Le prêtre prêche dans l'église.
+J'aime ce cantique.
+Dieu le Père est au ciel.
+L'Évangile est l'histoire de Jésus.
+Dieu a pitié de nous.
+Le pasteur bénit la nourriture.
+Un ange est apparu et leur a parlé.
+Il y a une croix sur l'église.
+La mission a une école et un hôpital.
+Tout le monde a dit Amen.
+Elle est en train de cuisiner.
+Ils sont en train de parler.
+Ils ont parlé pendant très longtemps.
+Il doit partir maintenant.
+Je vais bien. Elle est professeure.
+Qu'est-ce que tu fais d'habitude le matin ?
+Et ton enfant ?
+En ce moment, il se lave. Ensuite, il va à l'école à pied.
+L'après-midi, il t'aide ?
+Oui, il porte toujours de l'eau.
+#Dispela rot i go long Lae.
+Cette route va à Lae.
+Va tout droit, arrive au pont et tourne à droite.
+Le chauffeur du PMV attend au marché.
+Non, c'est tout près. Mais ta voiture est en panne.
+Oui, je veux trouver quelqu'un pour réparer la voiture.
+Le camion transporte les ouvriers.
+Apporte le bilum.
+C'est loin ?
+S'il te plaît, où est l'hôpital ?
+La voiture n'a pas d'essence.
+Le bus est plein.
+J'ai un vélo, et mon frère a une moto.
+L'avion est haut dans le ciel.
+Un navire est plus grand qu'un bateau.
+Le canot a un moteur, mais la pirogue n'en a pas.
+Le pneu est abîmé, et la roue ne tourne pas.
+J'ai acheté un billet à l'arrêt de bus.
+Les passagers attendent à l'aéroport.
+Le pilote est responsable de l'avion, et le capitaine est responsable du navire.
+La gare est loin de la ville.
+La route principale est loin, prends le raccourci.
+Le touriste dort dans une maison d'hôtes ou à l'hôtel.
+Tourne à droite, puis à gauche.
+L'école est de l'autre côté de la route.
+Le jardin est sur l'autre rive de la rivière.
+La route descend vers la plage.
+Le soleil se lève à l'est et se couche à l'ouest.
+Madang est au nord, et Port Moresby est au sud.
+Regarde la marque sur la carte.
+Le magasin est au coin.
+C'est à dix kilomètres.
+Je veux faire un tour en ville.
+Suis cette route.
+Ils sont arrivés la nuit.
+Descends à la rivière.
+Monte dans le camion !
+Le bus roule sur la route principale.
+Qui conduit la voiture ?
+Tu as déjà dépassé la maison.
+Arrête le bus !
+Attention au chien !
+Je veux rendre visite à ma famille.
+Charge les bagages dans le camion.

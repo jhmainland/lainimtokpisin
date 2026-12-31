@@ -1,0 +1,97 @@
+0|from Tolai
+1|from English "Mary", perhaps also Tolai "mari"
+2|from a Polynesian language
+3|from English "pickaninny", itself from Portuguese "pequenino", very small
+4|from English "carpenter", probably through Samoan
+5|disputed, perhaps a German surname
+6|probably from Portuguese "saber"
+7|probably from a New Ireland language
+8|from Tolai "bung"
+9|from Tolai "ikilik" and English "little"
+10|from Tolai "kina", pearl shell
+11|from Motu "toea", armshell
+12|from English "thousand", perhaps also German "tausend"
+13|from Tolai "kwalip"
+14|from Samoan "taro"
+15|from Tolai "ibika"
+16|from Tolai "kavavar"
+17|from English "rice" and German "Reis"
+18|disputed: Tolai, or English "animals"
+19|from English "bull and cow", probably through Fijian
+20|from New Ireland languages
+21|from Fijian "dinau"
+22|from Samoan "mumu"
+23|from English "belly" and Tolai "bala"
+24|from "pikinini" + English "man"
+25|from "pikinini" + "meri"
+26|from English "fence" and "bandage"
+27|from English "house" + Tolai "pekpek"
+28|from English "house" + Tolai "tabaran", spirit
+29|from English "house" + Tolai "kunai", tall grass
+30|from a Polynesian language or Fijian
+31|from English "house" + Polynesian "lotu"
+32|from English "flower" + "belong" + Tolai "diwai"
+33|from Tolai "dawai"
+34|from Mioko, a Duke of York Islands language
+35|from Tolai "rok rok" and English "croak croak"
+36|from Malay "binatang", animal
+37|from English "ice" and German "Eis"
+38|from Samoan "malolo"
+39|from German "raus"
+40|from Fijian
+41|from German "beten"
+42|from German "Pater"
+43|from English "sing sing" + "belong" + Polynesian "lotu"
+44|from Tolai "diwai" + English "cross"
+45|from English "place" + Tolai "balus"
+46|partly from English "hand"
+47|perhaps from German "abrutschen"
+48|from English "shove him", perhaps also German "schubsen"
+49|partly from English "belong" + "head"
+50|from English "blood", perhaps also German "Blut"
+51|from English "water" + Tolai "pekpek"
+52|partly from English "give him"
+53|partly from English "water"
+54|from German "Teich", pond
+55|probably from a New Britain language
+56|from Monumbo, a language of the north coast
+57|from Tolai "uben"
+58|from English "along" + Portuguese "saber"
+59|from "amamas" + English "no good" + "true"
+60|from English "story" + Tolai "tumbuna"
+61|from English "arse" and German "Arsch"
+62|from English "look" + Portuguese "saber"
+63|probably from Portuguese or Spanish, or Chinese Pidgin English
+64|from English "fashion" + Tolai "tumbuna"
+65|from English "man" + Portuguese "saber"
+66|from English "work" + Tolai "bung"
+67|from English "one time" + Tolai "bung"
+68|from English "talk" + Portuguese "saber"
+69|from English "place" + Tolai "tambu"
+70|from English "ground" + Tolai "tumbuna"
+71|from English "belong" + "mine" + Tolai "pipia"
+72|from English "calaboose", itself from Spanish "calabozo"
+73|from English "big fellow" + Tolai "birua"
+74|from English "big" + Tolai "birua"
+75|partly from English "belly"
+76|partly from English "talk"
+77|from English "too much" + Portuguese "saber"
+78|from "save"
+79|from "maski" + English "along"
+80|from English "that's all" + Tolai "ikilik"
+81|from English "skin" + Tolai "guria"
+82|partly from English "got" + "blood"
+83|partly from English "sick"
+84|from English "good" + Samoan "malolo"
+85|partly from English "belong" + "mama"
+86|from German "zurück", back, + English "court"
+87|from German "raus" + English "charge"
+88|from English "law" + "belong" + Tolai "tumbuna"
+89|from English "place" + Tolai "bung"
+90|from English "plant him" + "again" + Tolai "diwai"
+91|partly from English "place"
+92|from "luksave" + English "along" + "altogether"
+93|from English "business" + Tolai "ikilik"
+94|from "kaikai" + English "got" + "strong"
+95|from English "ready" + "along" + Tolai "birua"
+96|from "toksave" + English "hurry up"

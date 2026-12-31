@@ -1,0 +1,1362 @@
+0|gude|hello
+1|mi|I, me
+2|yu|you (one person)
+3|em|he, she, it
+4|ol|they; also marks plurals
+5|nem|name
+6|bilong|of, from, for
+7|wanem|what, which
+8|kapul|cuscus, tree kangaroo
+9|orait|all right, okay
+10|yu orait|are you all right?
+11|nem bilong yu wanem|what is your name?
+12|na|and
+13|tenkyu|thank you
+14|lukim yu|see you
+15|yupela|you (more than one)
+16|gutpela moning|good morning
+17|mipela|we, not including you
+18|sik|sick, illness
+19|yes|yes
+20|tru|very, true
+21|sori|sorry, sympathy
+22|nogat|no, not at all
+23|yumi|we, including you
+24|moning|morning
+25|apinun|afternoon
+26|plis|please
+27|gutpela|good
+28|gutnait|good night
+29|gutbai|goodbye
+30|wok|work, to work
+31|long|in, at, on, to, from
+32|ples|village, home place
+33|man|man, person
+34|meri|woman
+35|bebi|baby
+36|wanpela|one, a
+37|tupela|two, the two of them
+38|pren|friend
+39|nupela|new
+40|wantok|someone who shares your language or home area
+41|bikpela|big, great
+42|manmeri|people, men and women
+43|pipel|people, the public
+44|tude|today
+45|planti|many, a lot
+46|pik|pig, pork
+47|gat|to have
+48|tisa|teacher
+49|stap|to be somewhere, to stay, to live
+50|haus|house
+51|dok|dog
+52|kaikai|food, to eat
+53|kam|to come
+54|go|to go
+55|hia|here
+56|pikinini|child
+57|slip|to sleep, to lie down
+58|tasol|but, only
+59|olgeta|all, every, completely
+60|kamda|carpenter
+61|polisman|police officer
+62|loya|lawyer
+63|kuk|cook
+64|pasto|pastor
+65|nes|nurse
+66|dokta|doctor
+67|mekanik|mechanic
+68|sumatin|student
+69|didiman|agricultural officer
+70|fama|farmer
+71|bisnisman|business person
+72|wokman|worker
+73|kuskus|clerk
+74|bos|boss
+75|Papua Niugini|Papua New Guinea
+76|kantri|country
+77|provins|province
+78|Lae|Lae, the second-largest city
+79|Mosbi|Port Moresby, the capital
+80|siti|city
+81|taun|town
+82|Hailans|the Highlands
+83|Sepik|the Sepik
+84|Madang|Madang
+85|laik|to want to
+86|Niu Ailan|New Ireland
+87|Niu Briten|New Britain
+88|ailan|island
+89|Bogenvil|Bougainville
+90|Australia|Australia
+91|Amerika|America, the United States
+92|Saina|China
+93|Indonesia|Indonesia
+94|Fiji|Fiji
+95|o|or
+96|Niu Silan|New Zealand
+97|Solomon Ailan|Solomon Islands
+98|Vanuatu|Vanuatu
+99|save|to know
+100|Tok Pisin|Tok Pisin, "pidgin talk"
+101|toktok|to talk, conversation
+102|Tok Inglis|English
+103|tok ples|local language
+104|tok|to speak, speech, language
+105|husat|who
+106|we|where
+107|hamas|how much, how many
+108|wanem taim|when
+109|olsem wanem|how, how come
+110|bilong wanem|why
+111|askim|to ask, a question
+112|bekim|to answer, to return something
+113|tokim|to tell someone
+114|lukim|to see, to look at
+115|sanap|to stand
+116|givim|to give
+117|mekim|to do, to make
+118|sindaun|to sit, to live, way of life
+119|op|open
+120|welkam|welcome
+121|amamas|happy, to be glad
+122|bungim|to meet, to bring together
+123|yu stap gut|how are you? are you well?
+124|sekan|to shake hands, to make peace
+125|mitupela|the two of us, not you
+126|yumitupela|you and I
+127|yutupela|you two
+128|hap|place, part
+129|tu|also
+130|sapos|if
+131|wantaim|with, together
+132|laikim|to like, to want
+133|dispela|this, that
+134|inap|able, enough
+135|hangre|hungry
+136|nek i drai|thirsty
+137|les|tired, unwilling, lazy
+138|fri|free
+139|krai|to cry
+140|pilim|to feel
+141|gut/hul wara|well
+142|wari|worry, concern
+143|kros|angry, a quarrel
+144|pret|afraid
+145|lewa|liver, heart
+146|nogut|bad
+147|olpela|old
+148|naispela|pretty, nice
+149|narapela|another, other
+150|liklik|small, a little
+151|sampela|some
+152|wanwan|each, one by one
+153|moa|more
+154|tumas|very, a lot
+155|planti taim|often
+156|wankain|the same
+157|narakain|different
+158|nating|nothing, for no reason
+159|gen|again
+160|mangi|boy, young man (also manki)
+161|poroman|companion, partner
+162|misis|wife, Mrs
+163|bikman|leader, important person
+164|lain|group, clan, line
+165|maket|market
+166|kina|kina, the currency
+167|toea|toea, one hundredth of a kina
+168|kaukau|sweet potato
+169|buai|betel nut
+170|kumu|leafy greens
+171|popo|papaya
+172|hip|heap, pile
+173|baim|to buy, to pay
+174|salim|to sell, to send
+175|mani|money
+176|stua|store, shop
+177|tripela|three
+178|fopela|four
+179|faipela|five
+180|sikispela|six
+181|sevenpela|seven
+182|tenpela|ten
+183|etpela|eight
+184|nainpela|nine
+185|wan handet|one hundred
+186|tausen|thousand
+187|namba|number
+188|namba wan|first, best
+189|banana|banana
+190|painap|pineapple
+191|kokonas|coconut
+192|kulau|green coconut for drinking
+193|mango|mango
+194|swit|sweet, tasty
+195|muli|orange, lemon, lime
+196|mau|ripe
+197|melen|watermelon
+198|marita|red pandanus fruit
+199|galip|galip nut
+200|taro|taro
+201|yam|yam
+202|mami|a small sweet yam
+203|saksak|sago
+204|tapiok|cassava
+205|kon|corn
+206|bin|bean
+207|pinat|peanut
+208|aibika|a leafy green
+209|pitpit|edible cane shoot
+210|pamken|pumpkin
+211|tomato|tomato
+212|anian|onion
+213|kukamba|cucumber
+214|kabis|cabbage
+215|kawawar|ginger
+216|rais|rice
+217|bret|bread
+218|plaua|flour, flower
+219|abus|meat, game
+220|mit|meat
+221|pis|fish
+222|tinpis|tinned fish
+223|kakaruk|chicken
+224|kiau|egg
+225|sipsip|sheep, mutton
+226|bulmakau|cattle, beef
+227|kindam|prawn, crayfish
+228|kuka|crab
+229|wara|water, river
+230|ti|tea
+231|kopi|coffee
+232|susu|milk, breast
+233|suga|sugar, sugarcane
+234|putim|to put
+235|bia|beer
+236|dring|to drink, a drink
+237|sol|salt
+238|gris|fat, grease
+239|wel|oil
+240|bata|butter
+241|prais|price
+242|dia|expensive
+243|pe|pay, wages
+244|dinau|debt, credit
+245|skelim|to weigh, to share out, to consider
+246|kaunim|to count, to read
+247|bek|bag, sack
+248|basket|basket
+249|bilum|string bag
+250|botol|bottle
+251|tin|tin, can
+252|mumu|earth oven, to cook in one
+253|swit moa|delicious
+254|pulap|full
+255|bel|belly, seat of the emotions
+256|sting|rotten, to stink
+257|daka|pepper plant chewed with betel nut
+258|kambang|lime powder chewed with betel nut
+259|brus|home-grown tobacco
+260|smok|to smoke, smoke
+261|papa|father
+262|mama|mother
+263|brata|brother; for some speakers, a sibling of the same sex
+264|susa|sister; for some speakers, a sibling of the opposite sex
+265|tumbuna|grandparent, ancestor, grandchild
+266|kandre|relative on the mother's side: uncle, aunt, nephew or niece
+267|famili|family
+268|tambu|in-law; forbidden, sacred
+269|gaden|food garden
+270|insait long/insait|inside
+271|antap long|on top of
+272|klostu long|near
+273|papamama|parents
+274|lukautim|to look after
+275|pikinini man|son
+276|pikinini meri|daughter
+277|bikbrata|older brother
+278|marit|married, marriage
+279|smolpapa|uncle, father's brother
+280|smolmama|aunt, mother's sister
+281|wanblut|blood relative
+282|lapun|old person, old
+283|rum|room
+284|dua|door
+285|windo|window
+286|opim|to open
+287|pasim|to close, to fasten
+288|ruf|roof
+289|plua|floor
+290|lata|ladder, stairs
+291|banis|fence, wall
+292|haus kuk|kitchen
+293|haus waswas|bathroom
+294|haus pekpek|toilet
+295|haus win|open-sided shelter
+296|haus man|men's house
+297|haus tambaran|spirit house, a Sepik ceremonial house
+298|haus kunai|hut or house with a grass roof
+299|haus yam|yam house, for storing yams
+300|pos|post
+301|mambu|bamboo
+302|bet|bed
+303|blanket|blanket
+304|pilo|pillow
+305|tebol|table
+306|sia|chair
+307|lam|lamp
+308|masis|matches
+309|lait|light
+310|ki|key
+311|bokis|box
+312|samting|thing, something
+313|sospen|saucepan, pot
+314|plet|plate
+315|dis|bowl, dish
+316|kap|cup
+317|spun|spoon
+318|pok|fork
+319|naip|knife
+320|bus naip|machete
+321|baket|bucket
+322|brum|broom
+323|sop|soap
+324|taul|towel
+325|lotu|worship, church service
+326|haus lotu|church
+327|nambis|beach, coast
+328|plaua bilong diwai|blossom
+329|diwai|tree, wood
+330|lip|leaf
+331|gras|grass, hair, fur
+332|ston|stone
+333|wesan|sand
+334|graun|land, ground
+335|maunten|mountain
+336|bus|bush, forest
+337|pusi|cat
+338|rat|rat
+339|snek|snake
+340|pukpuk|crocodile
+341|hos|horse
+342|trausel|turtle
+343|lang|fly
+344|anis|ant
+345|pisin|bird
+346|kumul|bird of paradise
+347|muruk|cassowary
+348|flai|to fly
+349|palai|lizard
+350|rokrok|frog
+351|bataplai|butterfly
+352|binatang|insect
+353|antap|up, on top
+354|ausait/ausait long|outside
+355|klostu|near, almost
+356|daunbilo|below, down there
+357|long hap|over there
+358|aninit long|under
+359|baksait long|behind
+360|namel long|in the middle of, between
+361|arere long|beside, at the edge of
+362|blakpela|black
+363|retpela|red
+364|plak|flag
+365|waitpela|white
+366|blupela|blue
+367|kala|colour
+368|yelopela|yellow
+369|grinpela|green
+370|longpela|long, tall
+371|sotpela|short
+372|patpela|fat, thick
+373|strongpela|strong
+374|klinpela|clean
+375|kolpela|cold, cool
+376|hatpela|hot
+377|doti|dirty, dirt
+378|asde|yesterday
+379|taim|time, when
+380|tumora|tomorrow
+381|nau|now
+382|nait|night
+383|wik|week
+384|mun|month, moon
+385|yia|year
+386|pastaim|first, beforehand
+387|bihain|later, afterwards
+388|de|day
+389|Mande|Monday
+390|Tunde|Tuesday
+391|Trinde|Wednesday
+392|Fonde|Thursday
+393|Fraide|Friday
+394|Sarere|Saturday
+395|Sande|Sunday
+396|Janueri|January
+397|Februeri|February
+398|Mas|March
+399|Epril|April
+400|Me|May
+401|Jun|June
+402|Julai|July
+403|Ogas|August
+404|Septemba|September
+405|Oktoba|October
+406|Novemba|November
+407|Disemba|December
+408|Krismas|Christmas; year of age
+409|klok|clock, o'clock
+410|minit|minute
+411|aua|hour
+412|tulait|dawn, daybreak
+413|belo|midday, bell
+414|biknait|late at night
+415|hapasde|the day before yesterday
+416|haptumora|the day after tomorrow
+417|las wik|last week
+418|wik bihain|the following week
+419|holide|holiday
+420|betde|birthday
+421|bipo|before, formerly
+422|bipo tru|long ago
+423|nau tasol|just now
+424|kwik|quickly
+425|isi|slowly, gently, easy
+426|wokabaut|to walk, a journey
+427|hariap|hurry, quickly
+428|let|late
+429|yet|still, yet
+430|wantu|at once
+431|stat|to start
+432|pinis|finished, already
+433|wet|to wait
+434|san|sun
+435|sta|star
+436|skai|sky
+437|klaut|cloud
+438|ren|rain
+439|pundaun|to fall
+440|win|wind, breath
+441|kol|cold
+442|ais|ice
+443|sno|fog, mist, snow
+444|renbo|rainbow
+445|guria|earthquake, to shake
+446|taim bilong san|dry season
+447|taim bilong ren|rainy season
+448|planim|to plant, to bury
+449|digim|to dig
+450|katim|to cut
+451|brumim|to sweep
+452|wasim|to wash something
+453|klinim|to clean
+454|pulimapim|to fill
+455|redim|to prepare, to get ready
+456|helpim|to help, help
+457|traim|to try
+458|lainim|to learn, to teach
+459|painim|to look for
+460|wetim|to wait for
+461|redi|ready
+462|statim|to begin something
+463|pinisim|to finish something
+464|larim|to let, to leave alone
+465|go bek|to go back
+466|kam bek|to come back
+467|kirap|to get up, to start
+468|waswas|to wash, to bathe
+469|kukim|to cook, to burn
+470|wokim|to make, to build
+471|paia|fire
+472|malolo|to rest
+473|pilai|to play
+474|harim|to hear, to listen
+475|raitim|to write
+476|olgeta de|every day
+477|oltaim|always
+478|sampela taim|sometimes
+479|rausim|to remove, to throw out
+480|kapsaitim|to pour, to spill
+481|boilim|to boil
+482|praim|to fry
+483|hangamapim|to hang up
+484|samapim|to sew
+485|smelim|to smell something
+486|testim|to taste, to test
+487|klos|clothes
+488|siot|shirt
+489|trausis|trousers, shorts
+490|laplap|wraparound cloth
+491|meri blaus|dress
+492|su|shoe
+493|sokis|socks
+494|hat|hat
+495|aiglas|glasses
+496|kolsiot|jumper, jacket
+497|ambrela|umbrella
+498|bilas|decoration, to dress up
+499|kom|comb
+500|resa|razor
+501|skul|school
+502|klas|class
+503|buk|book
+504|ritim|to read
+505|pepa|paper
+506|pensil|pencil
+507|pas|letter, pass
+508|eksam|exam
+509|hatwok|hard work
+510|wok mani|paid work
+511|opis|office
+512|miting|meeting
+513|kompyuta|computer
+514|fon|phone
+515|mesin|machine
+516|bosim|to manage, to be in charge of
+517|bisi|busy
+518|wanwok|workmate
+519|singsing|song, dance festival, to sing
+520|kundu|hand drum
+521|garamut|slit drum
+522|paitim|to hit, to beat
+523|gita|guitar
+524|danis|dance, to dance
+525|musik|music
+526|redio|radio
+527|piksa|picture, film
+528|futbal|football
+529|ragbi|rugby
+530|basketbal|basketball
+531|bal|ball
+532|resis|race, to race
+533|kas|playing cards
+534|swim|to swim, to bathe
+535|ran|to run
+536|kalap|to jump, to climb aboard
+537|beten|to pray, prayer
+538|Baibel|Bible
+539|pater|Catholic priest
+540|autim tok|to preach, to give a message
+541|singsing bilong lotu|hymn
+542|Papa God|God the Father
+543|heven|heaven
+544|gutnius|the gospel, good news
+545|Jisas|Jesus
+546|marimari|mercy, to have mercy
+547|blesim|to bless
+548|ensel|angel
+549|diwai kros|cross, crucifix
+550|misin|mission
+551|Amen|Amen
+552|rot|road, way
+553|bris|bridge
+554|PMV|public minibus or truck
+555|draiva|driver
+556|bagarap|broken, ruined
+557|stretim|to fix, to straighten
+558|karim|to carry
+559|kisim|to get, to take
+560|tanim|to turn
+561|stret|straight, correct
+562|longwe|far
+563|haus sik|hospital, clinic
+564|kar|car
+565|petrol|petrol
+566|trak|truck
+567|bas|bus
+568|basikel|bicycle
+569|motobaik|motorbike
+570|balus|plane, pigeon
+571|sip|ship
+572|bot|boat
+573|dingi|dinghy
+574|kanu|canoe
+575|ensin|engine
+576|taia|tyre
+577|wil|wheel
+578|tiket|ticket
+579|bas stop|bus stop
+580|pasindia|passenger
+581|ples balus|airport, airstrip
+582|kapten|captain
+583|pailat|pilot
+584|stesin|station, government post
+585|bikrot|main road, highway
+586|sotkat|shortcut
+587|turis|tourist
+588|ges haus|guest house
+589|hotel|hotel
+590|han sut|right hand
+591|han kais|left hand
+592|narasait|the other side
+593|hapsait|the far side
+594|daun|down
+595|is|east
+596|wes|west
+597|not|north
+598|saut|south
+599|mep|map
+600|mak|mark, sign
+601|kona|corner
+602|kilomita|kilometre
+603|raun|to go around, round
+604|bihainim|to follow
+605|kamap|to arrive, to happen, to become
+606|go daun|to go down
+607|goap|to climb, to board
+608|ron|to run, a trip
+609|draivim|to drive
+610|abrusim|to pass by, to miss
+611|stopim|to stop something
+612|lukaut|to be careful
+613|visitim|to visit
+614|kago|cargo, belongings
+615|lotim|to load
+616|suitkes|suitcase
+617|bringim|to bring
+618|holim|to hold
+619|pulim|to pull
+620|subim|to push
+621|tromoi|to throw, to throw away
+622|litimapim|to lift, to raise
+623|ronim|to chase
+624|senisim|to change, to swap
+625|tul|tool
+626|hama|hammer
+627|nil|nail, needle
+628|so|saw
+629|plang|plank
+630|tamiok|axe
+631|sap|sharp
+632|rop|rope, vine
+633|waia|wire
+634|kapa|roofing iron, copper
+635|ain|iron
+636|bruk|broken, to break
+637|brukim|to break something, to cross
+638|fiksim|to fix
+639|joinim|to join
+640|sapim|to sharpen
+641|rong|wrong
+642|marasin|medicine
+643|het|head
+644|lek|leg, foot
+645|pen|pain, to hurt
+646|kus|cough, a cold
+647|skin i hat|to have a fever
+648|natnat|mosquito
+649|taunam|mosquito net
+650|ai|eye
+651|yau|ear
+652|nus|nose
+653|maus|mouth
+654|tang|tongue
+655|tit|tooth, teeth
+656|pes|face
+657|nek|neck, throat, voice
+658|gras bilong het|hair
+659|kru bilong het|brain
+660|skin|skin, body
+661|han|hand, arm
+662|pinga|finger
+663|solda|shoulder
+664|baksait|back
+665|bros|chest
+666|skru|joint, knee
+667|pinga bilong lek|toe
+668|bun|bone
+669|blut|blood
+670|waitlewa|lung
+671|skin i les|to feel run down
+672|bel i pen|stomach ache
+673|traut|to vomit
+674|pekpek wara|diarrhoea
+675|pekpek|faeces, to defecate
+676|pispis|urine, to urinate
+677|sua|sore, wound
+678|kat|cut, a cut
+679|solap|to swell, swollen
+680|kaskas|scabies, itchy skin
+681|tuhat|sweat, to sweat
+682|sotwin|short of breath, asthma
+683|ai raun|dizzy
+684|aipas|blind
+685|yaupas|deaf
+686|longlong|confused, mad
+687|infeksen|infection
+688|lukim dokta|to see a doctor
+689|malaria|malaria
+690|tibi|tuberculosis
+691|sik suga|diabetes
+692|sikman|patient (man)
+693|sikmeri|patient (woman)
+694|klinik|clinic
+695|aidpos|aid post
+696|haus marasin|pharmacy
+697|sut|injection
+698|tablet|tablet
+699|plasta|sticking plaster
+700|bandis|bandage
+701|sekim|to check, to examine
+702|operesen|operation
+703|oraitim|to cure, to put right
+704|orait gen|well again
+705|helt|health
+706|sef|safe
+707|was|to keep watch
+708|wasman|guard, caretaker
+709|gat bel|pregnant
+710|karim pikinini|to give birth
+711|givim susu|to breastfeed
+712|dai|to die, to faint
+713|dai pinis|dead
+714|matmat|cemetery, grave
+715|mas|must
+716|ken|may, can
+717|no ken|must not
+718|stori|story, to chat
+719|solwara|sea
+720|tudak|dark
+721|lusim|to leave, to lose
+722|singaut|to call out
+723|wanpela taim|once, one time
+724|raunwara|lake, pond
+725|hetwara|source of a river
+726|bikbus|deep forest
+727|maus wara|river mouth
+728|wara kalap|waterfall
+729|hul bilong ston|cave
+730|hul|hole
+731|kunai|tall grass, grassland
+732|tais|swamp
+733|maunten paia|volcano
+734|rip|reef
+735|si|sea, waves
+736|baret|ditch, channel
+737|masalai|bush or water spirit
+738|tewel|spirit of the dead, shadow
+739|sanguma|sorcery, sorcerer
+740|posin|sorcery, poison
+741|birua|enemy, accident
+742|stilman|thief
+743|trabel|trouble
+744|pait|fight, to fight
+745|bunara|bow
+746|sutim|to shoot, to pierce
+747|spia|spear, arrow
+748|welpik|wild pig
+749|supsup|pronged spear
+750|umben|net
+751|huk|hook
+752|trep|trap
+753|kilim i dai|to kill
+754|kilim|to hit hard, to kill
+755|hait|to hide
+756|ronowe|to run away
+757|tingim|to think of, to remember
+758|lusim tingting|to forget
+759|lukluk|to look, to watch
+760|lap|to laugh
+761|driman|dream, to dream
+762|stilim|to steal
+763|giamanim|to deceive
+764|trikim|to trick
+765|pretim|to frighten
+766|singautim|to call someone
+767|save long|to know, to recognise
+768|kirap nogut|to be startled
+769|kirapim|to wake, to start something
+770|lus|lost, to lose
+771|sem|ashamed, shy
+772|amamas nogut tru|overjoyed
+773|pilim sori|to feel sorry
+774|tarangu|poor thing
+775|bihain long|after
+776|paslain long|before
+777|olsem na|and so, therefore
+778|inap long|until, as far as
+779|em nau|that's it, exactly
+780|nogut tru|terribly, extremely
+781|tru tumas|very true
+782|tumbuna stori|legend, traditional tale
+783|tingting|thought, opinion
+784|wanbel|to agree, in agreement
+785|tok pait|argument, to debate
+786|as|origin, reason, base
+787|tru|true, really
+788|giaman|false, to lie
+789|senis|change
+790|hevi|problem, heavy
+791|strongim|to strengthen, to support
+792|luksave|to recognise, to acknowledge
+793|pasin|behaviour, custom, way
+794|yangpela|young person
+795|ting|to think
+796|bilip|belief, faith
+797|bilipim|to believe
+798|agri|to agree
+799|no wanbel|to disagree
+800|tok nogat|to refuse
+801|tok strong|to insist
+802|tok klia|to explain clearly
+803|klia|clear, to understand
+804|as tingting|main idea, basic reason
+805|rait|right, correct, a right
+806|hap tok|phrase, saying
+807|long wanem/bikos|because
+808|maski|never mind, although
+809|olsem|like, thus
+810|kain olsem|like this
+811|long dispela as|for this reason
+812|long narapela sait|on the other hand
+813|pinis bilong tok|conclusion
+814|winim|to surpass, to win
+815|wanmak|equal, level
+816|moa yet|even more
+817|hat|hard, difficult
+818|impoten|important
+819|bikpela samting|an important matter
+820|samting nating|something unimportant
+821|kain|kind, sort
+822|kain kain|all kinds
+823|gutpela moa|better
+824|nogut moa|worse
+825|kastam|custom
+826|pasin tumbuna|ancestral custom
+827|kalsa|culture
+828|gutpela pasin|good behaviour
+829|pasin nogut|bad behaviour
+830|laip|life
+831|yut|youth, young people
+832|maniman|rich man
+833|rabisman|poor man
+834|rabis|poor, worthless, rubbish
+835|raskol|criminal, gang member
+836|spak|drunk
+837|drag|drugs
+838|wantok sistem|duty to help kin and language group
+839|edukesen|education
+840|haiskul|high school
+841|yunivesiti|university
+842|skulim|to teach
+843|saveman|expert, educated person
+844|intanet|internet
+845|mobail fon|mobile phone
+846|sosel midia|social media
+847|video|video
+848|wokbung|cooperation, to work together
+849|bung wantaim|to unite
+850|sapotim|to support
+851|soim|to show
+852|yusim|to use
+853|stiaim|to steer, to guide
+854|pawa|power, electricity
+855|strong|strength, strong
+856|tok promis|promise
+857|pait long|to fight for or over
+858|daunim|to lower, to put down
+859|papagraun|customary landowner
+860|bung|meeting, to gather
+861|toksave|notice, to inform
+862|tok orait|permission, to approve
+863|mausman|spokesperson
+864|makim|to represent, to mark, to choose
+865|lida|leader
+866|kampani|company
+867|bagarapim|to damage, to ruin
+868|wok painimaut|investigation, research
+869|papa bilong graun|landowner
+870|hap graun|plot of land
+871|boda|border
+872|klen|clan
+873|ples tambu|sacred or forbidden place
+874|traib|tribe
+875|hauslain|hamlet, row of houses
+876|pasin bilong graun|land custom
+877|tumbuna graun|ancestral land
+878|hetman|head man, leader
+879|kaunsil|council
+880|kaunsila|councillor
+881|siaman|chairman
+882|sekreteri|secretary
+883|komiti|committee
+884|tresara|treasurer
+885|grup|group
+886|asosiesen|association
+887|komuniti|community
+888|luluai|village head in colonial times
+889|tultul|village official in colonial times
+890|vot|vote, to vote
+891|tok welkam|speech of welcome
+892|harim tok|to obey, to listen
+893|tok bek|to answer back
+894|pasim tok|to reach a decision
+895|stretim tok|to settle an issue
+896|askim strong|to demand
+897|tok tenkyu|to give thanks
+898|sainim|to sign
+899|kontrak|contract
+900|agrimen|agreement
+901|mining|meaning
+902|main|mine
+903|gol|gold
+904|kopa|copper
+905|silva|silver
+906|ges|gas
+907|projek|project
+908|developmen|development
+909|bulldosa|bulldozer
+910|kem|camp
+911|laisens|licence
+912|roialti|royalty
+913|tilim|to share out, to distribute
+914|kompensesen|compensation
+915|peim|to pay
+916|sea|share
+917|bisnis|business, clan group
+918|sevis|service
+919|wara saplai|water supply
+920|paip|pipe
+921|tenk|tank
+922|bilding|building
+923|jenereta|generator
+924|envairomen|environment
+925|pipia|rubbish, waste
+926|doti wara|dirty water
+927|pipia bilong main|mine waste
+928|blokim rot|to block the road
+929|pasim rot|to close the road
+930|vilis kot|village court
+931|majistret|magistrate
+932|belkol|peace payment, to calm down
+933|wok bel isi|peace work
+934|kamapim hevi|to cause a problem
+935|kamap wanbel|to come to agreement
+936|pasin bilong bekim|payback
+937|gavman|government
+938|palamen|parliament
+939|memba|member of parliament
+940|ileksen|election
+941|lo|law
+942|kot|court
+943|polis|police
+944|kalabusim|to imprison, to arrest
+945|tokaut|to announce, to speak out
+946|ripot|report
+947|baset|budget
+948|tait|flood
+949|praim minista|prime minister
+950|minista|minister
+951|gavana|governor
+952|distrik|district
+953|spika|speaker
+954|opisisen|opposition
+955|polisi|policy
+956|dipatmen|department
+957|opisa|officer
+958|rijon|region
+959|lokal level gavman|local-level government
+960|mama lo|constitution
+961|independens|independence
+962|embasi|embassy
+963|pati|political party
+964|kandidet|candidate
+965|kempen|campaign
+966|bokis vot|ballot box
+967|votim|to vote for
+968|winim ileksen|to win an election
+969|makim memba|to choose a member
+970|takis|tax
+971|benk|bank
+972|putim mani|to fund, to deposit
+973|ekonomi|economy
+974|milien|million
+975|pesen|percent
+976|prais i go antap|the price rises
+977|prais i go daun|the price falls
+978|wol|world
+979|jas|judge
+980|gilti|guilty
+981|kotim|to take to court
+982|kalabus|prison, prisoner
+983|holim pas|to arrest, to hold tight
+984|sasim|to charge, to accuse
+985|sas|charge
+986|asua|fault, blame
+987|witnes|witness
+988|evidens|evidence
+989|brukim lo|to break the law
+990|disisen|decision
+991|apil|appeal
+992|korapsen|corruption
+993|soldia|soldier
+994|ami|army
+995|gan|gun
+996|nius|news
+997|niuspepa|newspaper
+998|ripota|reporter
+999|intaviu|interview
+1000|ripotim|to report
+1001|stetmen|statement
+1002|televisen|television
+1003|program|programme
+1004|websait|website
+1005|bikpela birua|disaster
+1006|graun i bruk|landslide
+1007|bikpela san|drought
+1008|taim hangre|food shortage, famine
+1009|sunami|tsunami
+1010|saiklon|cyclone
+1011|kea senta|care centre
+1012|wok helpim|relief work
+1013|straik|strike
+1014|protes|protest
+1015|bom|bomb
+1016|kamapim|to create, to reveal
+1017|banisim|to protect, to fence
+1018|go antap|to rise
+1019|senis i kamap|change happens
+1020|singaut long|to call for
+1021|tok long|to talk about
+1022|tok olsem|to say that
+1023|soim olsem|to show that
+1024|tok nogat long|to reject
+1025|tok bokis|coded or hidden speech
+1026|tok piksa|figurative speech, imagery
+1027|tok pilai|joke, to joke
+1028|tok hait|secret
+1029|tok gris|flattery
+1030|mauswara|empty talk
+1031|bel hat|angry
+1032|bel isi|calm, at peace
+1033|bel hevi|sad
+1034|het strong|stubborn
+1035|ating|perhaps
+1036|bel gut|content
+1037|bel nogut|upset
+1038|bel kaskas|jealous, bitter
+1039|tanim bel|to repent, to change heart
+1040|kirapim bel|to stir up feelings
+1041|bel i kirap|to be stirred, excited
+1042|givim bel|to make pregnant
+1043|tupela tingting|in two minds
+1044|kisim bel isi|to find peace
+1045|tok win|rumour
+1046|tok baksait|gossip, to backbite
+1047|tok bilas|mockery, to insult
+1048|tok nogut|swearing, to abuse
+1049|tok kros|angry words, to scold
+1050|tok giaman|lie, to lie
+1051|tok tru|truth, to tell the truth
+1052|tok stret|to speak plainly
+1053|tok isi|to speak gently
+1054|tok lukaut|warning
+1055|tok sori|to apologise, to sympathise
+1056|tanim tok|to interpret, to translate
+1057|as bilong tok|the point of what is said
+1058|tok i dai|the matter is closed
+1059|bikhet|arrogant, disobedient
+1060|bikmaus|loud, boastful
+1061|hambak|to show off, to fool about
+1062|lesman|lazy person
+1063|man nating|a nobody
+1064|man bilong wok|hard worker
+1065|man bilong toktok|talker
+1066|strongnek|stiff-necked
+1067|jeles|jealous
+1068|mangal|to covet, to long for
+1069|pasin isi|gentle ways
+1070|save tumas|know-all, very knowledgeable
+1071|sa|short for save (habit)
+1072|lo|short for long
+1073|blo|short for bilong
+1074|mipla|short for mipela
+1075|yupla|short for yupela
+1076|disla|short for dispela
+1077|wanpla|short for wanpela
+1078|osem|short for olsem
+1079|em tasol|that's all
+1080|olaman|wow, good heavens
+1081|laka|right?, isn't it?
+1082|ya|here, this; adds emphasis
+1083|no wari|no worries
+1084|sori tru|very sorry
+1085|larim i stap|leave it alone
+1086|maski long en|never mind about it
+1087|i orait|it's fine
+1088|i no samting|it's nothing
+1089|nambaut|here and there, roughly
+1090|traipela|huge
+1091|liklik tasol|only a little
+1092|olgeta samting|everything
+1093|nating nating|for no reason at all
+1094|jem|germ
+1095|antibaiotik|antibiotic
+1096|blut presa|blood pressure
+1097|ambulans|ambulance
+1098|bikpela hevi|emergency, serious problem
+1099|painimaut|to find out, to diagnose
+1100|testim blut|to test blood
+1101|pulim win|to breathe
+1102|skin i kol|to have chills
+1103|helt senta|health centre
+1104|wokman bilong haus sik|health worker
+1105|bodi|body
+1106|hamas de|how many days
+1107|pen i kam na go|pain that comes and goes
+1108|pen i stap olgeta taim|constant pain
+1109|wankain sik bipo|the same illness before
+1110|alaji|allergy
+1111|kilo|kilogram, weight
+1112|no laik kaikai|to have no appetite
+1113|slip nogut|to sleep badly
+1114|senis long bodi|change in the body
+1115|hat long pulim win|to have trouble breathing
+1116|bel i tanim|nausea
+1117|skin i skrap|itching
+1118|makmak|spots, rash
+1119|skin i guria|to shiver
+1120|ai i yelo|yellow eyes
+1121|kus i gat blut|to cough up blood
+1122|pispis i pen|pain when urinating
+1123|blut i ron|bleeding
+1124|han i dai|numb hand
+1125|het i raun|dizziness
+1126|sik hat|fever, malaria
+1127|niumonia|pneumonia
+1128|kensa|cancer
+1129|strok|stroke
+1130|hat atek|heart attack
+1131|taifoid|typhoid
+1132|sik AIDS|AIDS
+1133|sik bilong skin|skin disease
+1134|sik bilong tingting|mental illness
+1135|sik i kalap|infectious, the illness spreads
+1136|glasim|to examine closely
+1137|eksrei|X-ray
+1138|skel|scales
+1139|glas bilong skin hat|thermometer
+1140|buk bilong klinik|clinic record book
+1141|wod|ward
+1142|slip long haus sik|to stay in hospital
+1143|pas bilong dokta|doctor's letter, referral
+1144|oksijen|oxygen
+1145|tok orait bilong sikman|the patient's consent
+1146|dringim marasin|to take medicine by mouth
+1147|tupela taim long de|twice a day
+1148|pinisim olgeta marasin|to finish all the medicine
+1149|marasin bilong daunim pen|painkiller
+1150|sut bilong stopim sik|vaccination
+1151|hevi bilong marasin|side effect
+1152|karamapim sua|to dress a wound
+1153|klinpela nil|clean needle
+1154|bihainim tok bilong dokta|to follow the doctor's advice
+1155|malolo gut|to rest well
+1156|klinik bilong ol mama|mothers' clinic
+1157|pen bilong karim|labour pains
+1158|susu bilong mama|breast milk
+1159|famili plening|family planning
+1160|kondom|condom
+1161|gro gut|to grow well
+1162|wari tumas|anxious, to worry too much
+1163|bel hevi tumas|deeply sad
+1164|kaunsela|counsellor
+1165|was gut long|to keep a close watch on
+1166|Nesenel Kot|National Court
+1167|Suprim Kot|Supreme Court
+1168|kot haus|courthouse
+1169|oda bilong kot|court order
+1170|klaien|client
+1171|keis|case
+1172|aplikesen|application
+1173|agensim|against
+1174|sutim tok|to accuse, to blame
+1175|sanap long kot|to appear in court
+1176|winim kot|to win a case, to be acquitted
+1177|lus long kot|to lose a case
+1178|Sif Jastis|Chief Justice
+1179|prosikiuta|prosecutor
+1180|pablik solisita|public solicitor
+1181|klak bilong kot|court clerk
+1182|man bilong tanim tok|interpreter
+1183|man i gat kot|the accused, defendant
+1184|man i bringim kot|person bringing the case
+1185|lain bilong vilis kot|village court officials
+1186|haus kalabus|jail
+1187|givim stetmen|to give a statement
+1188|rekot|record
+1189|kopi bilong pepa|copy of a document
+1190|poto|photo
+1191|fingapren|fingerprint
+1192|tok tru antap long Baibel|to swear on the Bible
+1193|tok i no stret|a statement that is not right
+1194|haitim tok|to conceal information
+1195|askim strong long witnes|to question a witness closely
+1196|lukim long ai|to see with one's own eyes
+1197|de bilong kot|court date
+1198|surukim kot|to adjourn a case
+1199|harim keis|to hear a case
+1200|skelim evidens|to weigh the evidence
+1201|skelim gen|to review
+1202|rausim sas|to dismiss a charge
+1203|injaksen|injunction
+1204|beil|bail
+1205|fain|a fine
+1206|taim i pinis|the time limit has passed
+1207|pasim keis|to close a case
+1208|kondisen|condition, term
+1209|brukim kontrak|to breach a contract
+1210|putim nem|to sign one's name
+1211|lis|lease
+1212|taitol|title
+1213|ona|owner
+1214|insurens|insurance
+1215|lo bilong tumbuna|customary law
+1216|mani bilong bekim bagarap|damages, money for harm done
+1217|rait bilong yusim graun|right to use land
+1218|stil|theft, to steal
+1219|vailens|violence
+1220|paitim meri|violence against women
+1221|bagarapim narapela|to harm another person
+1222|protekson oda|protection order
+1223|sef haus|safe house
+1224|ripot long polis|to report to the police
+1225|diskriminesen|discrimination
+1226|rait bilong pikinini|child's right
+1227|tok pret|to threaten, threat
+1228|maining|mining
+1229|eksploresen|exploration
+1230|divelopa|developer
+1231|op pit|open pit
+1232|andagraun|underground
+1233|dril|drill, to drill
+1234|sempel|sample
+1235|ston i gat gol|gold ore
+1236|teiling|tailings, processing waste
+1237|dem|dam
+1238|papagraun kampani|landowner company
+1239|pasim main|to close a mine
+1240|eksaveta|excavator
+1241|opereta|machine operator
+1242|loda|loader
+1243|damp trak|dump truck
+1244|prosesing plent|processing plant
+1245|geit|gate
+1246|fiul|fuel
+1247|pawa stesin|power station
+1248|leb|laboratory
+1249|sif|work shift
+1250|supavaisa|supervisor
+1251|kontrakta|contractor
+1252|enjinia|engineer
+1253|jiolojis|geologist
+1254|sefti|safety
+1255|helmet|helmet
+1256|but|boots
+1257|glav|gloves
+1258|sefti glas|safety glasses
+1259|sain bilong lukaut|warning sign
+1260|aksiden|accident
+1261|paia i kamap|a fire breaks out
+1262|ples bung|assembly point
+1263|dainamait|explosive, dynamite
+1264|fes eid|first aid
+1265|risk|risk
+1266|stopim masin|to stop a machine
+1267|wara i senis kala|the river changes colour
+1268|das|dust
+1269|nois|noise
+1270|kemikal|chemical
+1271|sainait|cyanide
+1272|testim wara|to test the water
+1273|ol pis i dai|the fish are dying
+1274|planim diwai gen|to replant trees
+1275|stretim graun bek|to restore the land
+1276|envairomen ripot|environment report
+1277|memorendam|memorandum of agreement
+1278|ekwiti|equity
+1279|profit|profit
+1280|kos|cost
+1281|trast fan|trust fund
+1282|akaun|account
+1283|sekim akaun|to audit, to check the accounts
+1284|mani bilong yusim graun|payment for land use
+1285|prais bilong gol|gold price
+1286|eksploresen laisens|exploration licence
+1287|wok kontrak|work contract
+1288|opisa bilong komuniti|community liaison officer
+1289|komplen|complaint, to complain
+1290|harim krai bilong ol|to hear people's grievances
+1291|surukim ples|to relocate a village
+1292|nupela hauslain|new settlement
+1293|lis bilong ol papagraun|landowner list
+1294|stadi long sindaun bilong ol|social impact study
+1295|ol lain klostu long main|nearby communities
+1296|wok bilong ol asples|jobs for local people
+1297|kisim tok orait pastaim|to get consent first
+1298|NGO|non-government organisation
+1299|woksop|workshop
+1300|trening|training
+1301|patna|partner
+1302|dona|donor
+1303|fan|fund, funding
+1304|akson plen|action plan
+1305|fasiliteta|facilitator
+1306|volantia|volunteer
+1307|nid|need
+1308|sapot|support
+1309|disabiliti|disability
+1310|plenim|to plan
+1311|propousel|proposal
+1312|stiakomiti|steering committee
+1313|sekim wok|to monitor
+1314|skelim wok|to evaluate
+1315|ripot bilong projek|project report
+1316|las de|deadline
+1317|risit|receipt
+1318|skil|skill
+1319|wok i go het|the work continues
+1320|senis i stap longtaim|lasting change
+1321|opim toktok|to start a discussion
+1322|grup toktok|group discussion
+1323|taim bilong stori|storytelling session
+1324|raitim tingting|to write down ideas
+1325|givim sans|to give a chance
+1326|pasim tok wantaim|to decide together
+1327|rispek|respect
+1328|sindaun raun|to sit in a circle
+1329|luksave long olgeta|to acknowledge everyone
+1330|piksa pepa|poster
+1331|toilet|toilet, latrine
+1332|klinpela pasin|hygiene
+1333|sid|seed
+1334|kako|cocoa
+1335|liklik bisnis|small business
+1336|sevim mani|to save money
+1337|lon|loan
+1338|maket bilong ol mama|women's market
+1339|kaikai i gat strong|nutritious food
+1340|klaimet senis|climate change
+1341|redi long birua|prepared for disaster
+1342|toksave hariap|early warning
+1343|tent|tent
+1344|tapolin|tarpaulin
+1345|redkros|Red Cross
+1346|skelim kaikai|to ration food, to share out food
+1347|raitim nem|to register names
+1348|lain i lusim ples|displaced people
+1349|ples bilong hait|shelter
+1350|painim ol lain i lus|to search for missing people
+1351|Yunaited Nesen|United Nations
+1352|jenda|gender
+1353|inklusen|inclusion
+1354|wankain rait|equal rights
+1355|meri lida|woman leader
+1356|ol lain i gat disabiliti|people with disabilities
+1357|lukautim pikinini|child protection, to look after a child
+1358|kaunselin|counselling
+1359|helpim lain|helpline
+1360|haitim nem|to keep a name private
+1361|stap sef|to be safe

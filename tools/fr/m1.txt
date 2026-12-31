@@ -1,0 +1,842 @@
+0|Faire connaissance
+1|Noms et salutations
+2|Nous, vous et la politesse
+3|Les gens, le travail et les lieux
+4|Em i, ol i : parler des autres
+5|Les métiers
+6|Les lieux de Papouasie-Nouvelle-Guinée
+7|Pays et langues
+8|Questions et premières actions
+9|Bien s'entendre avec les gens
+10|Dire comment on se sent et décrire
+11|Combien, quand et qui
+12|Au marché
+13|Écrivez une courte conversation au marché : saluez la vendeuse, demandez deux prix, dites ce que vous voulez et payez.
+14|Acheter et vendre
+15|Les nombres
+16|Les fruits
+17|La nourriture du jardin
+18|Légumes et aliments de base
+19|Viande et poisson
+20|Boissons et saveurs
+21|À l'étal
+22|Manger ensemble
+23|La famille et la maison
+24|Décrivez votre famille et votre maison : qui en fait partie, où ils habitent et où se trouve la maison.
+25|La famille proche
+26|La famille
+27|Les parties de la maison
+28|Les maisons du village
+29|Meubles et lumière
+30|Dans la cuisine
+31|Autour du village
+32|Les animaux
+33|Oiseaux et autres animaux
+34|La position
+35|Les couleurs
+36|Taille et état
+37|Hier, maintenant, demain
+38|Racontez votre semaine : deux choses que vous avez faites, une que vous n'avez pas encore faite, et deux projets.
+39|Hier, aujourd'hui et demain
+40|Les jours
+41|Les mois
+42|L'heure et le calendrier
+43|Quand et à quelle vitesse
+44|Le ciel et la météo
+45|Les tâches de la maison
+46|D'autres verbes du quotidien
+47|La vie quotidienne
+48|Comparez une journée de travail normale avec ce qui se passe autour de vous en ce moment. Utilisez save et wok long.
+49|La routine
+50|À la maison
+51|Les vêtements
+52|À l'école
+53|Au travail
+54|Musique et fêtes
+55|Sport et jeux
+56|À l'église
+57|Se déplacer
+58|Un visiteur est perdu et sa voiture est en panne. Indiquez-lui le chemin et expliquez comment trouver de l'aide.
+59|Sur la route
+60|Les véhicules
+61|Les gares et les gens
+62|Les directions
+63|Se déplacer
+64|Déplacer des choses
+65|Les outils
+66|Les réparations
+67|Santé et conseils
+68|Écrivez à un ami qui ne va pas bien. Demandez-lui ses symptômes et dites-lui de se reposer et d'aller voir une infirmière.
+69|Le corps et la maladie
+70|La tête et le visage
+71|Le corps
+72|Les symptômes
+73|Les maladies
+74|Les soins
+75|La naissance et la mort
+76|Les mots du conseil
+77|Raconter une histoire
+78|Racontez une histoire vraie où quelque chose s'est mal passé. Dites ce qui est arrivé, ce que les gens ont dit et comment cela s'est terminé.
+79|Dans la brousse
+80|Le paysage
+81|Esprits et ennemis
+82|Chasse et pêche
+83|Ce que font les gens dans les histoires
+84|Les sentiments
+85|Enchaîner une histoire
+86|Donner son avis
+87|Faut-il autoriser le téléphone portable à l'école ? Donnez votre avis, répondez à un argument contraire et concluez.
+88|Les opinions
+89|Enchaîner un argument
+90|Comparer et juger
+91|Coutume et société
+92|Éducation et médias
+93|Travailler pour le changement
+94|La réunion du village
+95|Vous êtes le mausman de votre village. Écrivez ce que vous direz à une entreprise qui veut construire une route sur vos terres.
+96|Propriétaires fonciers et réunions
+97|La terre et les groupes
+98|Dirigeants et responsables
+99|Pendant la réunion
+100|Mines et projets
+101|Les services
+102|Conflits et paix
+103|Actualités et gouvernement
+104|Écrivez une courte nouvelle pour la radio sur un projet local. Rapportez ce qu'a dit le gouvernement et une réaction critique.
+105|Gouvernement et loi
+106|Le gouvernement
+107|Les élections
+108|L'argent et l'économie
+109|La loi et l'ordre
+110|Actualités et médias
+111|Événements et catastrophes
+112|Parler du changement
+113|Registres et images
+114|On a dit à un collègue quelque chose qui n'était que des paroles en l'air. Écrivez-lui pour le réconforter, avec au moins deux expressions en bel ou en tok.
+115|Sentiments et langage caché
+116|Les émotions dans le ventre
+117|Les façons de parler
+118|Le caractère
+119|La langue rapide
+120|Expressions de tous les jours
+121|Taille et degré
+122|Le tok pisin pour les soignants
+123|Ce cours enseigne la langue, pas la médecine. Suivez votre propre formation clinique, et faites appel à un interprète qualifié quand un malentendu pourrait être dangereux.
+124|Un patient a de la fièvre depuis trois jours. Écrivez les questions que vous poseriez, et expliquez une prise de sang avec des mots simples.
+125|À la clinique
+126|Interroger le patient
+127|Décrire les symptômes
+128|Nommer les maladies
+129|Dans la clinique
+130|Médicaments et conseils
+131|Mères, enfants et bien-être
+132|Le tok pisin pour les avocats
+133|Ce cours enseigne la langue, pas le droit. Les termes juridiques varient, et beaucoup d'avocats emploient le mot anglais puis l'expliquent.
+134|Le camion d'une entreprise a détruit le jardin d'une cliente. Expliquez de quelles preuves vous avez besoin, ce que le tribunal peut faire et ce que vous ne pouvez pas promettre.
+135|Au tribunal
+136|Les tribunaux et les gens
+137|Preuves et déclarations
+138|Le déroulement d'une affaire
+139|Contrats et terres
+140|Crimes et protection
+141|Le tok pisin pour les projets miniers
+142|Les règles de sécurité du site sont fixées par l'exploitant. Suivez les consignes officielles sur place, et considérez ces phrases comme un exercice de langue.
+143|Écrivez un avis pour informer une communauté d'une exploration prévue. Dites ce qui va se passer et où, ce qui n'est pas encore décidé, et comment les gens peuvent exprimer leurs inquiétudes.
+144|Exploration et mines
+145|Machines et personnel sur le site
+146|La sécurité sur le site
+147|Eau, terre et poussière
+148|Argent et accords
+149|Relations avec la communauté
+150|Le tok pisin pour les ONG et le travail communautaire
+151|Les termes liés au genre, au handicap et à la protection évoluent. Demandez à vos partenaires locaux quels mots les gens préfèrent.
+152|Écrivez comment vous ouvririez une réunion de village sur l'eau. Souhaitez la bienvenue, dites pourquoi vous êtes là, posez deux questions ouvertes et dites ce que vous ne pouvez pas promettre.
+153|Travailler avec les communautés
+154|Gérer un projet
+155|Animer une discussion
+156|Eau, nourriture et revenus
+157|Réagir à une catastrophe
+158|Inclusion et protection
+159|Il n'y a pas de mot pour « être ». Mettez simplement les deux parties côte à côte.
+160|Beaucoup de petits mots ont plusieurs sens. Bilong peut vouloir dire « de » ou « pour ». Long, que vous verrez bientôt, peut vouloir dire « dans », « à », « sur », « vers » ou « depuis ». Laissez le reste de la phrase vous guider.
+161|Il y a deux mots pour « nous ». Yumi inclut la personne à qui l'on parle. Mipela ne l'inclut pas.
+162|La terminaison -pela se met sur les nombres, sur beaucoup d'adjectifs et sur mipela et yupela. Elle n'est jamais seule.
+163|Long veut dire « dans », « à », « sur », « vers » ou « depuis ».
+164|Après em, ol, un prénom ou un nom, mettez i avant ce que vous en dites. Ne le mettez pas après mi, yu et yumi.
+165|Pour la négation, mettez no devant le verbe ou l'adjectif.
+166|Laik devant un verbe veut dire « vouloir ». Le verbe suivant vient directement après, comme en français.
+167|Les mots interrogatifs peuvent rester à la place de la réponse. Les mettre au début insiste davantage.
+168|Na veut dire « et ». Il relie des mots et des phrases. Mettez-le devant yu pour renvoyer la question.
+169|Les nombres et beaucoup d'adjectifs prennent -pela devant un nom. Cela vient de l'anglais « fellow », « gars, compagnon ».
+170|I gat veut dire « il y a ».
+171|Hamas demande combien.
+172|Après une question négative, yes confirme la négation. Il correspond donc au « non » du français.
+173|Pour dire « personne » ou « rien », commencez par i no gat.
+174|Ajoutez a ou o nogat pour transformer une phrase en question.
+175|Pour demander poliment, commencez par inap yu, « pourriez-vous ». Plis s'emploie aussi, surtout en ville, mais inap yu est la façon la plus courante de demander poliment.
+176|Devant un nom, les mots qui prennent -pela le gardent. Après i, cela dépend du mot : certains le gardent toujours, d'autres peuvent le perdre, et d'autres ne l'ont jamais.
+177|Bilong relie une chose à son propriétaire : d'abord la chose, puis le propriétaire.
+178|Long veut dire « dans », « à », « sur », « vers » ou « depuis ». Le contexte indique lequel.
+179|Pour une position précise, ajoutez un mot devant long.
+180|We veut dire « où » et se place généralement à la fin.
+181|Utilisez tupela pour deux personnes déjà mentionnées. On entend aussi ol.
+182|Bilong peut aussi dire à quel lieu une chose appartient ou d'où elle vient.
+183|Après long et bilong, em devient souvent en. Gardez em pour insister, et devant tasol et yet.
+184|Bin devant le verbe marque le passé. Laissez-le de côté quand le moment est déjà clair.
+185|Bai marque le futur. Il se place avant ou après le sujet.
+186|Pinis après le verbe indique que l'action est terminée.
+187|No avec yet veut dire « pas encore ».
+188|Nau après un verbe peut montrer que quelque chose vient de commencer.
+189|Bai au début d'une proposition peut vouloir dire « et ensuite ».
+190|Certains verbes agissent sur quelqu'un ou quelque chose. On les appelle verbes transitifs et, en tok pisin, ils se terminent en général par -im : lukim, givim, baim, opim. Sans complément, le -im disparaît souvent.
+191|Save devant un verbe marque une habitude. Seul, il veut toujours dire « savoir ».
+192|Wok long devant un verbe veut dire « être en train de ».
+193|I stap après le verbe montre aussi qu'une action est en cours.
+194|Oltaim veut dire « toujours », sampela taim veut dire « parfois ».
+195|Répétez i stap pour montrer que quelque chose a duré longtemps.
+196|Après laik, mas et ken, beaucoup de gens mettent i devant go, kam et stap. D'autres ne le mettent pas.
+197|Stap peut parfois vouloir dire « être », pour un état vrai en ce moment. Pour dire ce qu'est une personne ou une chose, n'utilisez pas de verbe.
+198|Rappel sur les verbes transitifs : quand l'action porte sur quelque chose, le verbe se termine en général par -im.
+199|La même racine sans -im décrit ce qui est arrivé à la chose.
+200|Ajoutez i kam pour un mouvement vers vous, i go pour un mouvement qui s'éloigne.
+201|Han sut est la main droite, han kais la gauche.
+202|Traim devant un verbe veut dire « essayer de ».
+203|Gen après le verbe montre qu'une action se répète.
+204|Mas veut dire « devoir ». No ken interdit.
+205|Inap veut dire « être capable de ». No inap veut dire « ne pas pouvoir ».
+206|Pour dire que quelque chose fait mal, nommez la partie du corps et ajoutez i pen.
+207|Sapos introduit une condition. Bai introduit en général le résultat.
+208|No ken n'est pas la seule façon de dire « ne fais pas ». Nogut yu met en garde : « tu ferais mieux de ne pas ». Maski long veut dire « ce n'est pas la peine ».
+209|Ken parle surtout de permission, inap de capacité.
+210|Taim introduit une proposition avec « quand ».
+211|Olsem na donne la conséquence, tasol le contraste.
+212|Rapportez des paroles avec tok olsem.
+213|Bilong devant un verbe donne un but.
+214|Kirap na devant un verbe montre que quelqu'un s'est mis à faire quelque chose.
+215|Une fois le moment de l'histoire fixé, les verbes suivants n'ont souvent pas besoin de marque de temps.
+216|Ting olsem introduit une opinion.
+217|Long wanem donne une raison, au milieu d'une phrase.
+218|Comparez avec moa long.
+219|Maski concède un point.
+220|Orait ou em nau peuvent introduire le résultat d'une phrase avec « si ».
+221|Long wanem est la façon établie de dire « parce que ». Bikos était au départ plus urbain.
+222|Pour dire « les gens qui », mettez i juste après le nom. On entend aussi husat i, surtout en ville.
+223|We introduit une proposition de lieu : « où ».
+224|Les pronoms peuvent compter : mitupela, c'est nous deux, sans toi.
+225|Inap long peut vouloir dire « jusqu'à ».
+226|Un pronom suivi de yet veut dire « moi-même », « toi-même », etc., et insiste sur celui qui agit.
+227|Bai, long ou bilong peuvent introduire un but.
+228|Au lieu d'un passif, utilisez ol, comme « on » en français.
+229|Pour ce qui aurait pu arriver : sapos avec bin, puis inap ou no inap.
+230|Citez vos sources avec i tok ou i tokaut olsem.
+231|Les rapports et les études peuvent soim olsem.
+232|Beaucoup de gens ne distinguent pas les conditions réelles et irréelles. C'est le contexte qui décide.
+233|Un verbe sans -im, souvent avec pinis, peut décrire un résultat là où le français emploie un passif.
+234|La langue rapide raccourcit les mots courants : save devient sa, long devient lo, bilong devient blo. Sachez les reconnaître, mais écrivez les formes complètes.
+235|Bel, le ventre, porte les émotions.
+236|Ating adoucit une suggestion.
+237|Tok se combine avec d'autres mots pour nommer des façons de parler.
+238|Nating après un verbe veut dire « sans raison particulière » ou « en vain ».
+239|Laka à la fin invite à être d'accord et n'attend pas vraiment de réponse.
+240|Demandez quand quelque chose a commencé avec long wanem taim.
+241|Inap long avec un nombre dit depuis combien de temps quelque chose dure.
+242|Donnez le mot technique, puis expliquez-le avec des mots de tous les jours.
+243|Vérifiez que la personne a compris en lui demandant de vous redire le plan.
+244|Yu gat rait long suivi d'un verbe énonce un droit.
+245|Rapportez une affirmation avec i tok olsem. Cela ne dit pas qu'elle est vraie.
+246|Bihainim, « suivre », veut aussi dire « respecter » une règle ou un ordre.
+247|Rot bilong explique la façon de faire quelque chose, par exemple une démarche juridique.
+248|Nogut au début d'une proposition peut vouloir dire « au cas où ». Il annonce le danger à éviter.
+249|I stap long plen yet précise que quelque chose est seulement prévu.
+250|Pesen bilong donne une part.
+251|Mettez paslain long au début pour dire ce qui doit se passer avant autre chose.
+252|Bai yumi invite les gens à faire quelque chose ensemble. C'est plus doux que yupela i mas.
+253|Les questions ouvertes lancent mieux une discussion que les questions fermées.
+254|Wanwan donne son tour à chacun.
+255|Bai peut sonner comme une promesse. Dites clairement ce que vous ne pouvez pas promettre.
+256|Au début, on cherche souvent un mot pour « être ». Il n'y en a pas besoin. Dites qui, puis dites quoi.
+257|La Papouasie-Nouvelle-Guinée compte plus de 800 langues. Le tok pisin aide des gens venus de lieux différents à se parler.
+258|Quelles langues locales connais-tu ?
+259|N'ajoutez pas de -s au pluriel. Un nombre, ou ol, fait ce travail.
+260|Deux livres, les livres.
+261|Les marchés jouent un grand rôle dans la vie quotidienne. On y vient pour acheter, vendre et rencontrer des gens.
+262|À quelle heure ouvre le marché ?
+263|Lisez bilong comme « de » : l'ordre des mots est alors le même qu'en français.
+264|La maison de mon père.
+265|La famille va bien au-delà des parents et des enfants. Vos wantoks, les personnes qui partagent votre langue ou votre région d'origine, en font partie aussi. Les wantoks s'entraident pour la nourriture, le logement, les frais de scolarité ou la recherche d'un travail, et ils peuvent compter sur la même aide en retour.
+266|Les wantoks s'entraident.
+267|Il n'est pas nécessaire de marquer le temps dans chaque phrase. Si le moment est clair, un verbe simple suffit.
+268|Hier, je suis allé au marché.
+269|La Papouasie-Nouvelle-Guinée est devenue indépendante le 16 septembre 1975, et ce jour est une fête nationale.
+270|Save a deux rôles. Seul ou avec long, il veut dire « savoir » ou « connaître ». Devant un autre verbe, il veut dire « d'habitude ».
+271|Je le connais. Je le vois d'habitude.
+272|Le rugby à XIII est très suivi, et on joue aussi au football, au netball, au volley et au basket.
+273|Quelle équipe aimes-tu ?
+274|Demandez-vous si l'action porte sur quelque chose. Si oui, le verbe se termine probablement par -im.
+275|Le pays compte quatre régions, les Hautes-Terres, Momase, les îles de Nouvelle-Guinée et le Sud, et 22 provinces.
+276|De quelle province viens-tu ?
+277|Pour interdire, utilisez no ken. No mas est rare et généralement plus faible.
+278|Tu ne dois pas marcher.
+279|La plupart des gens vivent à la campagne, où les postes de secours et les centres de santé sont une part importante des soins.
+280|Où est le poste de secours ?
+281|Faites avancer une histoire avec des phrases courtes reliées par bihain, nau ou olsem na.
+282|Je suis arrivé au village. Ensuite, j'ai mangé.
+283|Raconter des histoires est une façon importante de transmettre l'histoire et le savoir.
+284|S'il te plaît, raconte-moi une histoire.
+285|Mettez une raison après long wanem, et un résultat après olsem na.
+286|Les bilums, ces sacs en filet noué, sont fabriqués et utilisés dans tout le pays, avec des motifs très variés.
+287|Qui a fait ce bilum ?
+288|Choisissez bien votre « nous » en réunion. Yumi inclut ceux qui vous écoutent, mipela ne parle que pour votre camp.
+289|Nous vous entendons. Nous pouvons tous travailler ensemble.
+290|Environ 97 % des terres sont en propriété coutumière : la terre compte donc dans presque tous les projets.
+291|À quel clan appartient cette terre ?
+292|Dites d'où vient votre information. I tok olsem distingue ce qui est rapporté de votre propre avis.
+293|Wantok est un journal de longue date écrit en tok pisin. Le lire est un bon entraînement à ce niveau.
+294|Je lis le journal Wantok.
+295|Apprenez à reconnaître sa, lo et blo à l'oral, mais écrivez save, long et bilong.
+296|Les singsings réunissent des groupes qui partagent musique, danse et parures. Ceux de Goroka et de Mount Hagen sont bien connus.
+297|Quand commence le singsing ?
+298|Posez une seule question courte à la fois, puis attendez la réponse.
+299|Où as-tu mal ?
+300|Les informations de santé publique sont souvent diffusées en tok pisin comme en anglais.
+301|Tu préfères parler en tok pisin ou en anglais ?
+302|Yes peut confirmer une question négative. Quand la réponse compte, posez une question affirmative.
+303|Tu as vu le camion ?
+304|Les tribunaux de village font partie du système judiciaire. Ils traitent beaucoup de conflits locaux et peuvent tenir compte de la coutume.
+305|Où est le tribunal de village ?
+306|Distinguez un souhait d'un projet. I laik est ce que vous voulez, bai est ce qui va arriver.
+307|Nous voulons forer ici.
+308|Les minerais et l'énergie représentent la plus grande partie des recettes d'exportation du pays.
+309|Quelle mine se trouve dans cette province ?
+310|I ken donne une permission, i mas une obligation. Choisissez celui que vous voulez dire.
+311|Vous pouvez demander.
+312|Les Églises, les groupes locaux et les ONG jouent tous un grand rôle dans les services locaux.
+313|Quels groupes travaillent ici ?
+314|Des questions qui apprennent des mots
+315|Trois questions vous donneront plus de mots que n'importe quelle liste. Montrez quelque chose du doigt et demandez wanem dispela samting? Demandez comment dire quelque chose avec yu tok olsem wanem long Tok Pisin? Et quand vous n'avez pas compris la réponse, dites tokim mi gen.
+316|Les gens sont en général contents qu'on leur demande. Écrivez la réponse comme vous l'entendez : c'est ainsi que s'écrit le tok pisin.
+317|Qu'est-ce que c'est ?
+318|Où est passé -pela ?
+319|Trois groupes sont utiles à connaître. Ceux-ci gardent toujours -pela après i : bikpela, longpela, sotpela, nupela, olpela, yangpela, blupela et braunpela.
+320|Ceux-ci acceptent les deux : blak, wait, ret, grin, yelo, hat, kol, klin, nais et pat. Vous entendrez aussi bien wara i kol que wara i kolpela.
+321|Ceux-ci ne l'ont jamais après i : doti, drai, hevi, isi et klia. Gut est un cas à part. La nourriture est gutpela, mais une personne qui va bien i stap gut.
+322|La nourriture est bonne. Je vais bien.
+323|Est-ce que stap veut dire « être » ?
+324|En général, non. Stap veut dire rester, habiter ou se trouver quelque part : em i stap long haus.
+325|Mais il peut aussi relier une personne ou une chose à un état, le plus souvent vrai en ce moment et qui pourrait changer. Klos i stap klin : les vêtements sont propres, du moins aujourd'hui. Em i stap bos : c'est lui le chef en ce moment.
+326|Ne l'utilisez pas pour dire ce qu'est une chose. Un chien est toujours un chien, dites donc em i dok.
+327|Les vêtements sont propres.
+328|L'église en Papouasie-Nouvelle-Guinée
+329|La plupart des Papouans-Néo-Guinéens sont chrétiens, et l'église joue un grand rôle dans la vie locale. Il y a des Églises catholique, luthérienne, unie, anglicane, adventiste du septième jour, pentecôtistes et bien d'autres. Elles gèrent aussi beaucoup d'écoles et de centres de santé du pays.
+330|Un prêtre catholique est un pater. Dans beaucoup d'autres Églises, on parle de pasto. Les réunions s'ouvrent souvent par une prière : tendez l'oreille pour entendre yumi beten.
+331|Prions.
+332|De petits mots qui font beaucoup
+333|Le tok pisin se débrouille avec moins de mots que le français, alors chacun travaille davantage. Vous verrez souvent un mot avec plusieurs sens à côté. N'essayez pas de tous les apprendre d'un coup. Apprenez le premier, et laissez venir les autres au fil des rencontres.
+334|Je m'appelle Kapul. Je viens de Papouasie-Nouvelle-Guinée.
+335|Deux façons de dire « nous »
+336|Le français n'a qu'un mot pour « nous ». Le tok pisin en a deux, et les confondre change le sens.
+337|Yumi, c'est yu + mi : toi et moi. La personne à qui l'on parle est incluse. Mipela, c'est mi + pela : moi et mon groupe, mais pas toi. Avant de dire « nous », demandez-vous : la personne en face de moi en fait-elle partie ?
+338|Vous verrez aussi un petit mot, i, après mipela. La leçon 4 l'explique.
+339|Nous allons bien (toi aussi). Nous allons bien (mais pas toi).
+340|Qu'est-ce que -pela ?
+341|Pela vient de l'anglais « fellow », mais aujourd'hui, c'est une simple terminaison. Elle a trois rôles.
+342|Elle forme les mots pour des groupes de personnes : mi devient mipela, et yu devient yupela. Elle se met sur les nombres quand on compte : wanpela meri, tupela bebi. Et elle se met sur beaucoup d'adjectifs courts : gutpela, bikpela, nupela.
+343|Tous les adjectifs ne la prennent pas. Sik et orait, jamais. Apprenez donc chaque mot sous la forme où vous le rencontrez.
+344|Un homme bon.
+345|Que veut dire long ?
+346|Long est le mot le plus occupé du tok pisin. Il veut dire « dans », « à », « sur », « vers » ou « depuis », et le reste de la phrase montre lequel. Mi wok long Lae : « je travaille à Lae ». Mi go long Lae : « je vais à Lae ».
+347|Ce n'est pas la même chose que bilong. Long dit où. Bilong dit à qui, ou d'où vient quelqu'un. Et cela n'a rien à voir avec le mot « long » du français, qui se dit longpela.
+348|Le petit mot i
+349|Quand vous parlez de quelqu'un d'autre, mettez i entre la personne et ce que vous en dites : em i kam, ol i slip. Faites de même après un prénom ou une chose : Mike i kam, pik i slip. Il n'a pas de sens propre. Voyez-le comme un panneau qui annonce « voici la nouvelle ».
+350|Après mi, yu et yumi, ne le mettez pas : mi kam, yu kam, yumi kam. Après mipela et yupela, mettez-le : mipela i kam.
+351|Les gens l'oublient souvent quand ils parlent vite, alors ne vous inquiétez pas s'il vous échappe.
+352|Je suis venu. Elle est venue. Ils sont venus.
+353|Des mots au passé surprenant
+354|Pikinini vient de l'anglais « pickaninny », qui remonte au portugais pequenino, « tout petit ». Le mot anglais est offensant aujourd'hui. En tok pisin, pikinini est simplement le mot courant pour un enfant, quelle que soit son origine.
+355|Bagarap vient de l'anglais « bugger up », une expression grossière, mais il veut simplement dire « cassé » ou « abîmé ». Vous pouvez le dire à tout le monde. Aucun de ces deux mots n'est grossier en tok pisin.
+356|J'ai un enfant.
+357|Se repérer en Papouasie-Nouvelle-Guinée
+358|Mosbi (Port Moresby), sur la côte sud, est la capitale. Lae est la deuxième ville du pays, et la route principale vers les Hautes-Terres y commence. Hailans est le centre montagneux. Le Sepik est un grand fleuve, et aussi la région qui l'entoure, au nord-ouest.
+359|Niu Ailan et Niu Briten sont de grandes îles au nord-est. Bogenvil, plus à l'est, est une région autonome avec son propre gouvernement.
+360|De quelle partie de la Papouasie-Nouvelle-Guinée viens-tu ?
+361|Laik, « vouloir »
+362|Laik veut dire « vouloir ». Le verbe suivant vient directement après, comme en français : mi laik go, je veux y aller. Plus tard, vous verrez laikim, avec -im, qui veut dire aimer ou vouloir une chose.
+363|Je veux manger.
+364|Comment dire « je t'aime »
+365|Laikim veut dire « aimer », comme en français, pour une personne ou pour une chose. Ajoutez tru pour le renforcer. Lewa est le foie, et il joue le rôle du cœur en français : yu lewa bilong mi veut dire « tu es mon amour ».
+366|Deux séries de nombres
+367|Utilisez les nombres en -pela pour compter des choses : tupela haus. Pour l'argent, l'heure et les dates, utilisez les courts : wan, tu, tri, foa, faiv, sikis, seven, et, nain, ten. Cinq kinas se dit donc faiv kina.
+368|Deux papayes coûtent cinq kinas.
+369|Des plats dont on parle
+370|On dit souvent que le mumu est le plat national : de la viande, des patates douces et des légumes verts cuits lentement sur des pierres chaudes dans la terre, puis partagés. Sur la côte, vous goûterez peut-être aussi le kokoda, du poisson cru au jus de citron vert et au lait de coco, bien connu aussi aux Fidji.
+371|Buai, la noix de bétel, se mâche avec du daka et du kambang, souvent pendant qu'on est assis à discuter. Elle tient une grande place dans la vie sociale et sur les marchés.
+372|Deux façons d'être plein
+373|Pulap veut dire « plein » : un sac, un bus ou une maison peuvent être pulap. Quand vous avez assez mangé, c'est votre ventre qui est plein : bel bilong mi i pulap.
+374|Le bilum est plein. J'ai bien mangé.
+375|Deux mots de la famille à bien connaître
+376|Kandre est un mot général. Il désigne les parents du côté de la mère, comme un oncle, une tante, un neveu ou une nièce : demandez si vous avez besoin de savoir lequel.
+377|Tambu veut dire à la fois « interdit » et « parent par alliance ». Il a la même racine du Pacifique que le français « tabou ». Dans beaucoup de communautés du pays, on montre du respect à sa belle-famille en suivant certaines règles, comme ne pas prononcer leurs noms. C'est le lien probable entre les deux sens.
+378|C'est mon parent par alliance.
+379|Les maisons en Papouasie-Nouvelle-Guinée
+380|Il n'y a pas un seul style de maison. Sur la côte et le long des grands fleuves, beaucoup de maisons sont sur des poteaux, parfois au-dessus de l'eau. Les poteaux protègent des inondations et laissent passer l'air. Dans les Hautes-Terres, plus fraîches, les maisons traditionnelles sont basses et souvent rondes, avec un épais toit d'herbe et un feu à l'intérieur pour garder la chaleur.
+381|Dans le Sepik, le grand haus tambaran est une maison cérémonielle, connue pour ses sculptures et ses peintures. Dans les îles Trobriand, des maisons à ignames décorées mettent en valeur une bonne récolte. En ville, vous verrez des maisons et des appartements comme partout ailleurs.
+382|Notre maison est au-dessus de l'eau.
+383|Un petit mot : gras
+384|Gras veut dire « herbe », mais aussi tout ce qui pousse de la même façon : cheveux, poils et plumes. Gras bilong het, « l'herbe de la tête », ce sont vos cheveux. Gras bilong dok, ce sont les poils du chien, et gras bilong pisin les plumes de l'oiseau. La barbe d'un homme peut se dire mausgras, « l'herbe de la bouche ».
+385|Les plumes de l'oiseau sont belles.
+386|Quand ajouter long
+387|Antap, insait et ausait peuvent s'employer seuls : em i stap antap, c'est là-haut. Quand vous dites sur, dans ou hors de quoi, ajoutez long pour relier le nom : antap long haus, sur la maison.
+388|Aninit, baksait, namel et arere fonctionnent de la même façon.
+389|Elle est à l'intérieur. Elle est dans la maison.
+390|Compter les Noëls
+391|Krismas veut dire Noël, et aussi une année d'âge. Pour demander l'âge de quelqu'un, demandez combien de Noëls il a.
+392|Quel âge as-tu ? J'ai dix ans.
+393|Niveau 1
+394|Se débrouiller avec les salutations, les prix, la famille, les lieux et des projets simples.
+395|Niveau 2
+396|Gérer les voyages, la santé et le quotidien, et raconter une histoire dans l'ordre.
+397|Niveau 3
+398|Défendre un avis, suivre l'actualité et les réunions, et changer de registre.
+399|Acheter à manger au marché
+400|Rencontrer votre famille d'accueil
+401|Le PMV est tombé en panne
+402|Réunion avec les propriétaires fonciers
+403|Interview à la radio
+404|Recevoir un patient
+405|Recevoir un client
+406|Expliquer un forage d'exploration
+407|Animer un atelier dans un village
+408|Demander son chemin
+409|Arriver dans une maison d'hôtes
+410|Parler de la famille et du travail
+411|Aller à un match de rugby à XIII
+412|Organiser une sortie en bateau
+413|Préparer un mumu
+414|Téléphoner pour changer une réunion
+415|Entretien d'embauche
+416|Témoin au tribunal de village
+417|Négocier un accord
+418|Discuter de l'actualité
+419|Le hiri motu est l'une des langues officielles de la Papouasie-Nouvelle-Guinée, avec le tok pisin et l'anglais. C'est une langue à part, fondée sur le motu, que l'on entend surtout à Port Moresby et dans ses environs, et le long de la côte sud. Son usage a reculé, mais une salutation est un bon début.
+420|Les deux questions « parles-tu… ? » suivent le modèle d'exemples publiés, mais nous n'avons pas trouvé ces phrases exactes dans un livre. L'ordre des mots peut varier : vérifiez-les avec quelqu'un qui parle hiri motu.
+421|Bonjour. Comment vas-tu ? (à une personne)
+422|Mot à mot : toi bien ?
+423|Bonjour. Comment allez-vous ? (à plusieurs personnes)
+424|Bonjour (le matin).
+425|Namona veut dire « bon » ici.
+426|Au revoir.
+427|Veut aussi dire « bonne nuit » ou « dors bien ».
+428|Merci.
+429|De l'anglais « thank you ».
+430|Oui.
+431|Non.
+432|Parles-tu tok pisin ?
+433|Diba veut dire « savoir », comme save. Élevez la voix à la fin pour poser la question.
+434|Parles-tu anglais ?
+435|Je ne sais pas.
+436|Lasi vient après le verbe pour le rendre négatif.
+437|Vous rencontrez une personne à Port Moresby. Comment la saluez-vous ?
+441|Oi, c'est « toi », une seule personne. Umui, c'est pour plusieurs personnes.
+442|Vous partez. Que dites-vous ?
+445|Ba mahuta veut dire « au revoir », et aussi « bonne nuit ».
+446|Que veut dire Tanikiu ?
+447|Merci
+448|Bonjour (le matin)
+449|S'il te plaît
+450|Cela vient de l'anglais « thank you ».
+451|Quelle question porte sur le fait de parler anglais ?
+454|Diba veut dire « savoir ».
+455|On vous demande si vous connaissez le hiri motu. Vous voulez dire non. Quel mot utilisez-vous ?
+458|Lasi veut dire non, et oibe veut dire oui.
+459|Ta maison est grande ?
+460|À qui est cette maison ?
+461|Je me suis levé à six heures aujourd'hui.
+462|Je veux me lever à six heures.
+463|Il a plu, mais nous y sommes allés quand même.
+464|S'il pleut, nous n'irons pas.
+465|Le travail peut commencer avant que vous ayez la permission.
+466|Le travail s'est arrêté parce que vous avez perdu la permission.
+467|Comment vont les deux personnes ?
+468|Elles vont bien toutes les deux
+469|L'une d'elles est malade
+470|Elles ont faim toutes les deux
+471|Comment s'appellent les deux personnes ?
+472|Kathy et Mike
+473|Kathy et Lae
+474|Mike et Goroka
+475|Combien coûte un tas de patates douces ?
+476|Cinq kinas
+477|Deux kinas
+478|Neuf kinas
+479|Qu'achète la cliente ?
+480|Un tas de patates douces et deux papayes
+481|Deux tas de patates douces et une papaye
+482|Seulement deux papayes
+483|Où sont le père et la mère de la personne qui parle ?
+484|Au village
+485|À Lae
+486|Combien d'enfants a la personne qui parle ?
+487|Trois
+488|Deux
+489|Un
+490|Qu'est-ce que la personne a fait hier ?
+491|Elle est allée au jardin et a planté du taro
+492|Elle a arrangé la maison
+493|Elle est allée au marché
+494|La personne a-t-elle mangé ?
+495|Pas encore
+496|Oui, déjà
+497|Oui, au jardin
+498|Que fait la personne à six heures ?
+499|Elle se lève et fait du feu
+500|Elle porte de l'eau
+501|Elle va à l'école à pied
+502|Que fait l'enfant en ce moment ?
+503|Il se lave
+504|Il va à l'école à pied
+505|Il dort
+506|Comment va-t-on à l'hôpital ?
+507|Tout droit jusqu'au pont, puis à droite
+508|Tout droit jusqu'au pont, puis à gauche
+509|On traverse le pont et on continue tout droit
+510|Quel est le problème de la voiture ?
+511|Elle est en panne
+512|Elle n'a pas d'essence
+513|Elle est trop petite
+514|Quand la maladie a-t-elle commencé ?
+515|Lundi
+516|Dimanche
+517|La nuit dernière
+518|Le patient peut-il travailler demain ?
+519|Non, il doit d'abord se reposer
+520|Oui, mais seulement le matin
+521|Oui, après une prise de sang
+522|Pourquoi les deux frères sont-ils allés dans la brousse ?
+523|Pour chercher des cochons
+524|Pour pêcher
+525|Pour couper du bois
+526|Comment ont-ils su que le village était proche ?
+527|Ils ont entendu un chien aboyer
+528|Ils ont vu un feu
+529|Ils ont entendu leur mère appeler
+530|Que disent certaines personnes sur le téléphone portable ?
+531|Il abîme le comportement des jeunes
+532|Il coûte trop cher
+533|Il se casse trop facilement
+534|Sur quoi les deux personnes sont-elles d'accord ?
+535|Les enfants doivent bien grandir
+536|L'école devrait interdire le téléphone
+537|Les parents travaillent trop
+538|Que veut construire l'entreprise ?
+539|Une route près de la rivière
+540|Un pont sur la rivière
+541|Une école près de la route
+542|Quand le travail peut-il commencer ?
+543|Quand les propriétaires fonciers donneront leur permission
+544|Dès la fin de la réunion
+545|Quand l'entreprise aura payé
+546|Que va construire le gouvernement ?
+547|Un nouveau pont
+548|Une nouvelle route
+549|Un nouvel hôpital
+550|Comment les deux hommes sont-ils morts ?
+551|Dans une inondation
+552|Dans un accident de voiture
+553|Dans un incendie
+554|Pourquoi la deuxième personne est-elle triste ?
+555|Le patron a donné le travail à quelqu'un d'autre
+556|Le patron est malade
+557|Le patron lui a crié dessus
+558|Que va-t-elle peut-être faire ensuite ?
+559|Parler avec le patron
+560|Quitter son travail
+561|Le dire à l'autre homme
+562|De quoi souffre le patient ?
+563|Il a du mal à respirer et mal à la poitrine
+564|Il a mal à la tête et de la fièvre
+565|Il a mal au ventre et vomit
+566|Quand le médecin doit-il voir le patient ?
+567|Tout de suite
+568|Demain matin
+569|Dimanche soir
+570|Qu'a fait l'entreprise ?
+571|Elle a creusé la terre sans demander
+572|Elle a construit une route à travers le village
+573|Elle a refusé de payer ses ouvriers
+574|Qui connaît bien la limite du terrain ?
+575|Les anciens
+576|Le juge
+577|L'entreprise
+578|À quelle profondeur descendra le forage ?
+579|Environ deux cents mètres
+580|Environ trois cents mètres
+581|Environ vingt mètres
+582|Pourquoi l'entreprise ne doit-elle pas travailler près d'un certain endroit ?
+583|Il y a un cimetière
+584|Il y a une école
+585|La rivière y déborde
+586|Combien de temps les femmes marchent-elles pour aller chercher de l'eau ?
+587|Deux heures
+588|Une heure
+589|Trois heures
+590|Seulement les hommes
+591|Le groupe des femmes
+592|L'ONG
+593|lui, elle (après long ou bilong)
+594|exploser, gronder
+595|causer, provoquer
+596|bâton
+597|visa
+598|court, manquer
+599|voler, vol
+600|couvrir
+601|appeler, nommer
+602|prochain
+603|interdire
+604|carte
+605|avoir besoin de
+606|téléphoner
+607|verre
+608|plan
+609|équipe
+610|un
+611|non ? (à la fin d'une question)
+612|cinquante
+613|diriger, présider
+614|Choisissez un sujet. A : La semaine prochaine, vous allez dans le village d'un ami. Écrivez-lui pour dire quel jour vous arriverez, qui vient, quelle nourriture vous apporterez, et posez une question. B : Décrivez votre maison et un jour de marché normal : la maison, votre famille, ce que vous achetez et combien cela coûte.
+615|Texte 1 : Où loge Rosa ?
+616|Chez sa tante
+617|Chez sa mère
+618|Chez Maria
+620|Texte 1 : Que fait-elle en premier dans la journée ?
+621|Elle porte de l'eau et balaie
+622|Elle plante du taro
+623|Elle donne à manger au chat
+625|Texte 1 : Que s'est-il passé hier ?
+626|Un serpent est entré dans la salle de bains
+627|Le chien s'est perdu
+628|Un enfant s'est blessé
+630|Texte 1 : Quand sera-t-elle de retour à Lae ?
+631|Mardi
+632|Samedi
+634|Texte 1 : Où est la nourriture du chat ?
+635|Dans une boîte sous la table
+636|Sur la table
+638|Texte 2 : Quand ferme le marché ?
+639|À midi
+640|À six heures
+641|La nuit
+643|Texte 2 : Que se passe-t-il s'il pleut ?
+644|Le marché s'installe dans l'école
+645|Le marché est annulé
+646|Le marché commence plus tard
+648|Texte 2 : Que doivent faire les vendeurs ?
+649|Prévenir le responsable du marché mercredi
+650|Payer cinq kinas
+651|Apporter leurs propres tables
+653|Enregistrement 1 : À quelle heure part le bus ?
+654|À huit heures
+655|À sept heures
+656|À dix heures
+658|Enregistrement 1 : Qui voyage gratuitement ?
+659|Les petits enfants
+660|Les femmes
+661|Les personnes âgées
+663|Enregistrement 1 : Pourquoi faut-il acheter à manger maintenant ?
+664|Le bus ne s'arrêtera pas en route
+665|La nourriture est moins chère ici
+666|Le marché va fermer
+668|Enregistrement 1 : Quel temps la personne prévoit-elle ?
+669|De la pluie
+670|Un grand soleil
+671|Du froid
+673|Enregistrement 2 : Pourquoi Tom n'est-il pas au travail ?
+674|Son frère se marie
+675|Il est malade
+676|Il construit une maison
+678|Enregistrement 2 : Quand sera-t-il de retour au travail ?
+679|Après-demain
+680|Demain
+686|Le marqueur i vient après un nom sujet.
+691|Hapasde est dans le passé, donc bin convient.
+692|Quelqu'un demande : Yu no laik kam? Vous ne voulez pas venir. Que dites-vous ?
+696|Après une question négative, yes confirme la négation.
+697|Quelle phrase veut dire « Personne n'est venu » ?
+701|La phrase commence par i no gat.
+702|Vous partez avec un ami, et personne d'autre. Complétez : ___ go!
+706|Yumitupela, c'est toi et moi.
+707|Pusi i slip ___ long tebol. (sous)
+711|Aninit long veut dire « sous ».
+712|Mi laik baim ___ pik. (trois)
+716|Un nombre prend -pela devant un nom.
+717|Ren i pundaun nau. Que vous dit nau ici ?
+718|Il vient de commencer à pleuvoir
+719|Il a plu il y a longtemps
+720|Il pleuvra demain
+721|Nau après un verbe peut marquer quelque chose qui vient de commencer.
+722|Papamama bilong mi i lapun. ___ i stap long ples. (tous les deux)
+726|Tupela renvoie à deux personnes déjà mentionnées.
+729|Bilong indique le propriétaire.
+730|Choisissez un sujet. A : Racontez un voyage qui s'est mal passé. Dites comment vous voyagiez, ce qui s'est cassé ou perdu, qui a aidé et comment cela s'est terminé. B : Racontez un moment où vous ou quelqu'un d'autre étiez malade ou blessé. Dites ce qui est arrivé, ce que les gens ont conseillé et comment ça va maintenant.
+731|Texte 1 : Pourquoi les deux hommes sont-ils allés dans la forêt ?
+732|Pour chasser le cochon sauvage
+733|Pour retrouver un chien perdu
+735|Texte 1 : Qu'est-il arrivé à l'ami ?
+736|Il est tombé et son genou a enflé
+737|Un cochon l'a attaqué
+738|On lui a tiré dessus par accident
+740|Texte 1 : Où ont-ils passé la nuit ?
+741|Dans une grotte
+742|Dans une pirogue
+743|Au poste de secours
+745|Texte 1 : Pourquoi l'ami avait-il peur ?
+746|Les anciens disent qu'un esprit vit au bord du lac
+747|Il avait vu un crocodile
+748|Des ennemis étaient tout près
+750|Texte 1 : Qui les a aidés ?
+751|Des hommes partis pêcher
+752|Une infirmière de passage
+753|Un chauffeur
+755|Texte 1 : Que raconte l'ami maintenant ?
+756|Qu'un crocodile lui a mordu la jambe
+757|Qu'il a tué un cochon sauvage
+758|Qu'il s'est cassé un os
+760|Texte 2 : Quel jour les femmes enceintes doivent-elles venir ?
+762|Texte 2 : Que doit faire une personne qui tousse depuis deux semaines ?
+763|Venir faire un test
+764|Se reposer à la maison
+765|Attendre le médecin jeudi
+767|Enregistrement 1 : Pourquoi ne faut-il pas traverser le pont ?
+768|Un camion en panne le bloque
+769|Le pont s'est effondré
+770|La rivière est trop haute
+772|Enregistrement 1 : Où est la maison ?
+773|De l'autre côté du terrain de football
+774|À côté du magasin
+775|Derrière l'école
+777|Enregistrement 1 : Comment sait-on qu'on est allé trop loin ?
+778|On arrive à la rivière
+779|On voit l'école
+780|On voit un toit rouge
+782|Enregistrement 2 : Qu'est-ce qui est déjà réparé ?
+783|Le câble
+784|Les pneus
+785|Le moteur
+787|Enregistrement 2 : Pourquoi la voiture n'est-elle pas prête ?
+788|Les pneus doivent venir de la ville
+789|Le mécanicien ne va pas bien
+790|Le moteur est cassé
+792|Enregistrement 2 : Quand le propriétaire peut-il venir la chercher ?
+793|Jeudi après-midi
+799|Wok long marque une action en cours.
+800|Quelle phrase décrit un câble qui s'est cassé tout seul ?
+804|Sans -im, le verbe décrit la chose elle-même.
+805|___ yu dring dispela wara! (Tu ferais mieux de ne pas.)
+809|Nogut devant une personne la met en garde.
+810|___ opim dispela bokis. (Essaie de l'ouvrir.)
+812|Ol i toktok i stap i stap. Que montre la répétition ?
+813|Ils ont parlé longtemps
+814|Ils ont parlé fort
+815|Ils viennent de commencer
+816|Répéter i stap fait durer l'action.
+817|Kisim suitkes i ___ long kar. (Emporte-la à la voiture.)
+821|I go est un mouvement qui s'éloigne.
+822|Em i ___ na krai. (Elle s'est mise à pleurer.)
+826|Kirap na marque le début d'une action.
+827|Wasim han ___ kaikai. (avant)
+831|Paslain long veut dire « avant ».
+836|Wankain veut dire « pareil », narakain « différent ».
+837|Skru bilong lek bilong en i pen. Où a-t-il mal ?
+838|Au genou
+839|À l'épaule
+840|À l'orteil
+841|Skru est une articulation, et skru bilong lek est le genou.
+842|Choisissez un sujet. A : Le gouvernement de la province veut donner des terres à une entreprise pour un grand projet. Écrivez à votre député. Donnez votre avis, répondez à un argument contraire et dites ce qui devrait se passer ensuite. B : Les réseaux sociaux aident-ils les élections ou leur nuisent-ils ? Donnez votre avis, répondez à un argument contraire et concluez.
+843|Texte 1 : Que pense l'auteur des articles de journaux ?
+844|Ils sont injustes envers les propriétaires fonciers
+845|Ils sont exacts
+846|Ils favorisent le gouvernement
+848|Texte 1 : Qu'est-ce que beaucoup de gens ont mal compris ?
+849|Ils s'attendaient à des redevances chaque année
+850|Ils pensaient que la mine allait fermer
+851|Ils pensaient que la terre appartenait au président
+853|Texte 1 : Quelle promesse l'entreprise a-t-elle tenue ?
+854|La clinique
+855|L'approvisionnement en eau
+856|Le lycée
+858|Texte 1 : Pourquoi l'auteur critique-t-il le barrage routier ?
+859|Il nuit aux malades et fait monter les prix
+860|Il viole l'accord
+861|Il empêche les enfants d'aller à l'école
+863|Texte 1 : Comment l'auteur voit-il le responsable du district ?
+864|Comme favorable à l'entreprise
+865|Comme un juge équitable
+866|Comme un ami des propriétaires fonciers
+868|Texte 1 : Que doivent faire d'abord les propriétaires fonciers ?
+869|Ouvrir la route
+870|Aller au tribunal
+871|Signer un nouvel accord
+873|Texte 2 : Quelle est la position du chef de l'opposition ?
+874|Il soutient le financement mais veut un rapport
+875|Il rejette le projet
+876|Il veut plus d'argent
+878|Texte 2 : Qu'est-il arrivé aux deux responsables ?
+879|Ils ont été inculpés
+880|Ils ont été déclarés coupables
+881|Ils ont démissionné
+883|Enregistrement 1 : Qu'est-ce qui inquiète la femme ?
+884|Les gens croient les rumeurs des réseaux sociaux
+885|Les téléphones sont trop chers
+886|Les journaux soutiennent un seul parti
+888|Enregistrement 1 : Quel est le premier argument de l'homme ?
+889|Le téléphone est la seule source d'information au village
+890|Les jeunes ne votent pas
+891|La vidéo était vraie
+893|Enregistrement 1 : Sur quoi sont-ils d'accord ?
+894|L'école devrait apprendre aux élèves à évaluer l'information
+895|Il faudrait fermer internet
+896|Les candidats ne devraient pas utiliser la vidéo
+898|Enregistrement 2 : Pourquoi le patron est-il contrarié ?
+899|Il pense que la personne a dit du mal de lui
+900|La personne était en retard
+901|La personne a perdu de l'argent
+903|Enregistrement 2 : Qu'est-ce que la personne n'arrive pas à décider ?
+904|Aller voir le patron demain ou laisser passer
+905|Chercher un autre travail ou non
+906|Prévenir la police ou non
+908|Enregistrement 2 : Que demande la personne à Tom ?
+909|De venir avec elle
+910|De parler à Pita
+911|D'écrire une lettre
+913|Man i makim hauslain i toktok pastaim. Que veut dire cette phrase ?
+914|L'homme qui représente le hameau a parlé en premier.
+915|L'homme a choisi le hameau, puis il a parlé.
+916|Le hameau a demandé à l'homme de parler en premier.
+917|Le premier i relie man à makim hauslain : l'homme qui représente le hameau.
+922|Maski concède : « même si ».
+923|Quelle est la forme écrite complète de : Mi sa go lo haus blo em?
+927|Sa, c'est save, lo, c'est long, et blo, c'est bilong.
+928|Ol i makim em ___ em i toktok long ol. (pour que)
+931|Bai peut introduire un but.
+932|Rot i pas pinis. Que veut dire cette phrase ?
+933|La route est sur le point d'ouvrir.
+934|Quelqu'un va fermer la route.
+935|Un verbe sans -im, avec pinis, décrit le résultat.
+936|Mi ___ i raitim stetmen. (Je l'ai écrite moi-même.)
+940|Un pronom suivi de yet veut dire « moi-même ».
+941|Olgeta i wanbel, na tok i dai. Que s'est-il passé ?
+942|L'affaire a été réglée.
+943|L'orateur est mort.
+944|La réunion a été annulée.
+945|Tok i dai veut dire que l'affaire est close.
+946|Em i tok bilas long mi. Qu'a-t-il fait ?
+947|Il s'est moqué de moi.
+948|Il m'a félicité.
+949|Il m'a averti.
+950|Tok bilas veut dire « moquerie ».
+951|Sapos mi save, mi inap tokim yu. La personne ne savait pas. Que veut dire cette phrase ?
+952|Quand je saurai, je te le dirai.
+953|Je sais, mais je ne peux pas te le dire.
+954|Le contexte montre que la condition est irréelle.
+955|Memba i ___ long projek. (Il l'a rejeté.)
+959|Tok nogat long veut dire « rejeter ».

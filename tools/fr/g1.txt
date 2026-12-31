@@ -1,0 +1,714 @@
+#gude
+bonjour, salut
+je, moi
+tu, vous (singulier)
+il, elle
+ils, elles ; marque aussi le pluriel
+nom
+de, pour
+quoi, quel
+couscous, kangourou arboricole
+d'accord, ça va
+ça va ?
+comment t'appelles-tu ?
+et
+merci
+à bientôt
+vous (plusieurs personnes)
+bonjour (le matin)
+nous, sans toi
+malade, maladie
+oui
+très, vrai
+désolé, compassion
+non, pas du tout
+nous, toi compris
+matin
+après-midi
+s'il te plaît
+bon, bien
+bonne nuit
+au revoir
+travail, travailler
+dans, à, sur, vers, depuis
+village, lieu d'origine
+homme, personne
+femme
+bébé
+#wanpela
+un, une
+deux, tous les deux
+ami
+nouveau
+personne qui partage ta langue ou ta région d'origine
+grand, gros
+les gens, hommes et femmes
+les gens, le public
+aujourd'hui
+beaucoup, nombreux
+cochon, porc
+avoir
+professeur, enseignant
+se trouver, rester, habiter
+maison
+chien
+nourriture, manger
+venir
+aller
+ici
+enfant
+dormir, s'allonger
+mais, seulement
+tout, tous, complètement
+#kamda
+charpentier
+policier
+avocat
+cuisinier
+pasteur
+infirmier, infirmière
+médecin
+mécanicien
+étudiant, élève
+agent agricole
+agriculteur
+homme ou femme d'affaires
+ouvrier, travailleur
+employé de bureau
+patron
+Papouasie-Nouvelle-Guinée
+pays
+province
+Lae, la deuxième ville du pays
+Port Moresby, la capitale
+grande ville
+ville
+les Hautes-Terres
+le Sepik
+Madang
+vouloir
+Nouvelle-Irlande
+Nouvelle-Bretagne
+île
+Bougainville
+Australie
+Amérique, États-Unis
+Chine
+Indonésie
+Fidji
+#o
+ou
+Nouvelle-Zélande
+Îles Salomon
+Vanuatu
+savoir, connaître
+tok pisin, « langue pidgin »
+parler, conversation
+anglais
+langue locale
+parler, parole, langue
+qui
+où
+combien
+quand
+comment, comment ça se fait
+pourquoi
+demander, question
+répondre, rendre quelque chose
+dire à quelqu'un
+voir, regarder
+se tenir debout
+donner
+faire
+s'asseoir, vivre, mode de vie
+ouvert
+bienvenue
+content, se réjouir
+rencontrer, rassembler
+comment vas-tu ? tu vas bien ?
+serrer la main, faire la paix
+nous deux, sans toi
+toi et moi
+vous deux
+#hap
+partie, endroit
+aussi
+si
+avec, ensemble
+aimer, vouloir
+ce, cette, ceci, cela
+capable, assez
+avoir faim, affamé
+avoir soif, assoiffé
+fatigué, pas envie, paresseux
+libre, gratuit
+pleurer
+sentir, ressentir
+bien
+souci, inquiétude
+en colère, dispute
+avoir peur, effrayé
+foie, cœur
+mauvais
+vieux, ancien
+joli, beau
+autre, un autre
+petit, un peu
+quelques
+chaque, un par un
+plus
+très, beaucoup
+souvent
+pareil, le même
+différent
+rien, sans raison
+encore, de nouveau
+garçon, jeune homme (aussi manki)
+compagnon, partenaire
+épouse, madame
+chef, personne importante
+groupe, clan, file
+#maket
+marché
+kina, la monnaie
+toea, un centième de kina
+patate douce
+noix de bétel
+légumes-feuilles
+papaye
+tas, pile
+acheter, payer
+vendre, envoyer
+argent (monnaie)
+magasin
+trois
+quatre
+cinq
+six
+sept
+dix
+huit
+neuf
+cent
+mille
+numéro, nombre
+premier, le meilleur
+banane
+ananas
+noix de coco
+coco vert à boire
+mangue
+sucré, savoureux
+orange, citron, citron vert
+mûr
+pastèque
+fruit rouge du pandanus
+noix de galip
+taro
+igname
+petite igname sucrée
+sagou
+manioc
+maïs
+haricot
+cacahuète
+aibika, un légume-feuille
+pousse de canne comestible
+citrouille
+tomate
+oignon
+concombre
+chou
+gingembre
+riz
+pain
+#plaua
+farine, fleur
+viande, gibier
+viande
+poisson
+poisson en conserve
+poulet
+œuf
+mouton
+vache, bœuf
+crevette, écrevisse
+crabe
+eau, rivière
+thé
+café
+lait, sein
+sucre, canne à sucre
+mettre
+bière
+boire, boisson
+sel
+graisse
+huile
+beurre
+prix
+cher
+paie, salaire
+dette, crédit
+peser, partager, réfléchir à
+compter, lire
+sac
+panier
+sac en filet (bilum)
+bouteille
+boîte de conserve
+four de terre, y cuire
+délicieux
+plein
+ventre, siège des émotions
+pourri, puer
+poivre mâché avec la noix de bétel
+chaux mâchée avec la noix de bétel
+tabac cultivé à la maison
+fumer, fumée
+#papa
+père
+mère
+frère ; pour certains, frère ou sœur du même sexe
+sœur ; pour certains, frère ou sœur du sexe opposé
+grand-parent, ancêtre, petit-enfant
+parent du côté de la mère : oncle, tante, neveu ou nièce
+famille
+parent par alliance ; interdit, sacré
+jardin potager
+dans, à l'intérieur
+au-dessus de, sur
+près de
+parents
+s'occuper de
+fils
+fille (de ses parents)
+frère aîné
+marié, mariage
+oncle, frère du père
+tante, sœur de la mère
+parent de sang
+personne âgée, vieux
+pièce, chambre
+porte
+fenêtre
+ouvrir
+fermer, attacher
+toit
+sol, plancher
+échelle, escalier
+clôture, mur
+cuisine
+salle de bains
+toilettes
+abri ouvert
+maison des hommes
+maison des esprits, maison cérémonielle du Sepik
+case au toit d'herbe
+maison où l'on garde les ignames
+poteau
+bambou
+lit
+couverture
+oreiller
+table
+chaise
+lampe
+allumettes
+lumière
+clé
+#bokis
+boîte, caisse
+chose, quelque chose
+casserole, marmite
+assiette
+bol, plat
+tasse
+cuillère
+fourchette
+couteau
+machette
+seau
+balai
+savon
+serviette
+culte, office religieux
+église
+plage, côte
+fleur d'arbre
+arbre, bois
+feuille
+herbe, cheveux, poils
+pierre
+sable
+terre, sol
+montagne
+brousse, forêt
+chat
+rat
+serpent
+crocodile
+cheval
+tortue
+mouche
+fourmi
+oiseau
+oiseau de paradis
+casoar
+voler (dans l'air)
+lézard
+grenouille
+papillon
+insecte
+en haut, au-dessus
+dehors, à l'extérieur
+près, presque
+en bas
+là-bas
+sous
+derrière
+au milieu de, entre
+à côté de, au bord de
+#blakpela
+noir
+rouge
+drapeau
+blanc
+bleu
+couleur
+jaune
+vert
+long, grand
+court, petit
+gros, épais
+fort
+propre
+froid, frais
+chaud
+sale, saleté
+hier
+temps, moment, quand
+demain
+maintenant
+nuit
+semaine
+mois, lune
+an, année
+d'abord, avant
+plus tard, après
+jour
+lundi
+mardi
+mercredi
+jeudi
+vendredi
+samedi
+dimanche
+janvier
+février
+mars
+avril
+mai
+juin
+juillet
+août
+septembre
+octobre
+novembre
+décembre
+Noël ; année d'âge
+#klok
+horloge, heure
+minute
+heure (durée)
+aube, lever du jour
+midi, cloche
+tard dans la nuit
+avant-hier
+après-demain
+la semaine dernière
+la semaine suivante
+vacances, jour férié
+anniversaire
+avant, autrefois
+il y a longtemps
+à l'instant
+vite
+doucement, facile
+marcher, voyage à pied
+se dépêcher, vite
+en retard
+encore, toujours
+tout de suite
+commencer
+fini, déjà
+attendre
+soleil
+étoile
+ciel
+nuage
+pluie
+tomber
+vent, souffle
+froid
+glace
+brouillard, brume, neige
+arc-en-ciel
+tremblement de terre, trembler
+saison sèche
+saison des pluies
+planter, enterrer
+creuser
+couper
+balayer
+laver quelque chose
+nettoyer
+remplir
+préparer
+aider, aide
+essayer
+apprendre, enseigner
+chercher
+attendre quelqu'un ou quelque chose
+prêt
+commencer quelque chose
+terminer quelque chose
+laisser, laisser tranquille
+retourner
+revenir
+se lever, commencer
+#waswas
+se laver, se baigner
+cuisiner, brûler
+fabriquer, construire
+feu
+se reposer
+jouer
+entendre, écouter
+écrire
+tous les jours
+toujours
+parfois
+enlever, jeter dehors
+verser, renverser
+faire bouillir
+frire
+suspendre
+coudre
+sentir une odeur
+goûter, tester
+vêtements
+chemise
+pantalon, short
+pagne, tissu noué
+robe
+chaussure
+chaussettes
+chapeau
+lunettes
+pull, veste
+parapluie
+décoration, se parer
+peigne
+rasoir
+école
+classe
+livre
+lire
+papier
+crayon
+lettre, laissez-passer
+examen
+dur travail
+travail payé
+bureau
+réunion
+ordinateur
+téléphone
+machine
+gérer, être responsable de
+occupé
+collègue
+#singsing
+chant, fête dansée, chanter
+tambour à main
+tambour à fente
+frapper, battre
+guitare
+danse, danser
+musique
+radio
+image, film
+football
+rugby
+basket-ball
+balle, ballon
+course, faire la course
+cartes à jouer
+nager, se baigner
+courir
+sauter, monter à bord
+prier, prière
+Bible
+prêtre catholique
+prêcher, transmettre un message
+cantique
+Dieu le Père
+paradis, ciel
+l'Évangile, bonne nouvelle
+Jésus
+miséricorde, avoir pitié
+bénir
+ange
+croix, crucifix
+mission
+Amen
+route, chemin
+pont
+minibus ou camion de transport public
+chauffeur
+cassé, abîmé
+réparer, arranger, redresser
+porter
+prendre, obtenir
+tourner
+droit, correct
+loin
+hôpital, clinique
+voiture
+essence
+camion
+bus
+vélo
+moto
+avion, pigeon
+navire
+bateau
+canot à moteur
+pirogue
+moteur
+pneu
+roue
+billet
+arrêt de bus
+passager
+aéroport, piste d'atterrissage
+capitaine
+pilote
+gare, poste administratif
+route principale
+raccourci
+touriste
+maison d'hôtes
+hôtel
+#han
+main droite
+main gauche
+l'autre côté
+le côté opposé
+en bas, vers le bas
+est
+ouest
+nord
+sud
+carte
+marque, signe
+coin, virage
+kilomètre
+faire le tour, se promener, rond
+suivre
+arriver, se produire, devenir
+descendre
+grimper, monter à bord
+rouler, trajet
+conduire
+passer devant, manquer
+arrêter quelque chose
+faire attention
+rendre visite
+bagages, affaires
+charger
+valise
+apporter
+tenir
+tirer
+pousser
+lancer, jeter
+soulever
+poursuivre
+changer, échanger
+outil
+marteau
+clou, aiguille
+scie
+planche
+hache
+aiguisé, pointu
+corde, liane
+fil métallique, câble
+tôle, cuivre
+fer
+cassé, se casser
+casser quelque chose, traverser
+réparer
+joindre, relier
+aiguiser
+faux, qui ne va pas
+médicament
+tête
+jambe, pied
+douleur, faire mal
+toux, rhume
+avoir de la fièvre
+moustique
+moustiquaire
+œil
+oreille
+nez
+bouche
+langue
+dent, dents
+visage
+cou, gorge, voix
+cheveux
+cerveau
+peau, corps
+main, bras
+doigt
+épaule
+dos
+poitrine
+articulation, genou
+orteil
+os
+sang
+poumon
+se sentir faible
+mal au ventre
+vomir
+diarrhée
+excréments, déféquer
+urine, uriner
+plaie
+couper, coupure
+gonfler, enflé
+gale, peau qui démange
+sueur, transpirer
+à bout de souffle, asthme
+avoir des vertiges
+aveugle
+sourd
+confus, fou
+infection
+consulter un médecin
+paludisme
+tuberculose
+diabète
+patient
+patiente
+clinique
+poste de secours
+pharmacie
+piqûre, injection
+comprimé
+pansement adhésif
