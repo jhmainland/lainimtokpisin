@@ -1,22 +1,24 @@
 # Lainim Tok Pisin: handover notes
 
+Since 31 December 2026 one chat manages everything: this site, Bislama, the French course (`jhmainland/frenchforjesse`), usernames and the front page.
+
 These notes are for any Claude chat that takes over the course. Talk to John in English about this project.
 
 ## Where the site lives
 
 - **GitHub:** `jhmainland/lainimtokpisin`. It goes live at https://jhmainland.github.io/lainimtokpisin/ on every push to `main`. Commit as `John Mainland <jhmainland@users.noreply.github.com>`.
-- **Claude artifact:** slug `858b485f-470d-46d3-858c-8ed2f7b3415b` ("Lainim Tok Pisin"). It is private to John (read = owner). Update it with `publish_files`, sending only the changed files. Before you publish, read each file you are replacing with `read_file`; otherwise the publish is refused with a 409. The version after the Bislama trial (31 Dec 2026) is `1798711890-6156`.
+- **Claude artifact:** slug `858b485f-470d-46d3-858c-8ed2f7b3415b` ("Lainim Tok Pisin"). It is private to John (read = owner). Update it with `publish_files`, sending only the changed files. Before you publish, read each file you are replacing with `read_file`; otherwise the publish is refused with a 409.
 - Keep the two the same. Every change goes to both, and to the English and French sites.
 - When talking to John, say "updated", never "published", because he reads "published" as "shared".
 
 ## Files
 
-- `index.html` is the English site. It holds the app script and loads the content files: content, specialist, grammar, early, vocab, sentences, first, drills, quiz, listen, exams, kapul, hirimotu, jumble, pages, languages, names, bislama.
+- `index.html` is the English site. It holds the app script and loads the content files: content, specialist, grammar, early, vocab, sentences, first, drills, quiz, listen, exams, kapul, hirimotu, jumble, pages, languages, names, bislama. `names.js` (usernames) is also in `jhmainland/frenchforjesse`; change both together. `pacific/` is the front page shared with the French course.
 - `fr/site.js` is the French site, bundled into one file.
 - `bislama.js` is the Bislama trial (Chapter One, English only). The app script's variables aren't visible to other script files, so it gets what it needs through `bisInstall({...})`, which is called just before the click listener in `index.html`.
 - `tools/fr/` is the French build: `build.py` (turns s1/s2/s3.txt, m1.txt, g1/g2.txt and pages.py into fr.js), `freeze.py` (bundles every `<script src>` file into fr/site.js), `lang.js` and `NOTES.md`.
-  - Run: `cd /home/claude/fr && python3 build.py && mv -f ../tp/fr.js fr.js && python3 freeze.py && node --check ../tp/fr/site.js`.
-  - **Caution:** other chats have also changed `fr/site.js` (names.js, Word Drill, spaced review). This copy of the build may be behind theirs. Before rebuilding, compare its output with the `fr/site.js` in the repo, and keep whichever build is the newest.
+  - Run after every change to the English site: `sh tools/fr/run.sh`. On 31 December 2026 its output was checked against the live `fr/site.js` and matched, Word Drill, usernames and Bislama included.
+  - `names.js` is not bundled: both sites share the one copy that `index.html` loads.
 - `tools/checks/` holds the browser checks (Playwright with /usr/bin/google-chrome). Run with `PYTHONPATH=/home/claude/t`. The `sitecustomize.py` there unlocks every lesson part for tests.
   - `iso.py`: the French must not change when the English is broken. Expect errors [] and vandalised [].
   - `frc.py`: no English left on French pages. Expect missing [].
@@ -49,7 +51,7 @@ These notes are for any Claude chat that takes over the course. Talk to John in 
 ## Bislama trial (31 Dec 2026)
 
 - Chapter One, *Mitim ol man*, has six lessons and is English only; the French site still shows the "planned" note. The grammar follows Crowley, *Bislama Reference Grammar* (University of Hawai'i Press, 2004). The book is copyrighted, so it isn't in the repo.
-- Not in it yet: drills, listening, locks, AI feedback, exams, a French version and saving to usernames.
+- Not in it yet: drills, listening, locks, AI feedback, exams and a French version. Finished lessons are saved with usernames (`S.bis.done`).
 - The greetings aren't from Crowley and need a ni-Vanuatu reviewer. The speaker buttons use the Indonesian voice.
 
 ## Open offers John hasn't taken up yet

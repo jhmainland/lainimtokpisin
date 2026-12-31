@@ -1,7 +1,8 @@
 # Builds the French site from the current English files. Run after every change, so both languages stay the same.
 import re,shutil,os
-T='/home/claude/tp/';F='/home/claude/fr/';s=open(T+'index.html').read()
-names=[n for n in re.findall(r'<script src="([\w.]+)"></script>',s)]
+F=os.path.dirname(os.path.abspath(__file__))+'/';T=os.path.dirname(os.path.dirname(F[:-1]))+'/';s=open(T+'index.html').read()
+# names.js (usernames) is left out: both sites share the one copy that index.html loads.
+names=[n for n in re.findall(r'<script src="([\w.]+)"></script>',s) if n!='names.js']
 styles=re.findall(r'<style>(.*?)</style>',s,re.S);shell=s[s.index('<nav aria-label="Main">'):s.index('<script src="content.js">')]
 # The picture credit is written straight into the French page frame.
 EN_CREDIT=re.search(r'<p class="credit">.*?</p>',shell,re.S)[0]
