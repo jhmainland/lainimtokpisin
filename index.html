@@ -142,7 +142,9 @@ footer .credit{font-size:13px;line-height:1.45;color:var(--dim);margin:0}footer 
 <script src="jumble.js"></script>
 <script src="pages.js"></script>
 <script src="languages.js"></script>
+<script src="trial.js"></script>
 <script src="bislama.js"></script>
+<script src="tetum.js"></script>
 <script src="names.js"></script>
 <script>
 /* Two separate sites share this page. The English one is every file outside fr/. The French one is fr/site.js and the
@@ -185,11 +187,11 @@ Promise.all([use("db"),use("user")]).then(async([d,u])=>{db=d;if(!d)return;
   try{uid=await u?.id()}catch(e){}
   if(uid)try{const p=await d.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).get();if(p.exists){const v=p.data();if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}const ids=new Set(S.results.map(r=>r.id));S.results=[...S.results,...(v.results||[]).filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);keep();draw()}}catch(e){}
 });
-/* Finished Bislama lessons (bis), review switches (rw) and places in the spaced review (sr) from elsewhere: for each word the newest wins. */
-const newest=v=>{if(v.bis?.done){const b=S.bis??={};b.done={...v.bis.done,...b.done}}["rw","sr"].forEach(k=>Object.entries(v[k]||{}).forEach(([w,x])=>{if(!(S[k]?.[w]?.[0]>=x[0]))(S[k]??={})[w]=x}))};
-const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30),rw:S.rw||{},sr:S.sr||{},bis:{done:S.bis?.done||{}}}).catch(()=>{});window.NAMES?.soon()};
+/* Finished lessons in the trial chapters (bis for Bislama, tet for Tetum), review switches (rw) and places in the spaced review (sr) from elsewhere: for each word the newest wins. */
+const newest=v=>{["bis","tet"].forEach(k=>{if(v[k]?.done){const b=S[k]??={};b.done={...v[k].done,...b.done}}});["rw","sr"].forEach(k=>Object.entries(v[k]||{}).forEach(([w,x])=>{if(!(S[k]?.[w]?.[0]>=x[0]))(S[k]??={})[w]=x}))};
+const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30),rw:S.rw||{},sr:S.sr||{},bis:{done:S.bis?.done||{}},tet:{done:S.tet?.done||{}}}).catch(()=>{});window.NAMES?.soon()};
 /* On the public site, progress is also kept under the learner's username, if they made one on the front page (names.js). */
-window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results,S.rw||{},S.sr||{},S.bis?.done||{}]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
+window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results,S.rw||{},S.sr||{},S.bis?.done||{},S.tet?.done||{}]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
 
 /* ---------- AI ---------- */
 const STYLE=()=>`You are an expert in Tok Pisin as spoken in Papua New Guinea. Write standard Tok Pisin in the common written spelling (bilong, long, save, dispela, mipela, wantaim).
@@ -363,8 +365,9 @@ words(){const {q,vs,on,L,due}=wdSync(),c=q.deck[0],t=S.wt,left=q.deck.length,pil
 flashcards(){return `<section class="band sun"><div class="in">${hk(["kom2"],`<h1>Download Flashcards</h1><p>One file for each lesson, about 15 words each. Import them into Anki or Flashcards Deluxe.</p>${(n=>n?`<div class="row"><button class="go" data-a="rvsave" data-k="all">All ${wordsN(n)} you are reviewing</button></div><p class="note" id="rv-all" role="status"></p>`:"")(rvCount())}`)}</div></section>
   <section class="band"><div class="in">${UNITS.map((u,i)=>`<div class="lv"><div><h2 style="font-size:20px">${esc(u.tp)}</h2><p class="note">${esc(u.en)}</p>${i===0?art("naip","tool"):""}</div><ul class="cards">${[[u.first.title,`u${i+1}`,u.core],...u.lessons.map(l=>[l.title,`u${i+1}-l${l.n}`,l.to-l.from]),["All words in this chapter",`u${i+1}-all`,u.v.length]].map(([t,id,n],j)=>`<li><button data-a="wsave" data-k="${id}">${id.endsWith("-all")?"":`Lesson ${j+1}: `}${esc(t)}</button><span class="note" id="x-${id}" role="status">${n} cards</span></li>`).join("")}</ul></div>`).join("")}</div></section><div class="scene low">${art("kanu-insait","","The framework of a canoe")}</div>`},
 /* Bislama: a flying fox from Vanuatu says the course is on its way. The Bislama line is a draft until a Ni-Vanuatu speaker checks it. */
-/* Bislama: Chapter One as a trial (bislama.js). The French site keeps the "planned" note. */
-bislama(){return BIS_V.bislama()},
+/* Bislama and Tetum: Chapter One as a trial (trial.js, bislama.js, tetum.js). The French site shows a note instead. */
+bislama(){return TR.bis.home()},
+tetum(){return TR.tet.home()},
 "about-me"(){return `<section class="band sun slim"><div class="in">${hk(["kundu-1","paspas"],`<h1>${esc(ME.title)}</h1>`)}</div></section>
   <section class="band"><div class="in"><div style="max-width:680px">${kh("sit","<h2>Donate to Lainim Tok Pisin</h2>")}${ME.give.map(x=>`<p>${esc(x)}</p>`).join("")}${DONATE_URL?`<a class="btn go" href="${esc(DONATE_URL)}" target="_blank" rel="noopener">Donate to Lainim Tok Pisin</a>`:`<p><b>Donations are not open yet.</b> The link will appear here.</p>`}</div></div></section>
   <section class="band soft" id="creator"><div class="in"><div class="two">${[[ME.about,ME.text,"en"],[ME.aboutTp,ME.textTp,"tpi"]].map(([h,t,l])=>`<div lang="${l}"><h2>${esc(h)}</h2>${t.map(x=>`<p>${esc(x).replace(/[\w.]+@[\w.]+\w/,m=>`<a href="mailto:${m}">${m}</a>`)}</p>`).join("")}</div>`).join("")}</div>${art("paris","home-pic")}</div></section>`},
@@ -662,7 +665,7 @@ async function submit(){const x=S.ex;if(!x)return;const f=x.form,wrong=[];
 /* ---------- actions ---------- */
 const A={
 vall:e=>{(S.all??={})[e.n]=!S.all[e.n];keep();draw()},
-  langgo:()=>{const p=S.pick||S.pair||SIDE,l=p.split("-")[0];delete S.pick;keep();LTP.go(l+"-tpi");if(p==="en-bi")location.hash="bislama"},
+  langgo:()=>{const p=S.pick||S.pair||SIDE,l=p.split("-")[0];delete S.pick;keep();LTP.go(l+"-tpi");if(p==="en-bi")location.hash="bislama";if(p==="en-tet")location.hash="tetum"},
 jumble:e=>{const j=jum(e.k),n=core(e.k).map((_,i)=>i);Object.assign(j,{on:true,put:[],tiles:mix(n),rows:mix(n),m1:""});pick=null;keep();draw()},
 skipjumble:e=>{const j=jum(e.k);j.on=false;j.done=true;pick=null;keep();draw();$("build")?.scrollIntoView({block:"center"})},
 unjumble:e=>{jum(e.k).on=false;pick=null;keep();draw()},
@@ -763,9 +766,9 @@ const sail=v=>{const b=M.querySelector(".voyage span");if(v!==sailV){sailV=v;sai
   if(!far||gone>delay+duration)return;
   b.animate([{left:"0%",transform:"translateX(0%)"},{left:b.style.left,transform:b.style.transform}],{delay,duration,easing:"cubic-bezier(.4,0,.3,1)",fill:"backwards"}).currentTime=gone};
 function draw(top){if(!here())return;const v=view(),a=document.activeElement,id=a?.id,sel=a?.selectionStart,u=v.match(/^unit-(\d+)(?:-(\d+))?$/),y=scrollY;
-  const vol=v.match(/^volume-([1234])$/),bl=v.match(/^bis-(\d+)$/);if(u?.[2]!==undefined&&!S.begun){S.begun=1;keep()} /* a first lesson has been opened */
-  M.innerHTML=bl?BIS_V.bisLesson(+bl[1]):vol?V.volume(+vol[1]):u&&UNITS[u[1]-1]?(u[2]!==undefined&&les(u[1]-1,u[2])?V.lesson(u[1]-1,+u[2]):V.unit(u[1]-1)):(Object.hasOwn(V,v)&&!["unit","lesson","volume"].includes(v)?V[v]:V.home)();LANG.now?.(M);
-  document.querySelectorAll("nav a").forEach(n=>{const h=n.hash.slice(1);(h!=="home"&&(h===v||(h==="bislama"&&bl)||(h==="course"&&(u||vol||v==="hiri-motu"||v==="flashcards"||v==="words"||v==="about"||v==="sounds"||v==="harim-nius"))||(h==="exams"&&/^exam$|^result$/.test(v))))?n.setAttribute("aria-current","page"):n.removeAttribute("aria-current")});
+  const vol=v.match(/^volume-([1234])$/),bl=v.match(/^(bis|tet)-(\d+)$/);if(u?.[2]!==undefined&&!S.begun){S.begun=1;keep()} /* a first lesson has been opened */
+  M.innerHTML=bl?TR[bl[1]].lesson(+bl[2]):vol?V.volume(+vol[1]):u&&UNITS[u[1]-1]?(u[2]!==undefined&&les(u[1]-1,u[2])?V.lesson(u[1]-1,+u[2]):V.unit(u[1]-1)):(Object.hasOwn(V,v)&&!["unit","lesson","volume"].includes(v)?V[v]:V.home)();LANG.now?.(M);
+  document.querySelectorAll("nav a").forEach(n=>{const h=n.hash.slice(1);(h!=="home"&&(h===v||(h==="bislama"&&bl?.[1]==="bis")||(h==="course"&&(u||vol||v==="hiri-motu"||v==="flashcards"||v==="words"||v==="about"||v==="sounds"||v==="harim-nius"))||(h==="exams"&&/^exam$|^result$/.test(v))))?n.setAttribute("aria-current","page"):n.removeAttribute("aria-current")});
   document.body.classList.toggle("at-front",v==="languages");/* The note on costs shows where the AI is used; the picture credit shows on every page. */
   {const free=["home","talk","exams","exam","result"].includes(v);$("foot-free").hidden=!free;document.querySelector("footer").classList.toggle("slim-foot",!free&&v!=="home")}$("foot-me").hidden=v!=="home";if($("rv-n")){rvTell();if(libQ||libOn!=="all"){$("lib-q").value=libQ;libFilter(libQ)}}matchFoot();watchBubble();sail(v);if(top===1)scrollTo(0,location.hash==="#creator"?$("creator").offsetTop:0);else{scrollTo(0,y);if(id&&$(id)){$(id).focus({preventScroll:true});try{$(id).setSelectionRange(sel,sel)}catch(e){}}}tick()}
 function tick(){if(!here())return;const c=$("clock");if(!c||!S.ex)return;const s=Math.round((S.ex.end-Date.now())/1000);c.textContent=s<=0?"Time is up. Hand in now":Math.floor(s/60)+":"+String(s%60).padStart(2,"0")+" left"}
@@ -788,7 +791,7 @@ M.addEventListener("pointerdown",e=>{const b=e.target.closest(".tile");if(!b||e.
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.hash!==location.hash)return;e.preventDefault();const behavior=matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
   scrollTo({top:0,behavior})});
 M.addEventListener("submit",e=>{e.preventDefault();F[e.target.dataset.f]?.(e.target.dataset)});
-bisInstall({get S(){return S},LANG,keep,sync,draw,esc,sp,kh,kapulPic,paddle,$});Object.assign(A,BIS_A);
+const TR=Object.fromEntries(Object.entries(TRIALS).map(([k,f])=>[k,f({get S(){return S},LANG,keep,sync,draw,esc,sp,kh,kapulPic,paddle,$})]));Object.values(TR).forEach(x=>Object.assign(A,x.A));
 M.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
   if(b.dataset.mic){if(listening){mic.stop()}else{listening=b.dataset.mic;b.textContent="Stop";mic.start().catch(()=>{listening=null;b.textContent="Speak"})}return}
   if(b.dataset.say){const stop=()=>{tts?tts.stop():window.speechSynthesis?.cancel()};if(speaking===b){stop();speaking=null;b.dataset.icon?b.classList.remove("on"):b.textContent=b.dataset.l||"Listen";return}if(speaking){stop();speaking.dataset.icon?speaking.classList.remove("on"):speaking.textContent=speaking.dataset.l||"Listen"}speak(b.dataset.say);speaking=b;b.dataset.icon?b.classList.add("on"):b.textContent="Stop";return}

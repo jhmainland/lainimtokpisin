@@ -2164,11 +2164,13 @@ credit:"The alphabet's example words come from the 2024 Papua New Guinea languag
 // The language page, the front door of the site. ready:true pairs open the course; the others are planned.
 // To open a new pair, add it to READY and translate its texts in a file like fr.js.
 const SPEAK = {en:["English","Australia"],fr:["Fran\u00e7ais","France"]};
-const LEARN = {tpi:["Tok Pisin","Papua New Guinea"],bi:["Bislama","Vanuatu","Bichelamar"],fr:["French","the Pacific"]}; // French is offered to English speakers only // a third name is the one shown to French speakers
+const LEARN = {tpi:["Tok Pisin","Papua New Guinea"],bi:["Bislama","Vanuatu","Bichelamar"],tet:["Tetum","Timor-Leste","T\u00e9toum"],fr:["French","the Pacific"]}; // French is offered to English speakers only // a third name is the one shown to French speakers
 const READY = ["en-tpi","fr-tpi"];
 // Shown for a pair that is not ready yet: [message, button]
 const PLANNED = {
 "en-bi":["Chapter One is open as a trial.","Try Bislama"],
+"en-tet":["Chapter One is open as a trial.","Try Tetum"],
+"fr-tet":["Le cours de t\u00e9toum commence \u00e0 peine\u00a0: son premier chapitre n\u2019existe pour l\u2019instant qu\u2019en anglais. Le tok pisin, lui, est d\u00e9j\u00e0 ouvert.","Commencer par le tok pisin"],
 // A third item adds a link: [link text, address, text after the link]
 "en-fr":["French for Jesse, a French course built on the same engine.","Go to French for Jesse"],
 "fr-bi":["Le cours de bichelamar est pr\u00e9vu, mais il n\u2019est pas encore pr\u00eat. Son proche cousin, le tok pisin, est d\u00e9j\u00e0 ouvert.","Commencer par le tok pisin"]};
@@ -2178,8 +2180,66 @@ const FLAGS = {
 en:'<svg viewBox="0 0 10080 5040" aria-hidden="true"><path fill="#012169" d="M0 0h10080v5040H0z"/><clipPath id="uj"><path d="M0 0h5040v2520H0z"/></clipPath><clipPath id="ujd"><path d="M2520 1260H5040V2520zM2520 1260V2520H0zM2520 1260H0V0zM2520 1260V0H5040z"/></clipPath><g clip-path="url(#uj)"><path d="M0 0l5040 2520M5040 0L0 2520" stroke="#fff" stroke-width="504"/><path d="M0 0l5040 2520M5040 0L0 2520" stroke="#e4002b" stroke-width="336" clip-path="url(#ujd)"/><path d="M2520 0v2520M0 1260h5040" stroke="#fff" stroke-width="840"/><path d="M2520 0v2520M0 1260h5040" stroke="#e4002b" stroke-width="504"/></g><g fill="#fff"><polygon points="2520,3024 2666,3477 3111,3309 2848,3705 3257,3948 2783,3989 2848,4461 2520,4116 2192,4461 2257,3989 1783,3948 2192,3705 1929,3309 2374,3477"/><polygon points="7560,3840 7629,4056 7841,3976 7716,4164 7911,4280 7685,4300 7716,4524 7560,4360 7404,4524 7435,4300 7209,4280 7404,4164 7279,3976 7491,4056"/><polygon points="6300,1845 6369,2061 6581,1981 6456,2169 6651,2285 6425,2305 6456,2529 6300,2365 6144,2529 6175,2305 5949,2285 6144,2169 6019,1981 6231,2061"/><polygon points="7560,480 7629,696 7841,616 7716,804 7911,920 7685,940 7716,1164 7560,1000 7404,1164 7435,940 7209,920 7404,804 7279,616 7491,696"/><polygon points="8680,1509 8749,1725 8961,1645 8836,1833 9031,1949 8805,1969 8836,2193 8680,2029 8524,2193 8555,1969 8329,1949 8524,1833 8399,1645 8611,1725"/><polygon points="8064,2520 8119,2654 8264,2665 8153,2759 8187,2900 8064,2823 7941,2900 7975,2759 7864,2665 8009,2654"/></g></svg>',
 fr:'<svg viewBox="0 0 900 600" aria-hidden="true"><path fill="#fff" d="M0 0h900v600H0z"/><path fill="#000091" d="M0 0h300v600H0z"/><path fill="#e1000f" d="M600 0h300v600H600z"/></svg>',
 tpi:'<svg viewBox="0 0 800 600" aria-hidden="true"><path fill="#ce1126" d="M0 0h800v600z"/><path d="M0 0v600h800z"/><g fill="#fff"><polygon points="200,217 207,238 229,238 211,251 218,271 200,258 182,271 189,251 171,238 193,238"/><polygon points="112,332 119,353 141,353 123,366 130,386 112,373 94,386 101,366 83,353 105,353"/><polygon points="290,310 297,331 319,331 301,344 308,364 290,351 272,364 279,344 261,331 283,331"/><polygon points="232,398 235,408 246,408 237,415 241,425 232,419 223,425 227,415 218,408 229,408"/><polygon points="200,476 208,499 232,499 212,514 220,538 200,523 180,538 188,514 168,499 192,499"/></g><path fill="#fcd116" transform="translate(462 72) scale(2.5)" d="M61.0,0.0 58.5,2.1 47.5,7.1 41.8,12.0 37.7,18.5 35.8,26.2 34.9,27.3 33.4,27.0 27.9,22.1 23.0,19.2 20.3,18.1 18.3,18.1 18.3,19.4 22.1,22.9 26.5,28.4 28.4,31.7 27.9,32.8 21.3,30.9 17.4,30.8 10.1,32.2 4.7,34.2 0.6,35.0 0.0,36.4 8.5,43.2 16.7,46.5 24.1,47.3 29.2,46.2 35.3,43.2 36.1,43.4 38.0,49.1 40.4,52.8 44.2,56.5 48.7,58.8 50.6,64.7 52.5,68.1 56.6,72.7 60.6,75.2 63.7,76.5 65.1,76.0 65.6,67.5 66.1,66.9 67.7,66.9 71.5,69.4 75.7,74.4 77.1,77.9 78.1,82.5 77.6,86.6 76.2,90.7 72.7,94.8 70.0,96.7 70.5,99.4 71.9,99.8 74.3,98.6 77.6,95.6 80.3,90.5 81.1,86.8 80.8,79.0 79.0,73.8 76.3,69.2 76.8,68.0 78.2,68.0 80.9,70.5 82.6,72.9 84.5,77.3 85.3,80.6 85.3,86.3 83.8,90.9 83.9,91.6 85.0,91.5 87.1,89.0 88.5,83.6 88.3,78.9 87.1,74.3 83.3,67.7 77.6,61.5 76.3,57.4 77.1,56.6 81.9,57.3 86.8,60.1 87.9,59.8 88.0,58.5 86.3,48.9 84.2,43.5 81.1,38.5 77.4,34.7 72.9,31.5 68.8,29.8 63.2,28.9 57.9,29.2 56.8,28.4 57.3,26.3 60.7,21.1 63.1,14.0 62.8,1.3 62.0,0.0Z"/></svg>',
-bi:'<svg viewBox="0 0 600 360" aria-hidden="true"><path fill="#d21034" d="M0 0h600v180H0z"/><path fill="#009543" d="M0 180h600v180H0z"/><path d="M-30-18L246 180L-30 378M246 180H600" fill="none" stroke="#000" stroke-width="84" stroke-linejoin="miter"/><path d="M-30-18L246 180L-30 378M246 180H600" fill="none" stroke="#fdce12" stroke-width="28"/><path d="M0 21L222 180L0 339z"/><path d="M60 222l-9 -22M60 222l23 -8M68 212l-8 -21M68 212l22 -8M77 201l-8 -20M77 201l20 -7M86 190l-7 -18M86 190l19 -7M94 180l-7 -17M94 180l18 -6M102 170l-6 -16M102 170l17 -6M111 159l-6 -15M111 159l15 -5M120 148l-5 -13M120 148l14 -5M128 138l-5 -12M128 138l13 -4M56 227L130 136M128 222l-23 -8M128 222l9 -22M120 212l-22 -8M120 212l8 -21M111 201l-20 -7M111 201l8 -20M102 190l-19 -7M102 190l7 -18M94 180l-18 -6M94 180l7 -17M86 170l-17 -6M86 170l6 -16M77 159l-15 -5M77 159l6 -15M68 148l-14 -5M68 148l5 -13M60 138l-13 -4M60 138l5 -12M132 227L58 136" fill="none" stroke="#fdce12" stroke-width="4.5" stroke-linecap="round"/><path d="M94 244a63 63 0 1 1 50-25a50 50 0 1 0-20 14c-9 7-19 11-30 11z" fill="#fdce12"/></svg>'
+bi:'<svg viewBox="0 0 600 360" aria-hidden="true"><path fill="#d21034" d="M0 0h600v180H0z"/><path fill="#009543" d="M0 180h600v180H0z"/><path d="M-30-18L246 180L-30 378M246 180H600" fill="none" stroke="#000" stroke-width="84" stroke-linejoin="miter"/><path d="M-30-18L246 180L-30 378M246 180H600" fill="none" stroke="#fdce12" stroke-width="28"/><path d="M0 21L222 180L0 339z"/><path d="M60 222l-9 -22M60 222l23 -8M68 212l-8 -21M68 212l22 -8M77 201l-8 -20M77 201l20 -7M86 190l-7 -18M86 190l19 -7M94 180l-7 -17M94 180l18 -6M102 170l-6 -16M102 170l17 -6M111 159l-6 -15M111 159l15 -5M120 148l-5 -13M120 148l14 -5M128 138l-5 -12M128 138l13 -4M56 227L130 136M128 222l-23 -8M128 222l9 -22M120 212l-22 -8M120 212l8 -21M111 201l-20 -7M111 201l8 -20M102 190l-19 -7M102 190l7 -18M94 180l-18 -6M94 180l7 -17M86 170l-17 -6M86 170l6 -16M77 159l-15 -5M77 159l6 -15M68 148l-14 -5M68 148l5 -13M60 138l-13 -4M60 138l5 -12M132 227L58 136" fill="none" stroke="#fdce12" stroke-width="4.5" stroke-linecap="round"/><path d="M94 244a63 63 0 1 1 50-25a50 50 0 1 0-20 14c-9 7-19 11-30 11z" fill="#fdce12"/></svg>',
+tet:'<svg viewBox="0 0 600 300" aria-hidden="true"><path fill="#dc241f" d="M0 0h600v300H0z"/><path fill="#ffc726" d="M0 0l300 150L0 300z"/><path d="M0 0l200 150L0 300z"/><polygon fill="#fff" points="50.5,108.3 73.3,132.8 103.6,118.6 87.4,147.9 110.2,172.3 77.4,165.9 61.2,195.2 57.2,162.0 24.3,155.6 54.6,141.5"/></svg>'
 };
+
+/* ==== trial.js ==== */
+// The trial chapters: one lesson engine shared by Bislama (bislama.js) and Tetum (tetum.js). Each course describes itself in an object C:
+// data (chapter and lessons), key (where it is kept in S, and the start of its lesson addresses), home (its address), p (the start of its button names),
+// lang, title, intro, credit, hello(), pic(E) (the picture beside the speech bubble), head(E, html) (a heading with its picture), say(E, text) (a listen button, or ""), french(E) (its page on the French site).
+// State: E.S[key] = {done:{n:1}, b:{n:{s,line,order,ok,fin,ever}}, q:{n:{i,pick,right,end}}}. Only done travels with a username (names.js).
+const TRIALS = {};
+/* The site passes in its helpers once it has made them: they live inside its own script, out of reach of this file. */
+function trialCourse(C, E) {
+const D = C.data;
+const st0 = () => { const x = E.S[C.key] ??= {}; x.done ??= {}; x.b ??= {}; x.q ??= {}; return x };
+/* A finished lesson is saved to the username at once. Without a username, on the public site, a line offers one. */
+const ask = () => window.NAMES?.on && !NAMES.me ? `<p style="margin:10px 0 0"><a href="pacific/">Sign in or make a username</a> to keep your progress on your phone and your laptop.</p>` : "";
+const split = t => t.replace(/[.?!]+$/, "").split(/\s+/);
+const shuffle = (n, seed) => { const a = [...Array(n).keys()]; let x = seed + 7; for (let i = n - 1; i > 0; i--) { x = (x * 9301 + 49297) % 233280; const j = Math.floor(x / 233280 * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a.join() === [...Array(n).keys()].join() && n > 1 ? [...a.slice(1), a[0]] : a };
+const build = n => { const L = D.lessons[n], st = st0().b[n] ??= { s: 0, line: [] }, set = L.build.map(i => L.lines[i]);
+  if (st.fin) { const last = set[set.length - 1]; return `<section class="band soft"><div class="in" id="bbuild">${C.head(E, `<h2>Build the sentence</h2><p><b>Complete!</b> You have built all the sentences.</p>`)}<p class="say">${E.esc(last[1])}</p><div class="build ok"><span class="say" style="margin:0" lang="${C.lang}">${E.esc(last[0])}</span></div><div class="row" style="margin-top:14px"><button class="go" data-a="${C.p}again" data-n="${n}">Go again</button><span class="note">Sentence ${set.length} of ${set.length}</span></div></div></section>` }
+  const [bi, en] = set[st.s], w = split(bi), end = (bi.match(/[.?!]+$/) || [""])[0], order = shuffle(w.length, n * 10 + st.s);
+  return `<section class="band soft"><div class="in" id="bbuild">${C.head(E, `<h2>Build the sentence</h2><p>Tap the words in order. Tap a word again to take it back.</p>`)}
+  <p class="say">${E.esc(en)}</p><div class="build ${st.ok ? "ok" : ""}" aria-label="Your sentence">${st.ok || st.shown ? `<span class="say" style="margin:0" lang="${C.lang}">${E.esc(bi)}</span>` : st.line.map(i => `<button class="tile" data-a="${C.p}back" data-n="${n}" data-i="${i}">${E.esc(w[i])}</button>`).join("") + `<b>${E.esc(end)}</b>`}</div>
+  ${st.ok || st.shown ? "" : `<div class="tray" aria-label="Words to use">${order.filter(i => !st.line.includes(i)).map(i => `<button class="tile" data-a="${C.p}tap" data-n="${n}" data-i="${i}">${E.esc(w[i])}</button>`).join("")}</div>`}
+  <p role="status" style="min-height:1.5em;margin:10px 0"><b>${E.esc(st.m || "")}</b></p>
+  <div class="row">${st.ok || st.shown ? `<button class="go" data-a="${C.p}next" data-n="${n}">Next sentence</button>` : `<button data-a="${C.p}show" data-n="${n}">Show the answer</button>`}<span class="note">Sentence ${st.s + 1} of ${set.length}</span></div></div></section>` };
+/* Word quiz: each word once, with four English meanings to choose from, all taken from this lesson or earlier ones. 75% or better finishes the lesson. */
+const quiz = n => { const L = D.lessons[n], q = st0().q[n] ??= { i: 0, right: 0 }, W = L.words;
+  if (q.end) { const ok = q.right / W.length >= .75; return `<section class="band"><div class="in" id="bquiz">${C.head(E, `<h2>Word quiz</h2><p>You got <b>${q.right} of ${W.length}</b> right.${ok ? ` Lesson finished${window.NAMES?.call() || ""}!` : " Get three quarters right to finish the lesson."}</p>`)}<div class="row">${ok && n < D.lessons.length - 1 ? `<a class="btn go" href="#${C.key}-${n + 1}">Next lesson</a>` : ""}<button data-a="${C.p}qagain" data-n="${n}">Try the quiz again</button></div></div></section>` }
+  const [bi, en] = W[q.i], all = D.lessons.slice(0, +n + 1).flatMap(x => x.words.map(y => y[1])).filter(x => x !== en);
+  const pick = [...new Set(all)].sort((a, b) => ((a.length * 7 + q.i * 13) % 11) - ((b.length * 7 + q.i * 13) % 11)).slice(0, 3), opts = [...pick, en].sort((a, b) => (a + q.i).length % 5 - (b + q.i).length % 5 || a.localeCompare(b));
+  return `<section class="band"><div class="in" id="bquiz">${C.head(E, `<h2>Word quiz</h2><p>What does this mean? ${q.i + 1} of ${W.length}</p>`)}
+  <p class="say" lang="${C.lang}">${E.esc(bi)}${C.say(E, bi)}</p><div class="row" style="flex-wrap:wrap">${opts.map(o => `<button data-a="${C.p}pick" data-n="${n}" data-o="${E.esc(o)}" ${q.pick ? "disabled" : ""} class="${q.pick && o === en ? "go" : ""}">${E.esc(o)}</button>`).join("")}</div>
+  <p role="status" style="min-height:1.5em;margin:10px 0"><b>${q.pick ? (q.pick === en ? "Right." : `Not quite: ${E.esc(bi)} means ${E.esc(en)}.`) : ""}</b></p>${q.pick ? `<button class="go" data-a="${C.p}qnext" data-n="${n}">${q.i + 1 < W.length ? "Next word" : "See your score"}</button>` : ""}</div></section>` };
+
+const V = {
+  home() { if (E.LANG.fr) return C.french(E); const d = st0().done, k = D.lessons.filter((_, n) => d[n]).length;
+    return `<section class="band sun"><div class="in"><p class="note" style="margin:0 0 6px">${C.title}</p><h1>Chapter One: ${E.esc(D.tp)}</h1><p style="margin:0">${E.esc(D.en)}. Level 1, A1.</p></div></section>
+    <section class="band"><div class="in"><div class="kapul flag bi-say">${C.pic(E)}<div><p style="margin:0 0 10px">${E.esc(window.NAMES?.hail(C.hello()) ?? C.hello())} ${E.esc(C.intro)}</p><p class="note" style="margin:0">${E.esc(C.credit)}</p>${ask()}</div></div></div></section>
+    <section class="band soft"><div class="in"><h2>Lessons <span class="note" style="font-size:16px;font-weight:400">${k} of ${D.lessons.length} lessons finished</span></h2><ol class="lessons">${D.lessons.map((l, n) => `<li><a href="#${C.key}-${n}">${E.paddle(d[n])}${E.esc(l.bi)} <span class="note">${E.esc(l.en)}</span></a></li>`).join("")}</ol></div></section>` },
+  lesson(n) { if (E.LANG.fr || !D.lessons[n]) return V.home(); const L = D.lessons[n], sec = x => `<section class="band"><div class="in">${x}</div></section>`, nav = (m, d) => D.lessons[m] ? `<a href="#${C.key}-${m}">${d === "p" ? `<b aria-hidden="true">\u2190</b> ${E.esc(D.lessons[m].bi)}` : `${E.esc(D.lessons[m].bi)} <b aria-hidden="true">\u2192</b>`}</a>` : "";
+    return `<section class="band sun"><div class="in"><div class="topline ltop"><p class="note" style="margin:0">Lesson ${n + 1} of ${D.lessons.length}</p><div><a href="#${C.home}" class="note" style="color:inherit">Chapter One: ${E.esc(D.tp)}</a><div role="navigation" aria-label="Previous and next lesson">${nav(n - 1, "p")}${nav(n + 1, "n")}</div></div></div><h1 lang="${C.lang}">${E.esc(L.bi)}</h1><p style="margin:0">${E.esc(L.en)}</p></div></section>
+    ${sec(`<div class="kapul tips">${C.pic(E)}<div><h3>${L.tips.length > 1 ? "Grammar tips" : "Grammar tip"}</h3>${L.tips.map(t => `<div class="tip"><p><b>${E.esc(t[0])}${/[.?!]$/.test(t[0]) ? "" : "."}</b> ${E.esc(t[1])}</p><p class="tp" lang="${C.lang}">${E.esc(t[2])}</p><p class="note">${E.esc(t[3])}</p></div>`).join("")}</div></div>`)}
+    ${sec(`<h2>Words</h2><ul class="words">${L.words.map(v => `<li><span class="tp" lang="${C.lang}">${E.esc(v[0])}${C.say(E, v[0].replace(/\?$/, ""))}</span><span>${E.esc(v[1])}${v[2] ? ` <span class="note">(${E.esc(v[2])})</span>` : ""}</span></li>`).join("")}</ul>`)}
+    ${sec(`<h2>In use</h2><div class="two" style="gap:0 clamp(24px,5vw,64px)">${L.lines.map(s => `<div class="rule"><p class="tp" style="margin:0" lang="${C.lang}">${E.esc(s[0])}${C.say(E, s[0])}</p><p class="note" style="margin:0">${E.esc(s[1])}</p></div>`).join("")}</div>`)}
+    ${build(n)}${quiz(n)}
+    <section class="band soft"><div class="in"><p class="note" style="margin:0">${E.esc(C.credit)}</p></div></section>` }
+};
+const A = {
+  [C.p + "tap"]: e => { const st = st0().b[e.n]; if (st.ok) return; st.line.push(+e.i); const L = D.lessons[e.n], [bi] = L.lines[L.build[st.s]], w = split(bi);
+    if (st.line.length === w.length) { if (st.line.map(i => w[i]).join(" ") === w.join(" ")) { st.ok = 1; st.m = ""; if (st.s >= L.build.length - 1) { st.fin = st.ever = 1 } else st.m = "Correct!" } else st.m = "That isn\u2019t the order we have. Tap a word to take it back and try again." } E.keep(); E.draw() },
+  [C.p + "back"]: e => { const st = st0().b[e.n]; st.line = st.line.filter(i => i !== +e.i); st.m = ""; E.keep(); E.draw() },
+  [C.p + "show"]: e => { st0().b[e.n].shown = 1; E.keep(); E.draw() },
+  [C.p + "next"]: e => { const st = st0().b[e.n], L = D.lessons[e.n]; if (st.s >= L.build.length - 1) { st.fin = st.ever = 1 } else Object.assign(st, { s: st.s + 1, line: [], ok: 0, shown: 0, m: "" }); E.keep(); E.draw() },
+  [C.p + "again"]: e => { st0().b[e.n] = { s: 0, line: [], ever: 1 }; E.keep(); E.draw(); E.$("bbuild")?.scrollIntoView({ block: "center" }) },
+  [C.p + "pick"]: e => { const q = st0().q[e.n], en = D.lessons[e.n].words[q.i][1]; q.pick = e.o; if (e.o === en) q.right++; E.keep(); E.draw() },
+  [C.p + "qnext"]: e => { const q = st0().q[e.n], W = D.lessons[e.n].words; q.pick = 0; if (q.i + 1 < W.length) q.i++; else { q.end = 1; if (q.right / W.length >= .75) { st0().done[e.n] = 1; E.sync() } } E.keep(); E.draw() },
+  [C.p + "qagain"]: e => { st0().q[e.n] = { i: 0, right: 0 }; E.keep(); E.draw(); E.$("bquiz")?.scrollIntoView({ block: "center" }) }
+};
+return { ...V, A } }
 
 /* ==== bislama.js ==== */
 // Lanem Bislama, Chapter One: a trial chapter, taught in English. It sits beside the Tok Pisin course and does not touch it.
@@ -2246,60 +2306,91 @@ const BIS = {
   ]
 };
 const BIS_CREDIT = "The grammar notes follow Terry Crowley, Bislama Reference Grammar (University of Hawai\u2019i Press, 2004). This is a trial chapter: a ni-Vanuatu reviewer will check it before more chapters follow.";
+TRIALS.bis = E => trialCourse({ data: BIS, key: "bis", home: "bislama", p: "b", lang: "bi", title: "Lanem Bislama: Learn Bislama", credit: BIS_CREDIT, hello: () => "Welkam!",
+  intro: "This is a trial of the Bislama course: Chapter One, taught in English. Bislama is the national language of Vanuatu and a close cousin of Tok Pisin.",
+  pic: E => E.kapulPic("flaengfoks"), head: (E, h) => E.kh("flaengfoks", h), say: (E, t) => E.sp(t),
+  french: E => `<section class="band sun"><div class="in"><h1>Bislama</h1></div></section><section class="band"><div class="in"><div class="kapul flag bi-say">${E.kapulPic("flaengfoks")}<div><p class="tp" lang="bi" style="margin:0 0 10px">Kos blong Bislama i stap long plan, be i no redi yet. Bae mi wok long hem afta we ol man blong Papua Niu Gini oli jekem kos blong Tok Pisin.</p><p style="margin:0">The Bislama course is planned but not yet ready. I will turn my mind to it once the Tok Pisin course has been finalised with native speakers.</p></div></div></div></section>` }, E);
 
-/* State: E.S.bis = {done:{n:1}, b:{n:{s,line,order,ok,fin,ever}}, q:{n:{i,pick,right,end}}} */
-let BIS_V, BIS_A;
-/* The site passes in its helpers once it has made them: they live inside its own script, out of reach of this file. */
-function bisInstall(E) {
-const bisS = () => { const x = E.S.bis ??= {}; x.done ??= {}; x.b ??= {}; x.q ??= {}; return x };
-/* A finished lesson is saved to the username at once. Without a username, on the public site, a line offers one. */
-const bisAsk = () => window.NAMES?.on && !NAMES.me ? `<p style="margin:10px 0 0"><a href="pacific/">Sign in or make a username</a> to keep your progress on your phone and your laptop.</p>` : "";
-const bisFox = () => E.kapulPic("flaengfoks");
-const bisWords = t => t.replace(/[.?!]+$/, "").split(/\s+/);
-const bisShuffle = (n, seed) => { const a = [...Array(n).keys()]; let x = seed + 7; for (let i = n - 1; i > 0; i--) { x = (x * 9301 + 49297) % 233280; const j = Math.floor(x / 233280 * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a.join() === [...Array(n).keys()].join() && n > 1 ? [...a.slice(1), a[0]] : a };
-const bisBuild = n => { const L = BIS.lessons[n], st = bisS().b[n] ??= { s: 0, line: [] }, set = L.build.map(i => L.lines[i]);
-  if (st.fin) { const last = set[set.length - 1]; return `<section class="band soft"><div class="in" id="bbuild">${E.kh("flaengfoks", `<h2>Build the sentence</h2><p><b>Complete!</b> You have built all the sentences.</p>`)}<p class="say">${E.esc(last[1])}</p><div class="build ok"><span class="say" style="margin:0" lang="bi">${E.esc(last[0])}</span></div><div class="row" style="margin-top:14px"><button class="go" data-a="bagain" data-n="${n}">Go again</button><span class="note">Sentence ${set.length} of ${set.length}</span></div></div></section>` }
-  const [bi, en] = set[st.s], w = bisWords(bi), end = (bi.match(/[.?!]+$/) || [""])[0], order = bisShuffle(w.length, n * 10 + st.s);
-  return `<section class="band soft"><div class="in" id="bbuild">${E.kh("flaengfoks", `<h2>Build the sentence</h2><p>Tap the words in order. Tap a word again to take it back.</p>`)}
-  <p class="say">${E.esc(en)}</p><div class="build ${st.ok ? "ok" : ""}" aria-label="Your sentence">${st.ok || st.shown ? `<span class="say" style="margin:0" lang="bi">${E.esc(bi)}</span>` : st.line.map(i => `<button class="tile" data-a="bback" data-n="${n}" data-i="${i}">${E.esc(w[i])}</button>`).join("") + `<b>${E.esc(end)}</b>`}</div>
-  ${st.ok || st.shown ? "" : `<div class="tray" aria-label="Words to use">${order.filter(i => !st.line.includes(i)).map(i => `<button class="tile" data-a="btap" data-n="${n}" data-i="${i}">${E.esc(w[i])}</button>`).join("")}</div>`}
-  <p role="status" style="min-height:1.5em;margin:10px 0"><b>${E.esc(st.m || "")}</b></p>
-  <div class="row">${st.ok || st.shown ? `<button class="go" data-a="bnext" data-n="${n}">Next sentence</button>` : `<button data-a="bshow" data-n="${n}">Show the answer</button>`}<span class="note">Sentence ${st.s + 1} of ${set.length}</span></div></div></section>` };
-/* Word quiz: each Bislama word once, with four English meanings to choose from, all taken from this lesson or earlier ones. 75% or better finishes the lesson. */
-const bisQuiz = n => { const L = BIS.lessons[n], q = bisS().q[n] ??= { i: 0, right: 0 }, W = L.words;
-  if (q.end) { const ok = q.right / W.length >= .75; return `<section class="band"><div class="in" id="bquiz">${E.kh("flaengfoks", `<h2>Word quiz</h2><p>You got <b>${q.right} of ${W.length}</b> right.${ok ? ` Lesson finished${window.NAMES?.call() || ""}!` : " Get three quarters right to finish the lesson."}</p>`)}<div class="row">${ok && n < BIS.lessons.length - 1 ? `<a class="btn go" href="#bis-${n + 1}">Next lesson</a>` : ""}<button data-a="bqagain" data-n="${n}">Try the quiz again</button></div></div></section>` }
-  const [bi, en] = W[q.i], all = BIS.lessons.slice(0, +n + 1).flatMap(x => x.words.map(y => y[1])).filter(x => x !== en);
-  const pick = [...new Set(all)].sort((a, b) => ((a.length * 7 + q.i * 13) % 11) - ((b.length * 7 + q.i * 13) % 11)).slice(0, 3), opts = [...pick, en].sort((a, b) => (a + q.i).length % 5 - (b + q.i).length % 5 || a.localeCompare(b));
-  return `<section class="band"><div class="in" id="bquiz">${E.kh("flaengfoks", `<h2>Word quiz</h2><p>What does this mean? ${q.i + 1} of ${W.length}</p>`)}
-  <p class="say" lang="bi">${E.esc(bi)}${E.sp(bi)}</p><div class="row" style="flex-wrap:wrap">${opts.map(o => `<button data-a="bpick" data-n="${n}" data-o="${E.esc(o)}" ${q.pick ? "disabled" : ""} class="${q.pick && o === en ? "go" : ""}">${E.esc(o)}</button>`).join("")}</div>
-  <p role="status" style="min-height:1.5em;margin:10px 0"><b>${q.pick ? (q.pick === en ? "Right." : `Not quite: ${E.esc(bi)} means ${E.esc(en)}.`) : ""}</b></p>${q.pick ? `<button class="go" data-a="bqnext" data-n="${n}">${q.i + 1 < W.length ? "Next word" : "See your score"}</button>` : ""}</div></section>` };
-
-BIS_V = {
-  bislamaFr() { return `<section class="band sun"><div class="in"><h1>Bislama</h1></div></section><section class="band"><div class="in"><div class="kapul flag bi-say">${bisFox()}<div><p class="tp" lang="bi" style="margin:0 0 10px">Kos blong Bislama i stap long plan, be i no redi yet. Bae mi wok long hem afta we ol man blong Papua Niu Gini oli jekem kos blong Tok Pisin.</p><p style="margin:0">The Bislama course is planned but not yet ready. I will turn my mind to it once the Tok Pisin course has been finalised with native speakers.</p></div></div></div></section>` },
-  bislama() { if (E.LANG.fr) return BIS_V.bislamaFr(); const d = bisS().done, k = BIS.lessons.filter((_, n) => d[n]).length;
-    return `<section class="band sun"><div class="in"><p class="note" style="margin:0 0 6px">Lanem Bislama: Learn Bislama</p><h1>Chapter One: ${E.esc(BIS.tp)}</h1><p style="margin:0">${E.esc(BIS.en)}. Level 1, A1.</p></div></section>
-    <section class="band"><div class="in"><div class="kapul flag bi-say">${bisFox()}<div><p style="margin:0 0 10px">${E.esc(window.NAMES?.hail("Welkam!") ?? "Welkam!")} This is a trial of the Bislama course: Chapter One, taught in English. Bislama is the national language of Vanuatu and a close cousin of Tok Pisin.</p><p class="note" style="margin:0">${E.esc(BIS_CREDIT)}</p>${bisAsk()}</div></div></div></section>
-    <section class="band soft"><div class="in"><h2>Lessons <span class="note" style="font-size:16px;font-weight:400">${k} of ${BIS.lessons.length} lessons finished</span></h2><ol class="lessons">${BIS.lessons.map((l, n) => `<li><a href="#bis-${n}">${E.paddle(d[n])}${E.esc(l.bi)} <span class="note">${E.esc(l.en)}</span></a></li>`).join("")}</ol></div></section>` },
-  bisLesson(n) { if (E.LANG.fr || !BIS.lessons[n]) return BIS_V.bislama(); const L = BIS.lessons[n], sec = x => `<section class="band"><div class="in">${x}</div></section>`, nav = (m, d) => BIS.lessons[m] ? `<a href="#bis-${m}">${d === "p" ? `<b aria-hidden="true">\u2190</b> ${E.esc(BIS.lessons[m].bi)}` : `${E.esc(BIS.lessons[m].bi)} <b aria-hidden="true">\u2192</b>`}</a>` : "";
-    return `<section class="band sun"><div class="in"><div class="topline ltop"><p class="note" style="margin:0">Lesson ${n + 1} of ${BIS.lessons.length}</p><div><a href="#bislama" class="note" style="color:inherit">Chapter One: ${E.esc(BIS.tp)}</a><div role="navigation" aria-label="Previous and next lesson">${nav(n - 1, "p")}${nav(n + 1, "n")}</div></div></div><h1 lang="bi">${E.esc(L.bi)}</h1><p style="margin:0">${E.esc(L.en)}</p></div></section>
-    ${sec(`<div class="kapul tips">${bisFox()}<div><h3>${L.tips.length > 1 ? "Grammar tips" : "Grammar tip"}</h3>${L.tips.map(t => `<div class="tip"><p><b>${E.esc(t[0])}${/[.?!]$/.test(t[0]) ? "" : "."}</b> ${E.esc(t[1])}</p><p class="tp" lang="bi">${E.esc(t[2])}</p><p class="note">${E.esc(t[3])}</p></div>`).join("")}</div></div>`)}
-    ${sec(`<h2>Words</h2><ul class="words">${L.words.map(v => `<li><span class="tp" lang="bi">${E.esc(v[0])}${E.sp(v[0].replace(/\?$/, ""))}</span><span>${E.esc(v[1])}${v[2] ? ` <span class="note">(${E.esc(v[2])})</span>` : ""}</span></li>`).join("")}</ul>`)}
-    ${sec(`<h2>In use</h2><div class="two" style="gap:0 clamp(24px,5vw,64px)">${L.lines.map(s => `<div class="rule"><p class="tp" style="margin:0" lang="bi">${E.esc(s[0])}${E.sp(s[0])}</p><p class="note" style="margin:0">${E.esc(s[1])}</p></div>`).join("")}</div>`)}
-    ${bisBuild(n)}${bisQuiz(n)}
-    <section class="band soft"><div class="in"><p class="note" style="margin:0">${E.esc(BIS_CREDIT)}</p></div></section>` }
+/* ==== tetum.js ==== */
+// Aprende Tetun, Chapter One: a trial chapter, taught in English. It sits beside the Tok Pisin course and shares its lesson engine with Bislama (trial.js).
+// The variety is Tetun Dili (Tetun Prasa), not Tetun Terik. Grammar and words follow two books:
+//   Catharina Williams-van Klinken, Tetun Language Course, 3rd edition (Peace Corps East Timor, 2015), chapters 1 to 5;
+//   Catharina Williams-van Klinken, John Hajek and Rachel Nordlinger, A short grammar of Tetun Dili (LINCOM Europa, 2002).
+// The spelling is the official one (Government Decree 1/2004). The books use their own learner's spelling: hau, diak, nee, nebee, koalia, laós, baa, senhór are ha'u, di'ak, ne'e, ne'ebé, ko'alia, la'ós, bá, señór here.
+// The sentences are ours, built on the patterns in the books, and are to be checked by a Timorese reviewer.
+// Each lesson: tips [title, text, Tetum example, English], words [Tetum, English, note], lines (In use) [Tetum, English], build: indexes into lines.
+const TET = {
+  tp: "Hasoru malu", en: "Meeting people",
+  lessons: [
+    { bi: "Bondia!", en: "Greetings",
+      tips: [
+        ["Three greetings", "Bondia is for the morning, botardi for the afternoon and bonoiti for the evening and night. All three come from Portuguese, and so do the everyday goodbyes.", "Botardi, señór.", "Good afternoon, sir."],
+        ["How are you?", "Di'ak ka lae? means \"well or not?\". There is no short way to say \"and you?\", so ask the whole question back.", "Ha'u di'ak. Señór di'ak ka lae?", "I'm well. How are you, sir?"],
+        ["Thank you depends on you", "A man says obrigadu and a woman says obrigada, whoever they are thanking.", "Di'ak, obrigada.", "Well, thank you. (a woman speaking)"],
+        ["The apostrophe", "It marks a small catch in the throat, like the one in the middle of \"uh-oh\". Many people in Dili leave it out when they speak, and many leave it out in writing, so you will also see hau and diak. Most words are stressed on the second-last syllable.", "Ha'u di'ak.", "I'm well."]
+      ],
+      words: [["bondia", "good morning", "from Portuguese \"bom dia\""], ["botardi", "good afternoon", "from Portuguese \"boa tarde\""], ["bonoiti", "good evening, good night", "from Portuguese \"boa noite\""], ["di'ak", "good, well"], ["ha'u", "I, me"], ["señór", "sir, Mr"], ["señora", "madam, Mrs"], ["obrigadu", "thank you (a man speaking)"], ["obrigada", "thank you (a woman speaking)"], ["até logu", "see you later today"], ["até amañá", "see you tomorrow"], ["adeus", "goodbye"]],
+      lines: [["Bondia, señora. Di'ak ka lae?", "Good morning, madam. How are you?"], ["Ha'u di'ak, obrigadu.", "I'm well, thank you. (a man speaking)"], ["Señór di'ak ka lae?", "How are you, sir?"], ["Botardi, señór.", "Good afternoon, sir."], ["Bonoiti. Até amañá!", "Good night. See you tomorrow!"], ["Adeus, señora. Até logu!", "Goodbye, madam. See you later!"]],
+      build: [0, 1, 2, 4, 5] },
+    { bi: "Ha'u, ita, nia", en: "I, you, he and she",
+      tips: [
+        ["One form each", "Nia is he, she, him and her. A pronoun never changes its form: the word order shows who does what.", "Nia haree ha'u.", "She sees me. / He sees me."],
+        ["Choosing the right \"you\"", "Use ita to one adult, and ita-boot to be formal. Ó is for children, close friends and family, and can sound rude to anyone else. Imi is for more than one person.", "Ha'u haree imi.", "I can see you all."],
+        ["A title is better still", "People often use a title where English says \"you\". Maun (older brother), mana (older sister) and alin (younger brother or sister) are friendly, and you can use them with people outside your family.", "Mana di'ak ka lae?", "How are you? (to a woman around your age or a little older)"],
+        ["Two kinds of \"we\"", "Ita also means \"we\" when it includes the person you are talking to. Ami leaves them out. If you know Tok Pisin, that is yumi and mipela.", "Ami bá Dili.", "We are going to Dili. (not you)"]
+      ],
+      words: [["nia", "he, she; him, her"], ["ita", "you (polite); we (including you)"], ["ita-boot", "you (formal)"], ["ó", "you (to a child or a close friend)"], ["ami", "we, us (not including you)"], ["imi", "you (more than one)"], ["sira", "they, them"], ["bá", "go"], ["haree", "see"], ["maun", "older brother"], ["mana", "older sister"], ["alin", "younger brother or sister"]],
+      lines: [["Mana di'ak ka lae?", "How are you, older sister?"], ["Ha'u haree nia.", "I can see her."], ["Nia haree ha'u.", "She can see me."], ["Ami bá Dili.", "We are going to Dili. (not you)"], ["Imi haree sira.", "You all see them."], ["Bondia, maun. Ita di'ak ka lae?", "Good morning, older brother. How are you?"], ["Alin, até logu!", "See you later, little brother!"]],
+      build: [0, 1, 2, 3, 5] },
+    { bi: "Ha'u mestri", en: "Saying who someone is",
+      tips: [
+        ["No word for \"am\" or \"is\"", "Put the two halves side by side. Tetum has no word for \"to be\", or for \"a\" in sentences like this one.", "Nia doutór.", "She is a doctor."],
+        ["Not: la", "Put la straight before a verb or a describing word.", "Ha'u la kole.", "I'm not tired."],
+        ["Not: la'ós", "Before a noun, use la'ós instead. It often comes with a correction.", "Nia la'ós doutór. Nia mestri.", "He is not a doctor. He is a teacher."],
+        ["Words stay the same", "Nouns have no plural ending and verbs have no tenses. Ami bá can mean we go, we went or we will go, and the rest of the talk makes it clear.", "Sira mestri.", "They are teachers."]
+      ],
+      words: [["mestri", "teacher (a man)", "from Portuguese \"mestre\""], ["mestra", "teacher (a woman)"], ["doutór", "doctor"], ["polísia", "police, police officer"], ["moras", "sick"], ["kole", "tired"], ["hamlaha", "hungry"], ["hamrook", "thirsty"], ["la", "not (before a verb or a describing word)"], ["la'ós", "not (before a noun)"], ["maibé", "but"]],
+      lines: [["Ha'u mestra.", "I am a teacher. (a woman speaking)"], ["Sira polísia.", "They are police officers."], ["Ha'u la moras.", "I am not sick."], ["Nia la'ós mestri. Nia doutór.", "He is not a teacher. He is a doctor."], ["Ami hamlaha, maibé ami la hamrook.", "We are hungry, but we are not thirsty."], ["Ha'u la'ós doutór.", "I am not a doctor."], ["Nia moras.", "She is sick."]],
+      build: [2, 3, 4, 5, 1] },
+    { bi: "Ha'u-nia naran", en: "Names and family",
+      tips: [
+        ["Asking a name", "Ask with saida, \"what\". You will also hear the short form sá: naran sá? The question word sits where the answer goes.", "Ita-nia naran saida?", "What is your name?"],
+        ["With or without nia", "You can also leave nia out when you give a name. Both ways are common.", "Ha'u naran Lisa.", "My name is Lisa."],
+        ["Mine and yours", "Put nia between the owner and the thing. The official spelling joins it to ha'u, ita and the other pronouns with a hyphen.", "Maria nia uma.", "Maria's house."],
+        ["His and hers", "Nia is already \"he\" or \"she\", so one nia is enough for \"his\" and \"her\".", "Nia inan di'ak ka lae?", "How is her mother?"]
+      ],
+      words: [["naran", "name"], ["saida", "what"], ["sé", "who"], ["ne'e", "this"], ["ha'u-nia", "my"], ["ita-nia", "your (polite); our (including you)"], ["inan", "mother"], ["aman", "father"], ["oan", "child, son or daughter"], ["kaben", "husband or wife"], ["belun", "friend"], ["uma", "house, home"]],
+      lines: [["Ita-nia naran saida?", "What is your name?"], ["Ha'u-nia naran Lisa.", "My name is Lisa."], ["Ne'e sé?", "Who is this?"], ["Ne'e ha'u-nia inan.", "This is my mother."], ["Nia ha'u-nia belun.", "She is my friend."], ["Ne'e Maria nia uma.", "This is Maria's house."], ["Ha'u-nia oan nia naran Tomás.", "My child's name is Tomás."]],
+      build: [0, 1, 3, 5, 6] },
+    { bi: "Ita hosi ne'ebé?", en: "Where are you from?",
+      tips: [
+        ["Hosi: from", "Hosi says where you come from, and it needs no other verb. Some people say husi. Ne'ebé, \"where\", takes the place of the answer.", "Ha'u hosi Austrália.", "I'm from Australia."],
+        ["Iha: in, at, on", "Iha is the all-purpose word for place. Where something is: iha ne'ebé? Here: iha ne'e. There: iha ne'ebá.", "Maria iha uma.", "Maria is at home."],
+        ["Where are you going?", "Ita bá ne'ebé? is a friendly greeting to someone walking by, not a nosy question. A short, vague answer is fine.", "Bá uma.", "Going home."]
+      ],
+      words: [["hosi", "from", "also husi"], ["ne'ebé", "where"], ["iha", "in, at, on"], ["iha ne'e", "here"], ["iha ne'ebá", "there"], ["hela", "live, stay"], ["servisu", "work", "from Portuguese \"serviço\""], ["mai", "come"], ["eskola", "school"], ["Austrália", "Australia"]],
+      lines: [["Ita hosi ne'ebé?", "Where are you from?"], ["Ha'u hosi Austrália.", "I'm from Australia."], ["Ita hela iha ne'ebé?", "Where do you live?"], ["Ha'u hela iha Dili.", "I live in Dili."], ["Nia servisu iha eskola.", "She works at a school."], ["Ita bá ne'ebé?", "Where are you going?"], ["Ami bá uma.", "We are going home. (not you)"], ["Sira hela iha ne'ebá.", "They live there."]],
+      build: [0, 2, 3, 4, 7] },
+    { bi: "Ita hatene Tetun ka?", en: "Can you speak Tetum?",
+      tips: [
+        ["Tetun or Tetum?", "English often uses the Portuguese spelling, Tetum. In the language itself it is Tetun, with an n, and the stress is on the first syllable.", "Ha'u ko'alia Tetun.", "I speak Tetum."],
+        ["Asking yes or no", "Add ka to the end of a sentence to make it a question.", "Ita kole ka?", "Are you tired?"],
+        ["Yes: say the verb again", "Sin and lae mean yes and no, but the usual answer repeats the main word of the question, with la in front for no.", "Ita hatene Inglés ka? Hatene. / La hatene.", "Do you know English? I do. / I don't."],
+        ["Know and can", "Hatene is to know something or know how to do it. Bele is to be able or allowed to.", "Ha'u bele bá ka?", "May I go?"]
+      ],
+      words: [["hatene", "know, know how to"], ["ko'alia", "speak, talk"], ["kompriende", "understand", "also komprende"], ["bele", "can, may"], ["ka", "makes a question; or"], ["sin", "yes"], ["lae", "no"], ["uitoan", "a little", "also oituan"], ["neineik", "slowly"], ["favór ida", "please"], ["deskulpa", "sorry"], ["ho", "and, with"], ["Inglés", "English"], ["Portugés", "Portuguese"]],
+      lines: [["Ita hatene ko'alia Tetun ka?", "Do you know how to speak Tetum?"], ["Hatene uitoan.", "Yes, a little."], ["Ha'u ko'alia Inglés ho Portugés.", "I speak English and Portuguese."], ["Deskulpa, ha'u la kompriende.", "Sorry, I don't understand."], ["Favór ida, ko'alia neineik.", "Please speak slowly."], ["Ita bele ko'alia Inglés ka?", "Can you speak English?"], ["Lae, ha'u la hatene.", "No, I don't know."]],
+      build: [0, 2, 3, 4, 5] }
+  ]
 };
-BIS_A = {
-  btap: e => { const st = bisS().b[e.n]; if (st.ok) return; st.line.push(+e.i); const L = BIS.lessons[e.n], [bi] = L.lines[L.build[st.s]], w = bisWords(bi);
-    if (st.line.length === w.length) { if (st.line.map(i => w[i]).join(" ") === w.join(" ")) { st.ok = 1; st.m = ""; if (st.s >= L.build.length - 1) { st.fin = st.ever = 1 } else st.m = "Correct!" } else st.m = "That isn\u2019t the order we have. Tap a word to take it back and try again." } E.keep(); E.draw() },
-  bback: e => { const st = bisS().b[e.n]; st.line = st.line.filter(i => i !== +e.i); st.m = ""; E.keep(); E.draw() },
-  bshow: e => { bisS().b[e.n].shown = 1; E.keep(); E.draw() },
-  bnext: e => { const st = bisS().b[e.n], L = BIS.lessons[e.n]; if (st.s >= L.build.length - 1) { st.fin = st.ever = 1 } else Object.assign(st, { s: st.s + 1, line: [], ok: 0, shown: 0, m: "" }); E.keep(); E.draw() },
-  bagain: e => { bisS().b[e.n] = { s: 0, line: [], ever: 1 }; E.keep(); E.draw(); E.$("bbuild")?.scrollIntoView({ block: "center" }) },
-  bpick: e => { const q = bisS().q[e.n], en = BIS.lessons[e.n].words[q.i][1]; q.pick = e.o; if (e.o === en) q.right++; E.keep(); E.draw() },
-  bqnext: e => { const q = bisS().q[e.n], W = BIS.lessons[e.n].words; q.pick = 0; if (q.i + 1 < W.length) q.i++; else { q.end = 1; if (q.right / W.length >= .75) { bisS().done[e.n] = 1; E.sync() } } E.keep(); E.draw() },
-  bqagain: e => { bisS().q[e.n] = { i: 0, right: 0 }; E.keep(); E.draw(); E.$("bquiz")?.scrollIntoView({ block: "center" }) }
-};
-return { BIS_V, BIS_A } }
+const TET_CREDIT = "The grammar notes follow Catharina Williams-van Klinken, Tetun Language Course (Peace Corps East Timor, 2015), and Williams-van Klinken, Hajek and Nordlinger, A short grammar of Tetun Dili (LINCOM Europa, 2002). The spelling is the official one of Timor-Leste. This is a trial chapter: a Timorese reviewer has not checked it yet.";
+/* The flag of Timor-Leste is the only picture until there are Timorese prints. There is no listen button: no voice here has learnt Tetum. */
+const TET_FLAG = cls => `<img src="fr/guide/timor-leste.svg" class="${cls}" style="align-self:start" alt="The flag of Timor-Leste">`;
+TRIALS.tet = E => trialCourse({ data: TET, key: "tet", home: "tetum", p: "tet", lang: "tet", title: "Aprende Tetun: Learn Tetum", credit: TET_CREDIT,
+  hello: () => { const h = new Date().getHours(); return h >= 4 && h < 12 ? "Bondia!" : h >= 12 && h < 18 ? "Botardi!" : "Bonoiti!" },
+  intro: "This is a trial of the Tetum course: Chapter One, taught in English. Tetum is an official language of Timor-Leste, with Portuguese, and the one most Timorese share. You will learn the Tetum of Dili, the capital.",
+  pic: () => TET_FLAG("wide"), head: (E, h) => h, say: () => "",
+  french: () => `<section class="band sun"><div class="in"><h1>Tetum</h1></div></section><section class="band"><div class="in"><div class="kapul flag bi-say">${TET_FLAG("wide")}<div><p style="margin:0">The Tetum course has just begun. Its first chapter is open as a trial, for now only in English.</p></div></div></div></section>` }, E);
 
 /* ==== fr.js ==== */
 // The French version of every text in the course. Loaded only when a visitor chooses French; lang.js puts it in place.
@@ -6338,6 +6429,9 @@ const FR_DATA={
 "Tok Pisin for health work, the law, mining projects and community work.": "Le tok pisin pour la santé, le droit, les projets miniers et le travail associatif.",
 "Sorry, the AI features are not available yet. Watch this space!": "Désolé, les fonctions d’IA ne sont pas encore disponibles. Restez à l’écoute !",
 "Kapul": "Kapul",
+"Tetum": "Tétoum",
+"The flag of Timor-Leste": "Le drapeau du Timor-Leste",
+"The Tetum course has just begun. Its first chapter is open as a trial, for now only in English.": "Le cours de tétoum commence à peine. Son premier chapitre est ouvert à l’essai, pour l’instant seulement en anglais.",
 "Bislama": "Bichelamar",
 "A flying fox holding the flag of Vanuatu": "Une roussette tenant le drapeau du Vanuatu",
 "The Bislama course is planned but not yet ready. I will turn my mind to it once the Tok Pisin course has been finalised with native speakers.": "Le cours de bichelamar est prévu, mais il n’est pas encore prêt. Je m’y consacrerai une fois que le cours de tok pisin aura été finalisé avec des locuteurs natifs.",
@@ -6924,11 +7018,11 @@ Promise.all([use("db"),use("user")]).then(async([d,u])=>{db=d;if(!d)return;
   try{uid=await u?.id()}catch(e){}
   if(uid)try{const p=await d.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).get();if(p.exists){const v=p.data();if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}const ids=new Set(S.results.map(r=>r.id));S.results=[...S.results,...(v.results||[]).filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);keep();draw()}}catch(e){}
 });
-/* Finished Bislama lessons (bis), review switches (rw) and places in the spaced review (sr) from elsewhere: for each word the newest wins. */
-const newest=v=>{if(v.bis?.done){const b=S.bis??={};b.done={...v.bis.done,...b.done}}["rw","sr"].forEach(k=>Object.entries(v[k]||{}).forEach(([w,x])=>{if(!(S[k]?.[w]?.[0]>=x[0]))(S[k]??={})[w]=x}))};
-const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30),rw:S.rw||{},sr:S.sr||{},bis:{done:S.bis?.done||{}}}).catch(()=>{});window.NAMES?.soon()};
+/* Finished lessons in the trial chapters (bis for Bislama, tet for Tetum), review switches (rw) and places in the spaced review (sr) from elsewhere: for each word the newest wins. */
+const newest=v=>{["bis","tet"].forEach(k=>{if(v[k]?.done){const b=S[k]??={};b.done={...v[k].done,...b.done}}});["rw","sr"].forEach(k=>Object.entries(v[k]||{}).forEach(([w,x])=>{if(!(S[k]?.[w]?.[0]>=x[0]))(S[k]??={})[w]=x}))};
+const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30),rw:S.rw||{},sr:S.sr||{},bis:{done:S.bis?.done||{}},tet:{done:S.tet?.done||{}}}).catch(()=>{});window.NAMES?.soon()};
 /* On the public site, progress is also kept under the learner's username, if they made one on the front page (names.js). */
-window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results,S.rw||{},S.sr||{},S.bis?.done||{}]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
+window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results,S.rw||{},S.sr||{},S.bis?.done||{},S.tet?.done||{}]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
 
 /* ---------- AI ---------- */
 const STYLE=()=>`You are an expert in Tok Pisin as spoken in Papua New Guinea. Write standard Tok Pisin in the common written spelling (bilong, long, save, dispela, mipela, wantaim).
@@ -7102,8 +7196,9 @@ words(){const {q,vs,on,L,due}=wdSync(),c=q.deck[0],t=S.wt,left=q.deck.length,pil
 flashcards(){return `<section class="band sun"><div class="in">${hk(["kom2"],`<h1>Download Flashcards</h1><p>One file for each lesson, about 15 words each. Import them into Anki or Flashcards Deluxe.</p>${(n=>n?`<div class="row"><button class="go" data-a="rvsave" data-k="all">All ${wordsN(n)} you are reviewing</button></div><p class="note" id="rv-all" role="status"></p>`:"")(rvCount())}`)}</div></section>
   <section class="band"><div class="in">${UNITS.map((u,i)=>`<div class="lv"><div><h2 style="font-size:20px">${esc(u.tp)}</h2><p class="note">${esc(u.en)}</p>${i===0?art("naip","tool"):""}</div><ul class="cards">${[[u.first.title,`u${i+1}`,u.core],...u.lessons.map(l=>[l.title,`u${i+1}-l${l.n}`,l.to-l.from]),["All words in this chapter",`u${i+1}-all`,u.v.length]].map(([t,id,n],j)=>`<li><button data-a="wsave" data-k="${id}">${id.endsWith("-all")?"":`Lesson ${j+1}: `}${esc(t)}</button><span class="note" id="x-${id}" role="status">${n} cards</span></li>`).join("")}</ul></div>`).join("")}</div></section><div class="scene low">${art("kanu-insait","","The framework of a canoe")}</div>`},
 /* Bislama: a flying fox from Vanuatu says the course is on its way. The Bislama line is a draft until a Ni-Vanuatu speaker checks it. */
-/* Bislama: Chapter One as a trial (bislama.js). The French site keeps the "planned" note. */
-bislama(){return BIS_V.bislama()},
+/* Bislama and Tetum: Chapter One as a trial (trial.js, bislama.js, tetum.js). The French site shows a note instead. */
+bislama(){return TR.bis.home()},
+tetum(){return TR.tet.home()},
 "about-me"(){return `<section class="band sun slim"><div class="in">${hk(["kundu-1","paspas"],`<h1>${esc(ME.title)}</h1>`)}</div></section>
   <section class="band"><div class="in"><div style="max-width:680px">${kh("sit","<h2>Donate to Lainim Tok Pisin</h2>")}${ME.give.map(x=>`<p>${esc(x)}</p>`).join("")}${DONATE_URL?`<a class="btn go" href="${esc(DONATE_URL)}" target="_blank" rel="noopener">Donate to Lainim Tok Pisin</a>`:`<p><b>Donations are not open yet.</b> The link will appear here.</p>`}</div></div></section>
   <section class="band soft" id="creator"><div class="in"><div class="two">${[[ME.about,ME.text,"en"],[ME.aboutTp,ME.textTp,"tpi"]].map(([h,t,l])=>`<div lang="${l}"><h2>${esc(h)}</h2>${t.map(x=>`<p>${esc(x).replace(/[\w.]+@[\w.]+\w/,m=>`<a href="mailto:${m}">${m}</a>`)}</p>`).join("")}</div>`).join("")}</div>${art("paris","home-pic")}</div></section>`},
@@ -7401,7 +7496,7 @@ async function submit(){const x=S.ex;if(!x)return;const f=x.form,wrong=[];
 /* ---------- actions ---------- */
 const A={
 vall:e=>{(S.all??={})[e.n]=!S.all[e.n];keep();draw()},
-  langgo:()=>{const p=S.pick||S.pair||SIDE,l=p.split("-")[0];delete S.pick;keep();LTP.go(l+"-tpi");if(p==="en-bi")location.hash="bislama"},
+  langgo:()=>{const p=S.pick||S.pair||SIDE,l=p.split("-")[0];delete S.pick;keep();LTP.go(l+"-tpi");if(p==="en-bi")location.hash="bislama";if(p==="en-tet")location.hash="tetum"},
 jumble:e=>{const j=jum(e.k),n=core(e.k).map((_,i)=>i);Object.assign(j,{on:true,put:[],tiles:mix(n),rows:mix(n),m1:""});pick=null;keep();draw()},
 skipjumble:e=>{const j=jum(e.k);j.on=false;j.done=true;pick=null;keep();draw();$("build")?.scrollIntoView({block:"center"})},
 unjumble:e=>{jum(e.k).on=false;pick=null;keep();draw()},
@@ -7502,9 +7597,9 @@ const sail=v=>{const b=M.querySelector(".voyage span");if(v!==sailV){sailV=v;sai
   if(!far||gone>delay+duration)return;
   b.animate([{left:"0%",transform:"translateX(0%)"},{left:b.style.left,transform:b.style.transform}],{delay,duration,easing:"cubic-bezier(.4,0,.3,1)",fill:"backwards"}).currentTime=gone};
 function draw(top){if(!here())return;const v=view(),a=document.activeElement,id=a?.id,sel=a?.selectionStart,u=v.match(/^unit-(\d+)(?:-(\d+))?$/),y=scrollY;
-  const vol=v.match(/^volume-([1234])$/),bl=v.match(/^bis-(\d+)$/);if(u?.[2]!==undefined&&!S.begun){S.begun=1;keep()} /* a first lesson has been opened */
-  M.innerHTML=bl?BIS_V.bisLesson(+bl[1]):vol?V.volume(+vol[1]):u&&UNITS[u[1]-1]?(u[2]!==undefined&&les(u[1]-1,u[2])?V.lesson(u[1]-1,+u[2]):V.unit(u[1]-1)):(Object.hasOwn(V,v)&&!["unit","lesson","volume"].includes(v)?V[v]:V.home)();LANG.now?.(M);
-  document.querySelectorAll("nav a").forEach(n=>{const h=n.hash.slice(1);(h!=="home"&&(h===v||(h==="bislama"&&bl)||(h==="course"&&(u||vol||v==="hiri-motu"||v==="flashcards"||v==="words"||v==="about"||v==="sounds"||v==="harim-nius"))||(h==="exams"&&/^exam$|^result$/.test(v))))?n.setAttribute("aria-current","page"):n.removeAttribute("aria-current")});
+  const vol=v.match(/^volume-([1234])$/),bl=v.match(/^(bis|tet)-(\d+)$/);if(u?.[2]!==undefined&&!S.begun){S.begun=1;keep()} /* a first lesson has been opened */
+  M.innerHTML=bl?TR[bl[1]].lesson(+bl[2]):vol?V.volume(+vol[1]):u&&UNITS[u[1]-1]?(u[2]!==undefined&&les(u[1]-1,u[2])?V.lesson(u[1]-1,+u[2]):V.unit(u[1]-1)):(Object.hasOwn(V,v)&&!["unit","lesson","volume"].includes(v)?V[v]:V.home)();LANG.now?.(M);
+  document.querySelectorAll("nav a").forEach(n=>{const h=n.hash.slice(1);(h!=="home"&&(h===v||(h==="bislama"&&bl?.[1]==="bis")||(h==="course"&&(u||vol||v==="hiri-motu"||v==="flashcards"||v==="words"||v==="about"||v==="sounds"||v==="harim-nius"))||(h==="exams"&&/^exam$|^result$/.test(v))))?n.setAttribute("aria-current","page"):n.removeAttribute("aria-current")});
   document.body.classList.toggle("at-front",v==="languages");/* The note on costs shows where the AI is used; the picture credit shows on every page. */
   {const free=["home","talk","exams","exam","result"].includes(v);$("foot-free").hidden=!free;document.querySelector("footer").classList.toggle("slim-foot",!free&&v!=="home")}$("foot-me").hidden=v!=="home";if($("rv-n")){rvTell();if(libQ||libOn!=="all"){$("lib-q").value=libQ;libFilter(libQ)}}matchFoot();watchBubble();sail(v);if(top===1)scrollTo(0,location.hash==="#creator"?$("creator").offsetTop:0);else{scrollTo(0,y);if(id&&$(id)){$(id).focus({preventScroll:true});try{$(id).setSelectionRange(sel,sel)}catch(e){}}}tick()}
 function tick(){if(!here())return;const c=$("clock");if(!c||!S.ex)return;const s=Math.round((S.ex.end-Date.now())/1000);c.textContent=s<=0?"Time is up. Hand in now":Math.floor(s/60)+":"+String(s%60).padStart(2,"0")+" left"}
@@ -7527,7 +7622,7 @@ M.addEventListener("pointerdown",e=>{const b=e.target.closest(".tile");if(!b||e.
 document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.hash!==location.hash)return;e.preventDefault();const behavior=matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
   scrollTo({top:0,behavior})});
 M.addEventListener("submit",e=>{e.preventDefault();F[e.target.dataset.f]?.(e.target.dataset)});
-bisInstall({get S(){return S},LANG,keep,sync,draw,esc,sp,kh,kapulPic,paddle,$});Object.assign(A,BIS_A);
+const TR=Object.fromEntries(Object.entries(TRIALS).map(([k,f])=>[k,f({get S(){return S},LANG,keep,sync,draw,esc,sp,kh,kapulPic,paddle,$})]));Object.values(TR).forEach(x=>Object.assign(A,x.A));
 M.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
   if(b.dataset.mic){if(listening){mic.stop()}else{listening=b.dataset.mic;b.textContent="Stop";mic.start().catch(()=>{listening=null;b.textContent="Speak"})}return}
   if(b.dataset.say){const stop=()=>{tts?tts.stop():window.speechSynthesis?.cancel()};if(speaking===b){stop();speaking=null;b.dataset.icon?b.classList.remove("on"):b.textContent=b.dataset.l||"Listen";return}if(speaking){stop();speaking.dataset.icon?speaking.classList.remove("on"):speaking.textContent=speaking.dataset.l||"Listen"}speak(b.dataset.say);speaking=b;b.dataset.icon?b.classList.add("on"):b.textContent="Stop";return}
