@@ -2054,12 +2054,6 @@ const KAPUL_PIC={
   532,
   "A flying fox holding the flag of Vanuatu"
  ],
- "lafaek": [
-  "fr/guide/lafaek.webp",
-  569,
-  560,
-  "A stone crocodile holding the flag of Timor-Leste"
- ],
  "face": [
   "fr/guide/face.webp",
   200,
@@ -2175,13 +2169,13 @@ const READY = ["en-tpi","fr-tpi"];
 // Shown for a pair that is not ready yet: [message, button]
 const PLANNED = {
 "en-bi":["Chapter One is open as a trial.","Try Bislama"],
-"en-tet":["Chapter One is open as a trial.","Try Tetum"],
-"fr-tet":["Le cours de t\u00e9toum commence \u00e0 peine\u00a0: son premier chapitre n\u2019existe pour l\u2019instant qu\u2019en anglais. Le tok pisin, lui, est d\u00e9j\u00e0 ouvert.","Commencer par le tok pisin"],
+"en-tet":["Tetum has a course of its own, with a pronunciation guide and twenty-four lessons.","Learn Tetum"],
+"fr-tet":["Le cours de t\u00e9toum existe en anglais et en portugais, mais pas encore en fran\u00e7ais.","Voir le cours de t\u00e9toum"],
 // A third item adds a link: [link text, address, text after the link]
 "en-fr":["French for Jesse, a French course built on the same engine.","Go to French for Jesse"],
 "fr-bi":["Le cours de bichelamar est pr\u00e9vu, mais il n\u2019est pas encore pr\u00eat. Son proche cousin, le tok pisin, est d\u00e9j\u00e0 ouvert.","Commencer par le tok pisin"]};
 // Pairs that open another site instead of this course
-const AWAY = {"en-fr":"https://jhmainland.github.io/frenchforjesse/"};
+const AWAY = {"en-tet":"https://jhmainland.github.io/lainimtokpisin/tetum/","fr-tet":"https://jhmainland.github.io/lainimtokpisin/tetum/","en-fr":"https://jhmainland.github.io/frenchforjesse/"};
 const FLAGS = {
 en:'<svg viewBox="0 0 10080 5040" aria-hidden="true"><path fill="#012169" d="M0 0h10080v5040H0z"/><clipPath id="uj"><path d="M0 0h5040v2520H0z"/></clipPath><clipPath id="ujd"><path d="M2520 1260H5040V2520zM2520 1260V2520H0zM2520 1260H0V0zM2520 1260V0H5040z"/></clipPath><g clip-path="url(#uj)"><path d="M0 0l5040 2520M5040 0L0 2520" stroke="#fff" stroke-width="504"/><path d="M0 0l5040 2520M5040 0L0 2520" stroke="#e4002b" stroke-width="336" clip-path="url(#ujd)"/><path d="M2520 0v2520M0 1260h5040" stroke="#fff" stroke-width="840"/><path d="M2520 0v2520M0 1260h5040" stroke="#e4002b" stroke-width="504"/></g><g fill="#fff"><polygon points="2520,3024 2666,3477 3111,3309 2848,3705 3257,3948 2783,3989 2848,4461 2520,4116 2192,4461 2257,3989 1783,3948 2192,3705 1929,3309 2374,3477"/><polygon points="7560,3840 7629,4056 7841,3976 7716,4164 7911,4280 7685,4300 7716,4524 7560,4360 7404,4524 7435,4300 7209,4280 7404,4164 7279,3976 7491,4056"/><polygon points="6300,1845 6369,2061 6581,1981 6456,2169 6651,2285 6425,2305 6456,2529 6300,2365 6144,2529 6175,2305 5949,2285 6144,2169 6019,1981 6231,2061"/><polygon points="7560,480 7629,696 7841,616 7716,804 7911,920 7685,940 7716,1164 7560,1000 7404,1164 7435,940 7209,920 7404,804 7279,616 7491,696"/><polygon points="8680,1509 8749,1725 8961,1645 8836,1833 9031,1949 8805,1969 8836,2193 8680,2029 8524,2193 8555,1969 8329,1949 8524,1833 8399,1645 8611,1725"/><polygon points="8064,2520 8119,2654 8264,2665 8153,2759 8187,2900 8064,2823 7941,2900 7975,2759 7864,2665 8009,2654"/></g></svg>',
 fr:'<svg viewBox="0 0 900 600" aria-hidden="true"><path fill="#fff" d="M0 0h900v600H0z"/><path fill="#000091" d="M0 0h300v600H0z"/><path fill="#e1000f" d="M600 0h300v600H600z"/></svg>',
@@ -2191,7 +2185,7 @@ tet:'<svg viewBox="0 0 600 300" aria-hidden="true"><path fill="#dc241f" d="M0 0h
 };
 
 /* ==== trial.js ==== */
-// The trial chapters: one lesson engine shared by Bislama (bislama.js) and Tetum (tetum.js). Each course describes itself in an object C:
+// The trial chapters: the lesson engine used by Bislama (bislama.js). Each course describes itself in an object C:
 // data (chapter and lessons), key (where it is kept in S, and the start of its lesson addresses), home (its address), p (the start of its button names),
 // lang, title, intro, credit, hello(), pic(E) (the picture beside the speech bubble), head(E, html) (a heading with its picture), say(E, text) (a listen button, or ""), french(E) (its page on the French site).
 // A lesson can open with meet: [greeting, paragraphs..., small note], where the guide introduces himself.
@@ -2318,91 +2312,6 @@ TRIALS.bis = E => trialCourse({ data: BIS, key: "bis", home: "bislama", p: "b", 
   intro: "This is a trial of the Bislama course: Chapter One, taught in English. Bislama is the national language of Vanuatu and a close cousin of Tok Pisin.",
   pic: E => E.kapulPic("flaengfoks"), head: (E, h) => E.kh("flaengfoks", h), say: (E, t) => E.sp(t),
   french: E => `<section class="band sun"><div class="in"><h1>Bislama</h1></div></section><section class="band"><div class="in"><div class="kapul flag bi-say">${E.kapulPic("flaengfoks")}<div><p class="tp" lang="bi" style="margin:0 0 10px">Kos blong Bislama i stap long plan, be i no redi yet. Bae mi wok long hem afta we ol man blong Papua Niu Gini oli jekem kos blong Tok Pisin.</p><p style="margin:0">The Bislama course is planned but not yet ready. I will turn my mind to it once the Tok Pisin course has been finalised with native speakers.</p></div></div></div></section>` }, E);
-
-/* ==== tetum.js ==== */
-// Aprende Tetun, Chapter One: a trial chapter, taught in English. It sits beside the Tok Pisin course and shares its lesson engine with Bislama (trial.js).
-// The variety is Tetun Dili (Tetun Prasa), not Tetun Terik. Grammar and words follow two books:
-//   Catharina Williams-van Klinken, Tetun Language Course, 3rd edition (Peace Corps East Timor, 2015), chapters 1 to 5;
-//   Catharina Williams-van Klinken, John Hajek and Rachel Nordlinger, A short grammar of Tetun Dili (LINCOM Europa, 2002).
-// The spelling is the official one (Government Decree 1/2004). The books use their own learner's spelling: hau, diak, nee, nebee, koalia, laós, baa, senhór are ha'u, di'ak, ne'e, ne'ebé, ko'alia, la'ós, bá, señór here.
-// The sentences are ours, built on the patterns in the books, and are to be checked by a Timorese reviewer.
-// Each lesson: tips [title, text, Tetum example, English], words [Tetum, English, note], lines (In use) [Tetum, English], build: indexes into lines.
-const TET = {
-  tp: "Hasoru malu", en: "Meeting people",
-  lessons: [
-    { bi: "Bondia!", en: "Greetings",
-      meet: ["Bondia! Ha'u-nia naran Lafaek.",
-        "Good morning! My name is Lafaek, the Tetum word for crocodile. Out of respect, many Timorese call a crocodile Avó Lafaek, Grandfather Crocodile.",
-        "They tell a story here about one of us. A boy once found a young crocodile too weak to reach the sea, and carried him there. The two became friends, and for years the boy crossed the oceans on the crocodile's back. When the crocodile grew old and knew he would die, he turned himself into an island, so that the boy and his children would always have a home. That island is Timor, and its mountains are the ridges of his back.",
-        "I will be with you in every lesson.",
-        "The story is our short retelling of the Timorese legend Lafaek Di'ak, the Good Crocodile. There are many versions."],
-      tips: [
-        ["Three greetings", "Bondia is for the morning, botardi for the afternoon and bonoiti for the evening and night. All three come from Portuguese, and so do the everyday goodbyes.", "Botardi, señór.", "Good afternoon, sir."],
-        ["How are you?", "Di'ak ka lae? means \"well or not?\". There is no short way to say \"and you?\", so ask the whole question back.", "Ha'u di'ak. Señór di'ak ka lae?", "I'm well. How are you, sir?"],
-        ["Thank you depends on you", "A man says obrigadu and a woman says obrigada, whoever they are thanking.", "Di'ak, obrigada.", "Well, thank you. (a woman speaking)"],
-        ["The apostrophe", "It marks a small catch in the throat, like the one in the middle of \"uh-oh\". Many people in Dili leave it out when they speak, and many leave it out in writing, so you will also see hau and diak. Most words are stressed on the second-last syllable.", "Ha'u di'ak.", "I'm well."]
-      ],
-      words: [["bondia", "good morning", "from Portuguese \"bom dia\""], ["botardi", "good afternoon", "from Portuguese \"boa tarde\""], ["bonoiti", "good evening, good night", "from Portuguese \"boa noite\""], ["di'ak", "good, well"], ["ha'u", "I, me"], ["señór", "sir, Mr", "also written senhór"], ["señora", "madam, Mrs", "also written senhora"], ["obrigadu", "thank you (a man speaking)"], ["obrigada", "thank you (a woman speaking)"], ["até logu", "see you later today"], ["até amañá", "see you tomorrow", "also written amanhá"], ["adeus", "goodbye"]],
-      lines: [["Bondia, señora. Di'ak ka lae?", "Good morning, madam. How are you?"], ["Ha'u di'ak, obrigadu.", "I'm well, thank you. (a man speaking)"], ["Señór di'ak ka lae?", "How are you, sir?"], ["Botardi, señór.", "Good afternoon, sir."], ["Bonoiti. Até amañá!", "Good night. See you tomorrow!"], ["Adeus, señora. Até logu!", "Goodbye, madam. See you later!"]],
-      build: [0, 1, 2, 4, 5] },
-    { bi: "Ha'u, ita, nia", en: "I, you, he and she",
-      tips: [
-        ["One form each", "Nia is he, she, him and her. A pronoun never changes its form: the word order shows who does what.", "Nia haree ha'u.", "She sees me. / He sees me."],
-        ["Choosing the right \"you\"", "Use ita to one adult, and ita-boot to be formal. Ó is for children, close friends and family, and can sound rude to anyone else. Imi is for more than one person.", "Ha'u haree imi.", "I can see you all."],
-        ["A title is better still", "People often use a title where English says \"you\". Maun (older brother), mana (older sister) and alin (younger brother or sister) are friendly, and you can use them with people outside your family.", "Mana di'ak ka lae?", "How are you? (to a woman around your age or a little older)"],
-        ["Two kinds of \"we\"", "Ita also means \"we\" when it includes the person you are talking to. Ami leaves them out. If you know Tok Pisin, that is yumi and mipela.", "Ami bá Dili.", "We are going to Dili. (not you)"]
-      ],
-      words: [["nia", "he, she; him, her"], ["ita", "you (polite); we (including you)"], ["ita-boot", "you (formal)"], ["ó", "you (to a child or a close friend)"], ["ami", "we, us (not including you)"], ["imi", "you (more than one)"], ["sira", "they, them"], ["bá", "go"], ["haree", "see"], ["maun", "older brother"], ["mana", "older sister"], ["alin", "younger brother or sister"]],
-      lines: [["Mana di'ak ka lae?", "How are you, older sister?"], ["Ha'u haree nia.", "I can see her."], ["Nia haree ha'u.", "She can see me."], ["Ami bá Dili.", "We are going to Dili. (not you)"], ["Imi haree sira.", "You all see them."], ["Bondia, maun. Ita di'ak ka lae?", "Good morning, older brother. How are you?"], ["Alin, até logu!", "See you later, little brother!"]],
-      build: [0, 1, 2, 3, 5] },
-    { bi: "Ha'u mestri", en: "Saying who someone is",
-      tips: [
-        ["No word for \"am\" or \"is\"", "Put the two halves side by side. Tetum has no word for \"to be\", or for \"a\" in sentences like this one.", "Nia doutór.", "She is a doctor."],
-        ["Not: la", "Put la straight before a verb or a describing word.", "Ha'u la kole.", "I'm not tired."],
-        ["Not: la'ós", "Before a noun, use la'ós instead. It often comes with a correction.", "Nia la'ós doutór. Nia mestri.", "He is not a doctor. He is a teacher."],
-        ["Words stay the same", "Nouns have no plural ending and verbs have no tenses. Ami bá can mean we go, we went or we will go, and the rest of the talk makes it clear.", "Sira mestri.", "They are teachers."]
-      ],
-      words: [["mestri", "teacher (a man)", "from Portuguese \"mestre\""], ["mestra", "teacher (a woman)"], ["doutór", "doctor"], ["polísia", "police, police officer"], ["moras", "sick"], ["kole", "tired"], ["hamlaha", "hungry"], ["hamrook", "thirsty"], ["la", "not (before a verb or a describing word)"], ["la'ós", "not (before a noun)"], ["maibé", "but"]],
-      lines: [["Ha'u mestra.", "I am a teacher. (a woman speaking)"], ["Sira polísia.", "They are police officers."], ["Ha'u la moras.", "I am not sick."], ["Nia la'ós mestri. Nia doutór.", "He is not a teacher. He is a doctor."], ["Ami hamlaha, maibé ami la hamrook.", "We are hungry, but we are not thirsty."], ["Ha'u la'ós doutór.", "I am not a doctor."], ["Nia moras.", "She is sick."]],
-      build: [2, 3, 4, 5, 1] },
-    { bi: "Ha'u-nia naran", en: "Names and family",
-      tips: [
-        ["Asking a name", "Ask with saida, \"what\". You will also hear the short form sá: naran sá? The question word sits where the answer goes.", "Ita-nia naran saida?", "What is your name?"],
-        ["With or without nia", "You can also leave nia out when you give a name. Both ways are common.", "Ha'u naran Lisa.", "My name is Lisa."],
-        ["Mine and yours", "Put nia between the owner and the thing. The official spelling joins it to ha'u, ita and the other pronouns with a hyphen.", "Maria nia uma.", "Maria's house."],
-        ["His and hers", "Nia is already \"he\" or \"she\", so one nia is enough for \"his\" and \"her\".", "Nia inan di'ak ka lae?", "How is her mother?"]
-      ],
-      words: [["naran", "name"], ["saida", "what"], ["sé", "who"], ["ne'e", "this"], ["ha'u-nia", "my"], ["ita-nia", "your (polite); our (including you)"], ["inan", "mother"], ["aman", "father"], ["oan", "child, son or daughter"], ["kaben", "husband or wife"], ["belun", "friend"], ["uma", "house, home"]],
-      lines: [["Ita-nia naran saida?", "What is your name?"], ["Ha'u-nia naran Lisa.", "My name is Lisa."], ["Ne'e sé?", "Who is this?"], ["Ne'e ha'u-nia inan.", "This is my mother."], ["Nia ha'u-nia belun.", "She is my friend."], ["Ne'e Maria nia uma.", "This is Maria's house."], ["Ha'u-nia oan nia naran Tomás.", "My child's name is Tomás."]],
-      build: [0, 1, 3, 5, 6] },
-    { bi: "Ita hosi ne'ebé?", en: "Where are you from?",
-      tips: [
-        ["Hosi: from", "Hosi says where you come from, and it needs no other verb. Some people say husi. Ne'ebé, \"where\", takes the place of the answer.", "Ha'u hosi Austrália.", "I'm from Australia."],
-        ["Iha: in, at, on", "Iha is the all-purpose word for place. Where something is: iha ne'ebé? Here: iha ne'e. There: iha ne'ebá.", "Maria iha uma.", "Maria is at home."],
-        ["Where are you going?", "Ita bá ne'ebé? is a friendly greeting to someone walking by, not a nosy question. A short, vague answer is fine.", "Bá uma.", "Going home."]
-      ],
-      words: [["hosi", "from", "also husi"], ["ne'ebé", "where"], ["iha", "in, at, on"], ["iha ne'e", "here"], ["iha ne'ebá", "there"], ["hela", "live, stay"], ["servisu", "work", "from Portuguese \"serviço\""], ["mai", "come"], ["eskola", "school"], ["Austrália", "Australia"]],
-      lines: [["Ita hosi ne'ebé?", "Where are you from?"], ["Ha'u hosi Austrália.", "I'm from Australia."], ["Ita hela iha ne'ebé?", "Where do you live?"], ["Ha'u hela iha Dili.", "I live in Dili."], ["Nia servisu iha eskola.", "She works at a school."], ["Ita bá ne'ebé?", "Where are you going?"], ["Ami bá uma.", "We are going home. (not you)"], ["Sira hela iha ne'ebá.", "They live there."]],
-      build: [0, 2, 3, 4, 7] },
-    { bi: "Ita hatene Tetun ka?", en: "Can you speak Tetum?",
-      tips: [
-        ["Tetun or Tetum?", "English often uses the Portuguese spelling, Tetum. In the language itself it is Tetun, with an n, and the stress is on the first syllable.", "Ha'u ko'alia Tetun.", "I speak Tetum."],
-        ["Asking yes or no", "Add ka to the end of a sentence to make it a question.", "Ita kole ka?", "Are you tired?"],
-        ["Yes: say the verb again", "Sin and lae mean yes and no, but the usual answer repeats the main word of the question, with la in front for no.", "Ita hatene Inglés ka? Hatene. / La hatene.", "Do you know English? I do. / I don't."],
-        ["Know and can", "Hatene is to know something or know how to do it. Bele is to be able or allowed to.", "Ha'u bele bá ka?", "May I go?"]
-      ],
-      words: [["hatene", "know, know how to"], ["ko'alia", "speak, talk"], ["kompriende", "understand", "also komprende"], ["bele", "can, may"], ["ka", "makes a question; or"], ["sin", "yes"], ["lae", "no"], ["uitoan", "a little", "also oituan"], ["neineik", "slowly"], ["favór ida", "please"], ["deskulpa", "sorry"], ["ho", "and, with"], ["Inglés", "English"], ["Portugés", "Portuguese"]],
-      lines: [["Ita hatene ko'alia Tetun ka?", "Do you know how to speak Tetum?"], ["Hatene uitoan.", "Yes, a little."], ["Ha'u ko'alia Inglés ho Portugés.", "I speak English and Portuguese."], ["Deskulpa, ha'u la kompriende.", "Sorry, I don't understand."], ["Favór ida, ko'alia neineik.", "Please speak slowly."], ["Ita bele ko'alia Inglés ka?", "Can you speak English?"], ["Lae, ha'u la hatene.", "No, I don't know."]],
-      build: [0, 2, 3, 4, 5] }
-  ]
-};
-const TET_CREDIT = "The grammar notes follow Catharina Williams-van Klinken, Tetun Language Course (Peace Corps East Timor, 2015), and Williams-van Klinken, Hajek and Nordlinger, A short grammar of Tetun Dili (LINCOM Europa, 2002). The spelling is the official one of Timor-Leste. This is a trial chapter: a Timorese reviewer has not checked it yet.";
-/* There is no listen button: no voice here has learnt Tetum. The guide is called Lafaek (John's choice for now; Avó Lafaek, Grandfather Crocodile, is the respectful form, so ask the Timorese reviewer). Crocodiles are sacred to many Timorese. He tells the legend about another crocodile and never claims to be the ancestor himself. */
-TRIALS.tet = E => trialCourse({ data: TET, key: "tet", home: "tetum", p: "tet", lang: "tet", title: "Aprende Tetun: Learn Tetum", credit: TET_CREDIT,
-  hello: () => { const h = new Date().getHours(); return h >= 4 && h < 12 ? "Bondia!" : h >= 12 && h < 18 ? "Botardi!" : "Bonoiti!" },
-  intro: "This is a trial of the Tetum course: Chapter One, taught in English. Tetum is an official language of Timor-Leste, with Portuguese, and the one most Timorese share. You will learn the Tetum of Dili, the capital.",
-  pic: E => E.kapulPic("lafaek"), head: (E, h) => E.kh("lafaek", h), say: () => "",
-  french: E => `<section class="band sun"><div class="in"><h1>Tetum</h1></div></section><section class="band"><div class="in"><div class="kapul flag bi-say">${E.kapulPic("lafaek")}<div><p style="margin:0">The Tetum course has just begun. Its first chapter is open as a trial, for now only in English.</p></div></div></div></section>` }, E);
 
 /* ==== fr.js ==== */
 // The French version of every text in the course. Loaded only when a visitor chooses French; lang.js puts it in place.
@@ -6442,8 +6351,6 @@ const FR_DATA={
 "Sorry, the AI features are not available yet. Watch this space!": "Désolé, les fonctions d’IA ne sont pas encore disponibles. Restez à l’écoute !",
 "Kapul": "Kapul",
 "Tetum": "Tétoum",
-"A stone crocodile holding the flag of Timor-Leste": "Un crocodile de pierre tenant le drapeau du Timor-Leste",
-"The Tetum course has just begun. Its first chapter is open as a trial, for now only in English.": "Le cours de tétoum commence à peine. Son premier chapitre est ouvert à l’essai, pour l’instant seulement en anglais.",
 "Bislama": "Bichelamar",
 "A flying fox holding the flag of Vanuatu": "Une roussette tenant le drapeau du Vanuatu",
 "The Bislama course is planned but not yet ready. I will turn my mind to it once the Tok Pisin course has been finalised with native speakers.": "Le cours de bichelamar est prévu, mais il n’est pas encore prêt. Je m’y consacrerai une fois que le cours de tok pisin aura été finalisé avec des locuteurs natifs.",
@@ -7030,11 +6937,11 @@ Promise.all([use("db"),use("user")]).then(async([d,u])=>{db=d;if(!d)return;
   try{uid=await u?.id()}catch(e){}
   if(uid)try{const p=await d.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).get();if(p.exists){const v=p.data();if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}const ids=new Set(S.results.map(r=>r.id));S.results=[...S.results,...(v.results||[]).filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);keep();draw()}}catch(e){}
 });
-/* Finished lessons in the trial chapters (bis for Bislama, tet for Tetum), review switches (rw) and places in the spaced review (sr) from elsewhere: for each word the newest wins. */
-const newest=v=>{["bis","tet"].forEach(k=>{if(v[k]?.done){const b=S[k]??={};b.done={...v[k].done,...b.done}}});["rw","sr"].forEach(k=>Object.entries(v[k]||{}).forEach(([w,x])=>{if(!(S[k]?.[w]?.[0]>=x[0]))(S[k]??={})[w]=x}))};
-const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30),rw:S.rw||{},sr:S.sr||{},bis:{done:S.bis?.done||{}},tet:{done:S.tet?.done||{}}}).catch(()=>{});window.NAMES?.soon()};
+/* Finished Bislama lessons (bis), review switches (rw) and places in the spaced review (sr) from elsewhere: for each word the newest wins. */
+const newest=v=>{if(v.bis?.done){const b=S.bis??={};b.done={...v.bis.done,...b.done}}["rw","sr"].forEach(k=>Object.entries(v[k]||{}).forEach(([w,x])=>{if(!(S[k]?.[w]?.[0]>=x[0]))(S[k]??={})[w]=x}))};
+const sync=()=>{keep();if(db&&uid)db.doc("data/users/"+uid+"/progress"+(SIDE==="fr"?"-fr":"")).set({v:3,done:S.done,les:S.les,results:S.results.slice(0,30),rw:S.rw||{},sr:S.sr||{},bis:{done:S.bis?.done||{}}}).catch(()=>{});window.NAMES?.soon()};
 /* On the public site, progress is also kept under the learner's username, if they made one on the front page (names.js). */
-window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results,S.rw||{},S.sr||{},S.bis?.done||{},S.tet?.done||{}]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
+window.NAMES?.join(SIDE==="fr"?"tpi_fr":"tpi",v=>{if(!v)return;const f=()=>JSON.stringify([S.done,S.les,S.results,S.rw||{},S.sr||{},S.bis?.done||{}]),was=f(),ids=new Set(S.results.map(r=>r.id));if(v.v===3){S.done={...v.done,...S.done};S.les={...v.les,...S.les};newest(v)}S.results=[...S.results,...v.results.filter(r=>!ids.has(r.id))].sort((a,b)=>b.ts-a.ts);if(f()!==was){keep();draw()}});
 
 /* ---------- AI ---------- */
 const STYLE=()=>`You are an expert in Tok Pisin as spoken in Papua New Guinea. Write standard Tok Pisin in the common written spelling (bilong, long, save, dispela, mipela, wantaim).
@@ -7208,9 +7115,8 @@ words(){const {q,vs,on,L,due}=wdSync(),c=q.deck[0],t=S.wt,left=q.deck.length,pil
 flashcards(){return `<section class="band sun"><div class="in">${hk(["kom2"],`<h1>Download Flashcards</h1><p>One file for each lesson, about 15 words each. Import them into Anki or Flashcards Deluxe.</p>${(n=>n?`<div class="row"><button class="go" data-a="rvsave" data-k="all">All ${wordsN(n)} you are reviewing</button></div><p class="note" id="rv-all" role="status"></p>`:"")(rvCount())}`)}</div></section>
   <section class="band"><div class="in">${UNITS.map((u,i)=>`<div class="lv"><div><h2 style="font-size:20px">${esc(u.tp)}</h2><p class="note">${esc(u.en)}</p>${i===0?art("naip","tool"):""}</div><ul class="cards">${[[u.first.title,`u${i+1}`,u.core],...u.lessons.map(l=>[l.title,`u${i+1}-l${l.n}`,l.to-l.from]),["All words in this chapter",`u${i+1}-all`,u.v.length]].map(([t,id,n],j)=>`<li><button data-a="wsave" data-k="${id}">${id.endsWith("-all")?"":`Lesson ${j+1}: `}${esc(t)}</button><span class="note" id="x-${id}" role="status">${n} cards</span></li>`).join("")}</ul></div>`).join("")}</div></section><div class="scene low">${art("kanu-insait","","The framework of a canoe")}</div>`},
 /* Bislama: a flying fox from Vanuatu says the course is on its way. The Bislama line is a draft until a Ni-Vanuatu speaker checks it. */
-/* Bislama and Tetum: Chapter One as a trial (trial.js, bislama.js, tetum.js). The French site shows a note instead. */
+/* Bislama: Chapter One as a trial (trial.js, bislama.js). The French site shows a note instead. */
 bislama(){return TR.bis.home()},
-tetum(){return TR.tet.home()},
 "about-me"(){return `<section class="band sun slim"><div class="in">${hk(["kundu-1","paspas"],`<h1>${esc(ME.title)}</h1>`)}</div></section>
   <section class="band"><div class="in"><div style="max-width:680px">${kh("sit","<h2>Donate to Lainim Tok Pisin</h2>")}${ME.give.map(x=>`<p>${esc(x)}</p>`).join("")}${DONATE_URL?`<a class="btn go" href="${esc(DONATE_URL)}" target="_blank" rel="noopener">Donate to Lainim Tok Pisin</a>`:`<p><b>Donations are not open yet.</b> The link will appear here.</p>`}</div></div></section>
   <section class="band soft" id="creator"><div class="in"><div class="two">${[[ME.about,ME.text,"en"],[ME.aboutTp,ME.textTp,"tpi"]].map(([h,t,l])=>`<div lang="${l}"><h2>${esc(h)}</h2>${t.map(x=>`<p>${esc(x).replace(/[\w.]+@[\w.]+\w/,m=>`<a href="mailto:${m}">${m}</a>`)}</p>`).join("")}</div>`).join("")}</div>${art("paris","home-pic")}</div></section>`},
@@ -7508,7 +7414,7 @@ async function submit(){const x=S.ex;if(!x)return;const f=x.form,wrong=[];
 /* ---------- actions ---------- */
 const A={
 vall:e=>{(S.all??={})[e.n]=!S.all[e.n];keep();draw()},
-  langgo:()=>{const p=S.pick||S.pair||SIDE,l=p.split("-")[0];delete S.pick;keep();LTP.go(l+"-tpi");if(p==="en-bi")location.hash="bislama";if(p==="en-tet")location.hash="tetum"},
+  langgo:()=>{const p=S.pick||S.pair||SIDE,l=p.split("-")[0];delete S.pick;keep();LTP.go(l+"-tpi");if(p==="en-bi")location.hash="bislama"},
 jumble:e=>{const j=jum(e.k),n=core(e.k).map((_,i)=>i);Object.assign(j,{on:true,put:[],tiles:mix(n),rows:mix(n),m1:""});pick=null;keep();draw()},
 skipjumble:e=>{const j=jum(e.k);j.on=false;j.done=true;pick=null;keep();draw();$("build")?.scrollIntoView({block:"center"})},
 unjumble:e=>{jum(e.k).on=false;pick=null;keep();draw()},
@@ -7609,7 +7515,7 @@ const sail=v=>{const b=M.querySelector(".voyage span");if(v!==sailV){sailV=v;sai
   if(!far||gone>delay+duration)return;
   b.animate([{left:"0%",transform:"translateX(0%)"},{left:b.style.left,transform:b.style.transform}],{delay,duration,easing:"cubic-bezier(.4,0,.3,1)",fill:"backwards"}).currentTime=gone};
 function draw(top){if(!here())return;const v=view(),a=document.activeElement,id=a?.id,sel=a?.selectionStart,u=v.match(/^unit-(\d+)(?:-(\d+))?$/),y=scrollY;
-  const vol=v.match(/^volume-([1234])$/),bl=v.match(/^(bis|tet)-(\d+)$/);if(u?.[2]!==undefined&&!S.begun){S.begun=1;keep()} /* a first lesson has been opened */
+  const vol=v.match(/^volume-([1234])$/),bl=v.match(/^(bis)-(\d+)$/);if(u?.[2]!==undefined&&!S.begun){S.begun=1;keep()} /* a first lesson has been opened */
   M.innerHTML=bl?TR[bl[1]].lesson(+bl[2]):vol?V.volume(+vol[1]):u&&UNITS[u[1]-1]?(u[2]!==undefined&&les(u[1]-1,u[2])?V.lesson(u[1]-1,+u[2]):V.unit(u[1]-1)):(Object.hasOwn(V,v)&&!["unit","lesson","volume"].includes(v)?V[v]:V.home)();LANG.now?.(M);
   document.querySelectorAll("nav a").forEach(n=>{const h=n.hash.slice(1);(h!=="home"&&(h===v||(h==="bislama"&&bl?.[1]==="bis")||(h==="course"&&(u||vol||v==="hiri-motu"||v==="flashcards"||v==="words"||v==="about"||v==="sounds"||v==="harim-nius"))||(h==="exams"&&/^exam$|^result$/.test(v))))?n.setAttribute("aria-current","page"):n.removeAttribute("aria-current")});
   document.body.classList.toggle("at-front",v==="languages");/* The note on costs shows where the AI is used; the picture credit shows on every page. */

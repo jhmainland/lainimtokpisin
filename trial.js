@@ -1,4 +1,4 @@
-// The trial chapters: one lesson engine shared by Bislama (bislama.js) and Tetum (tetum.js). Each course describes itself in an object C:
+// The trial chapters: the lesson engine used by Bislama (bislama.js). Each course describes itself in an object C:
 // data (chapter and lessons), key (where it is kept in S, and the start of its lesson addresses), home (its address), p (the start of its button names),
 // lang, title, intro, credit, hello(), pic(E) (the picture beside the speech bubble), head(E, html) (a heading with its picture), say(E, text) (a listen button, or ""), french(E) (its page on the French site).
 // A lesson can open with meet: [greeting, paragraphs..., small note], where the guide introduces himself.
