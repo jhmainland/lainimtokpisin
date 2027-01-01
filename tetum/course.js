@@ -53,12 +53,12 @@ gap: `Señór di'ak ka [lae]?|How are you, sir?|O senhor está bom?|la, di'ak
 { bi: "Ha'u, ita, nia", en: "I, you, he and she", pt: "Eu, você, ele e ela", pose: "point",
 tips: [
 ["Nia haree ha'u.", ["One form each","Nia is he, she, him and her. A pronoun never changes its form: the word order shows who does what.","She sees me. / He sees me."], ["Uma só forma","Nia é ele e ela. O pronome nunca muda de forma: é a ordem das palavras que mostra quem faz o quê.","Ela vê-me. / Ele vê-me."]],
-["Ha'u haree imi.", ["Choosing the right \"you\"","Use ita to one adult, and ita-boot to be formal. Ó is for children, close friends and family, and can sound rude to anyone else. Imi is for more than one person.","I can see you all."], ["Tu, você, vocês","Usa ita com um adulto e ita-boot em situações formais. Ó é como «tu»: para crianças, amigos próximos e família; com outras pessoas pode soar mal. Imi é «vocês».","Estou a ver-vos."]],
+["Ha'u haree imi.", ["Choosing the right \"you\"","Use ita to one adult, and Ita-Boot to be formal. Ó is for children, close friends and family, and can sound rude to anyone else. Imi is for more than one person.","I can see you all."], ["Tu, você, vocês","Usa ita com um adulto e Ita-Boot em situações formais. Ó é como «tu»: para crianças, amigos próximos e família; com outras pessoas pode soar mal. Imi é «vocês».","Estou a ver-vos."]],
 ["Mana di'ak ka lae?", ["A title is better still","People often use a title where English says \"you\". Maun (older brother), mana (older sister) and alin (younger brother or sister) are friendly, and you can use them with people outside your family.","How are you? (to a woman around your age or a little older)"], ["Ainda melhor, um título","Em vez de «você», diz-se muitas vezes um título, como em português («o senhor quer...»). Maun (irmão mais velho), mana (irmã mais velha) e alin (irmão ou irmã mais novos) são simpáticos e usam-se também fora da família.","Como está? (a uma mulher da nossa idade ou um pouco mais velha)"]],
 ["Ami bá Dili.", ["Two kinds of \"we\"","Ita also means \"we\" when it includes the person you are talking to. Ami leaves them out. If you know Tok Pisin, that is yumi and mipela.","We are going to Dili. (not you)"], ["Dois «nós»","Ita também quer dizer «nós» quando inclui a pessoa com quem se fala. Ami deixa-a de fora.","Nós vamos a Díli. (tu não)"]]],
 w: `nia|he, she; him, her|ele, ela
 ita|you (polite); we (including you)|você; nós (contigo)
-ita-boot|you (formal)|o senhor, a senhora (formal)
+Ita-Boot|you (formal)|o senhor, a senhora (formal)
 ó|you (to a child or a close friend)|tu
 ami|we, us (not including you)|nós (sem ti)
 imi|you (more than one)|vocês
@@ -74,7 +74,7 @@ Nia haree ha'u.|She can see me.|Ela vê-me.
 Ami bá Dili.|We are going to Dili. (not you)|Nós vamos a Díli. (tu não)
 Imi haree sira.|You all see them.|Vocês veem-nos.
 Ó haree nia.|You see him. (to a child)|Tu vê-lo.
-Ita-boot di'ak ka lae?|How are you? (formal)|Como está o senhor? (formal)
+Ita-Boot di'ak ka lae?|How are you? (formal)|Como está o senhor? (formal)
 Bondia, maun. Ita di'ak ka lae?|Good morning, older brother. How are you?|Bom dia, mano. Como está?
 Alin, até logu!|See you later, little brother!|Até logo, maninho!`,
 gap: `[Ami] bá Dili.|We are going to Dili. (not you)|Nós vamos a Díli. (tu não)|Ita, Imi
