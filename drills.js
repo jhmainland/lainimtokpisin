@@ -36,7 +36,7 @@ Em i no kam [yet].|He hasn't come yet.;Mi [no] kaikai yet.|I haven't eaten yet.;
 Ren i pundaun [nau].|It has started to rain.;Em i krai [nau].|She has started to cry.;Ol i wok [nau].|They have started to work.
 Kaikai pastaim, [bai] yumi go.|Eat first, then we'll go.;Slip pastaim, [bai] yu wok.|Sleep first, then you'll work.;Kam pastaim, [bai] yumi toktok.|Come first, then we'll talk.
 Mi [lukim] haus.|I see the house.;Em i [opim] dua.|She opened the door.;Mi [helpim] mama.|I am helping mother.
-Em i no save [dring] bia.|He doesn't drink beer. (never);Em i [dringim/dring] bia bilong mi.|He drank my beer. (that one);Husat i [dringim/dring] kopi bilong mi?|Who drank my coffee?
+Em i no save [dring/dringim] bia.|He doesn't drink beer.;Ol i [kaikai] pis.|They ate fish.;Yu [gat] mani?|Do you have any money?
 #
 Mi [save] kirap long sikis klok.|I usually get up at six o'clock.;Em i [save] wok long gaden.|She usually works in the garden.;Ol i [save] pilai long Sarere.|They usually play on Saturday.
 Em i [wok long] kukim kaikai.|She is cooking food.;Mi [wok long] raitim pas.|I am writing a letter.;Ol i [wok long] pilai.|They are playing.
@@ -58,7 +58,7 @@ Yu [no ken] dring bia.|You must not drink beer.;Yu [mas] kisim marasin.|You must
 Mi [no inap] wokabaut.|I can't walk.;Em i [inap] kaikai.|She is able to eat.;Mi [no inap] slip.|I can't sleep.
 Het bilong mi i [pen].|My head hurts.;Bel bilong en i [pen].|Her stomach hurts.;Lek bilong pikinini i [pen].|The child's leg hurts.
 [Sapos] yu no malolo, bai yu sik moa.|If you don't rest, you will get sicker.;[Sapos] yu sik, go long haus sik.|If you are sick, go to the hospital.;Sapos ren i pundaun, [bai] mi stap long haus.|If it rains, I will stay at home.
-[Nogut] yu dringim dispela wara.|You had better not drink this water.;[Maski] long wari.|Don't bother worrying.;[Nogut] yu wok tude.|You had better not work today.
+[Nogut] yu dring dispela wara.|You had better not drink this water.;[Maski] long wari.|Don't bother worrying.;[Nogut] yu wok tude.|You had better not work today.
 Yu [ken] go, tasol yu inap wokabaut?|You may go, but are you able to walk?;Yu [ken] sindaun hia.|You may sit here.;Yu [inap] karim dispela?|Are you able to carry this?
 #
 [Taim] mi liklik, mi stap long ples.|When I was small, I lived in the village.;[Taim] em i kam, mi slip.|When he came, I was asleep.;[Taim] ren i pundaun, mipela i stap insait.|When it rained, we stayed inside.

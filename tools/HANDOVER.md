@@ -76,3 +76,4 @@ These notes are for any Claude chat that takes over the course. Talk to John in 
 - Tetum: the Fig. labels above the objects were removed at John's request (1 January 2027). The file names keep the plate's numbers.
 - `tools/checks/taught.py`: every typed Tok Pisin answer must use words already in a word list (or named in a tip's rule). Expect 0 not taught. Each grammar tip needs its own line of three drills in drills.js, or the site won't load.
 - John asked (1 January 2027) for work to stay local: push and update the Claude versions only when he says so.
+- The -im rule, as the sources have it (1 January 2027): most transitive verbs need -im (askim, putim); gat, save and kaikai never take it (kaikaim exists but means to bite); dring takes an object either way with no fixed difference (Buk Baibel, Exodus 7.18 dringim dispela wara, 7.21 dring dispela wara). John wants usage described as the sources show it, not a neat rule forced on it.
