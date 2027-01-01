@@ -256,6 +256,8 @@ const GLOSS={},MET={};
 const buildGloss=()=>{Object.assign(GLOSS,EXTRA_GLOSS);const met={};
 UNITS.forEach((u,i)=>[u.first,...u.lessons].map(l=>[l.from,l.to,l.n+1]).forEach(([a,b,n])=>u.v.slice(a,b).forEach(v=>{const w=v[0].toLowerCase();if(!w.includes(" ")&&v[0]===w)GLOSS[w]=met[w]===undefined||!GLOSS[w]?v[1]:GLOSS[w];w.split(" ").forEach(x=>{met[x]??=i*100+n;MET[x]??=i*100+n})})));};
 buildGloss();
+/* LIST: as MET, but only the word lists. A drill never asks for a word that has been seen only in an example. */
+const LIST={...MET};"i long bilong no bai bin".split(" ").forEach(w=>LIST[w]=0);
 /* A word in the example of a grammar tip counts as taught from the lesson where Kapul gives that tip, so drill answers built on it (a, pinis, yet, ken, laka...) are not listed as new. */
 UNITS.forEach((u,i)=>u.g.forEach((g,gi)=>{const n=i?+(Object.entries(LATE[i]||{}).find(([,v])=>v.includes(gi))?.[0]||1):+(Object.entries(INTRO).find(([,v])=>v.includes(gi))?.[0]||[1,2,3,4,5,6,7,8,9].find(m=>pointsFor(0,m).includes(gi))||1),at=i*100+n;
   String(g[1]).toLowerCase().replace(/[^a-z\s-]/g," ").split(/\s+/).forEach(w=>{if(w&&GLOSS[w]&&!(MET[w]<=at))MET[w]=at})}));
@@ -273,12 +275,12 @@ const rules=(i,n,P)=>{const G=[...(n===1?[KAPUL[i].g]:[]),...P.filter(j=>!SAID[i
   return half<G.length?`<div class="kpair">${one(G.slice(0,half),poses[0],"Grammar tips")}${one(G.slice(half),poses[1],"More grammar tips")}</div>`:one(G,poses[0],G.length>1?"Grammar tips":"Grammar tip")};
 const drillQ=(i,g,j)=>{const q=DRILLS[i][g][j],t=tx(`u${i+1}-dr${g}-${j}`,q.tp);if(t===q.tp)return q;const p=hasWord(t,q[1]);if(p<0)return null;const n=[t.slice(0,p)+"___"+t.slice(p+q[1].length)+q[0].slice(q[0].indexOf("  (")),q[1]];n.alt=q.alt;return n};
 /* A drill never asks for a word that has not been taught. Taught means: in a word list up to this lesson, or in the example of a grammar point Kapul has explained by then. */
-const explained=(i,n)=>{const out=[];for(let a=0;a<=i;a++)UNITS[a].g.forEach((_,b)=>{let at=a?1:Object.keys(INTRO).find(k=>INTRO[k].includes(b)),late=a&&Object.keys(LATE[a]||{}).find(k=>LATE[a][k].includes(b));if(late)at=late;if(a<i||+at<=n)out.push(UNITS[a].g[b][1])});return new Set(out.join(" ").toLowerCase().replace(/[^a-z\s]/g," ").split(/\s+/))};
+const explained=(i,n)=>{const out=[];for(let a=0;a<=i;a++)UNITS[a].g.forEach((_,b)=>{let at=a?1:Object.keys(INTRO).find(k=>INTRO[k].includes(b)),late=a&&Object.keys(LATE[a]||{}).find(k=>LATE[a][k].includes(b));if(late)at=late;if(a<i||+at<=n)out.push(UNITS[a].g[b][0])});return new Set(out.join(" ").toLowerCase().replace(/[^a-z\s]/g," ").split(/\s+/))};
 /* The questions of one drill, as [sub-course, point, question]. Each answer comes up only once, so nobody can fill in the same word all the way down.
    First the points this lesson works on (pointsFor), then questions from earlier points until there are DRILL_SIZE of them: some from the same sub-course, some from before it. */
 const DRILL_SIZE=5;
 const drillSet=(i,n)=>{const P=pointsFor(i,n),seed=i*7+n*5,set=[],used=new Set(),key=(a,b,c)=>DRILLS[a][b][c][1].toLowerCase(),
-    shown=explained(i,n),taught=w=>w.split(" ").every(x=>MET[x]<=i*100+n||shown.has(x)),
+    shown=explained(i,n),taught=w=>w.split(" ").every(x=>LIST[x]<=i*100+n||shown.has(x)),
     add=(a,b,max)=>{let k=0;[0,1,2].map(j=>(j+n-1)%3).sort((x,y)=>n===1?x-y:0).forEach(j=>{const w=key(a,b,j);if(k<max&&!used.has(w)&&taught(w)){used.add(w);set.push([a,b,j]);k++}});return k};
   P.forEach(g=>add(i,g,n===1&&P.length>3?2:3));
   const here=(i?(n>1?DRILLS[i].map((_,b)=>b):[]):[...new Set(Array.from({length:n-1},(_,x)=>INTRO[x+1]||[]).flat())]).filter(b=>!P.includes(b)).map(b=>[i,b]),before=DRILLS.slice(0,i).flatMap((d,a)=>d.map((_,b)=>[a,b])),

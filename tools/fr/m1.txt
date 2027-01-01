@@ -731,7 +731,7 @@
 799|Wok long marque une action en cours.
 800|Quelle phrase décrit un câble qui s'est cassé tout seul ?
 804|Sans -im, le verbe décrit la chose elle-même.
-805|___ yu dring dispela wara! (Tu ferais mieux de ne pas.)
+805|___ yu dringim dispela wara! (Tu ferais mieux de ne pas.)
 809|Nogut devant une personne la met en garde.
 810|___ opim dispela bokis. (Essaie de l'ouvrir.)
 812|Ol i toktok i stap i stap. Que montre la répétition ?
