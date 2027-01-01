@@ -2164,7 +2164,7 @@ credit:"The alphabet's example words come from the 2024 Papua New Guinea languag
 // The language page, the front door of the site. ready:true pairs open the course; the others are planned.
 // To open a new pair, add it to READY and translate its texts in a file like fr.js.
 const SPEAK = {en:["English","Australia"],fr:["Fran\u00e7ais","France"]};
-const LEARN = {tpi:["Tok Pisin","Papua New Guinea"],bi:["Bislama","Vanuatu","Bichelamar"],tet:["Tetum","Timor-Leste","T\u00e9toum"],fr:["French","the Pacific"]}; // French is offered to English speakers only // a third name is the one shown to French speakers
+const LEARN = {tpi:["Tok Pisin","Papua New Guinea"],tet:["Tetum","Timor-Leste","T\u00e9toum"],fr:["French","the Pacific"],bi:["Bislama (in development)","Vanuatu","Bichelamar (en développement)"]}; // French is offered to English speakers only // a third name is the one shown to French speakers
 const READY = ["en-tpi","fr-tpi"];
 // Shown for a pair that is not ready yet: [message, button]
 const PLANNED = {
