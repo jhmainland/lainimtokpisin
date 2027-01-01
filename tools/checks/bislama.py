@@ -29,8 +29,8 @@ with P() as p:
             if g.locator('[data-a=bqagain]').count():break
             en=g.evaluate("n=>{const s=JSON.parse(localStorage.getItem('bilum-tp-1')||'{}');return BIS.lessons[n].words[s.bis?.q?.[n]?.i||0][1]}",n);g.evaluate("en=>[...document.querySelectorAll('[data-a=bpick]')].find(x=>x.dataset.o===en).click()",en);g.click('[data-a=bqnext]')
     for w in(1200,390):
-        g=dev(w,0);go(g,F);want(g.locator('.course').count()==4 and 'planned' not in M(g),'four courses');fits(g,'front');g.click('[data-go=bi]');g.wait_for_timeout(800);want('Mitim ol man' in M(g) and 'Sign in or make' not in M(g),'front page leads there',M(g)[:200])
-        go(g,F);g.click('[data-side=fr]');want(g.locator('.course').count()==1 and 'bichelamar' in M(g),'French front page');fits(g,'frontfr')
+        g=dev(w,0);go(g,F);want(g.locator('.lang.learn').count()==4 and 'planned' not in M(g),'four courses');fits(g,'front');g.check('.learn input[value=bi]',force=True);g.click('#go');g.wait_for_timeout(800);want('Mitim ol man' in M(g) and 'Sign in or make' not in M(g),'front page leads there',M(g)[:200])
+        go(g,F);g.check('.speak input[value=fr]',force=True);want(g.locator('.lang.learn').count()==1 and 'bichelamar' in M(g),'French front page');fits(g,'frontfr')
         go(g,U+'#languages');g.check('[name=speak][value=en]',force=True);g.check('[name=learn][value=bi]',force=True);want('Chapter One is open' in M(g),'language page',M(g)[-300:]);g.click('[data-a=langgo]');g.wait_for_timeout(700);want('Mitim ol man' in M(g),'language page leads there',M(g)[:200])
     a,c=dev(390),dev(1200);go(a,U+'#bislama');want('Sign in or make a username' in M(a),'offers a username');fits(a,'ask');finish(a,0);want(done(a)=={'0':1},'finished without a username',done(a))
     go(a,F);enter(a,'new','zoe-b');want(json.loads(DB['zoe-b']['tpi']['stringValue'])['bis']=={'done':{'0':1}},'kept when a username is made',DB)
